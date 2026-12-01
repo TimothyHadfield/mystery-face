@@ -10,7 +10,7 @@ import * as PPL from './people.js';
 import * as ACCT from './account.js';
 import * as SORT from './sorter.js';
 
-const BUILD = '2026-12-01.1';
+const BUILD = '2026-12-01.2';
 const ONLINE_JS = './online.js?v=20261119a';
 const KEY = 'mystery-face:v1';
 const $ = (s, r = document) => r.querySelector(s);
@@ -720,6 +720,7 @@ function openSort(groups, all) {
 
 // ---- Play: online lobby
 function renderLobby(el, sn) {
+  if (COACH) COACH.closeOffer(); // the first-visit card must not cover the online form or the room code
   if (!sn || sn.status === 'joining' || sn.status === 'none') {
     el.innerHTML = `<div class="pane center-pane"><p><b>${sn && sn.askingHost ? 'Asking the host to let you in…' : 'Connecting…'}</b></p><button class="btn" data-act="leave">Cancel</button></div>`;
     return;
