@@ -10,7 +10,7 @@ import * as PPL from './people.js';
 import * as ACCT from './account.js';
 import * as SORT from './sorter.js';
 
-const BUILD = '2026-11-28.1';
+const BUILD = '2026-12-01.1';
 const ONLINE_JS = './online.js?v=20261119a';
 const KEY = 'mystery-face:v1';
 const $ = (s, r = document) => r.querySelector(s);
@@ -993,8 +993,16 @@ function timerHTML(g) {
   const secs = g.kind === 'local' ? S.timer : (g.snap.options && g.snap.options.timer) || 0;
   const p = g.pub;
   if (!secs || !['ask', 'answer', 'flip'].includes(p.phase)) return '';
-  const key = p.round + p.phase + p.log.length + p.turn;
-  if (U.timerKey !== key) { U.timerKey = key; U.timerAt = Date.now(); U.timerRang = false; }
+  const key = [g.kind === 'local' ? S.play.id : g.snap.code, p.round, p.phase, p.log.length, p.turn].join('|');   // the game: a new one never inherits the old game's clock
+  if (U.timerKey !== key) {
+    U.timerKey = key; U.timerAt = Date.now(); U.timerRang = false;
+    // a reload carries on with the same clock instead of handing out a fresh turn
+    try {
+      const [k, at] = JSON.parse(sessionStorage.getItem('mystery-face:timer') || '[]');
+      if (k === key) { U.timerAt = at; U.timerRang = Date.now() - at >= secs * 1000; }
+      else sessionStorage.setItem('mystery-face:timer', JSON.stringify([key, U.timerAt]));
+    } catch (e) {}
+  }
   const left = Math.max(0, secs - Math.floor((Date.now() - U.timerAt) / 1000));
   return `<span class="timer${left <= 10 ? ' low' : ''}" data-secs="${secs}">${left ? left + 's' : 'Time!'}</span>`;
 }

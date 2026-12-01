@@ -71,5 +71,8 @@ Big face library: 91 groups / ~4,240 faces, group browser, smart know/don't-know
 - Weak pictures left: Wii Fit Trainer, Vegeta/Beavis slightly cut, Sauron small, dark Lumière/Smaug/Totoro/Chernabog, Teen Titans "WIKI" logo, Kurt Cobain blurry, some NFL helmets.
 - Team names in sports `from` are as of late 2026.
 
+## 2026-12-01
+Turn timer restarted at full on a reload and could carry over from an abandoned game; its clock now lives in sessionStorage, keyed by game. `node tests/timer-browsers.mjs URL --deck` failed on the old code, passes now. `two-browsers.mjs --deck`: rematch + reload mid-game pass (its console-error line still fails on the known WebKit image noise).
+
 ## Rejected / parked
 - (none yet)
