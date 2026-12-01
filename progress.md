@@ -36,6 +36,7 @@ Big face library: 91 groups / ~4,240 faces, group browser, smart know/don't-know
 - (2026-11-09) "also allow the user to sort every single character from a specific group if they want to do that."
 
 ## Traps
+- 2026-12-01: the first-visit card sits under the header with the page starting below it on phones, in the side margin on laptops (1280+). Test: `tests/overlap-ui.mjs <url>`.
 - 2026-12-01: the first-visit coach card covered the header in the online lobby; `renderLobby` closes it.
 - `renderGame` must never rebuild the ask dock while the same ask step is on screen (keeps `.dock.askdock`, data-k); `U.qDraft` restores typed text. `tests/two-browsers.mjs --deck` checks it; its default custom-set mode is stale.
 - WebKit logs deck-image "access control checks" errors on reload (old too; pwa-check 17/18).

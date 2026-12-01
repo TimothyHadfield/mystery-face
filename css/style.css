@@ -133,6 +133,10 @@ main { min-height: 0; position: relative; }
 .joinrow input { width: 0; flex: 1; height: 40px; border-radius: 10px; border: 1px solid var(--line); background: var(--bg-soft); padding: 0 12px; outline: none; text-transform: uppercase; letter-spacing: .2em; font-weight: 700; }
 .joinrow input:focus { border-color: var(--accent); }
 .home .center { margin-top: 8px; }
+/* phone: the first-visit card sits under the header and the page starts below it until it is answered */
+@media (max-width: 899px) { :root { --coach-offer-top: 54px; } body:has(.coach-offer[data-place="top"]) .pane.home { padding-top: 136px; } }
+/* laptop: in the empty margin beside the page */
+@media (min-width: 1280px) { body .coach-offer { --coach-offer-top: 60px; left: auto; right: 14px; transform: none; width: 250px; } }
 
 /* lobby */
 .big-code { font-size: 46px; font-weight: 800; letter-spacing: .18em; color: var(--warm); font-variant-numeric: tabular-nums; }
