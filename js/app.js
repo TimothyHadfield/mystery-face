@@ -891,7 +891,13 @@ function renderGame(el, g) {
   const askKey = st.ask && !over ? [g.kind, g.kind === 'online' ? g.snap.code : '', p.round, p.log.length, p.turn].join(':') : '';
   const oldDock = askKey ? el.querySelector(':scope > .game > .dock.askdock') : null;
   const keep = oldDock && oldDock.dataset.k === askKey && oldDock.querySelector('#qIn') ? oldDock : null;
-  const html = `<div class="game ${L ? 'local' : 'online'} ph-${p.phase}${over ? ' is-over' : ''}">
+  // Tim, 2026-12-09: "don't have the finish sign cover up the pictures of the faces without letting them be
+  // able to go back and seeing everyone." "See the board" puts the result aside (both boards, the mystery
+  // faces ringed); a bar at the bottom brings it back. Kept per round, so the next round starts normal.
+  const endKey = over ? [g.kind, g.kind === 'online' ? g.snap.code : S.play && S.play.id, p.round].join(':') : '';
+  const endView = over && U.endView === endKey;
+  if (endView) st.endFaces = endFacesOf(g);
+  const html = `<div class="game ${L ? 'local' : 'online'} ph-${p.phase}${over ? ' is-over' : ''}${endView ? ' endview' : ''}">
     <div class="prompt">
       ${!L && playing || (!L && p.phase === 'pick' && p.commits[g.me]) ? myFaceChip(g, g.me) : ''}
       <div class="ptext"><div class="pmain">${st.text || ''}</div>${st.sub || away ? `<div class="psub">${away ? `<b class="warn">${esc(g.names[opp])} seems away.</b> ` : ''}${st.sub || ''}</div>` : ''}</div>
@@ -901,7 +907,7 @@ function renderGame(el, g) {
     <div class="boards${L && playing ? ' two' : ''}">${(L && playing ? seats : [L ? view : g.me]).map((s) => boardHTML(g, s, st, L && playing && s !== view)).join('')}</div>
     ${over ? '' : `<div class="dock${st.ask ? ' askdock' : ''}${st.dock || st.ask ? '' : ' quiet'}"${askKey ? ` data-k="${esc(askKey)}"` : ''}>${st.ask ? askDock(g) : st.dock || ''}</div>`}
     ${st.cover ? `<div class="cover"><div><svg viewBox="0 0 48 48" width="56" height="56" aria-hidden="true"><path d="M4 24s7-12 20-12 20 12 20 12-7 12-20 12S4 24 4 24z" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="24" cy="24" r="6" fill="currentColor"/><path d="M8 40L40 8" stroke="currentColor" stroke-width="3"/></svg><h2>${esc(st.cover.title)}</h2><p>${esc(st.cover.text)}</p><button class="btn main big" data-act="${st.cover.act}" data-v="${st.cover.v}">${esc(st.cover.btn)}</button></div></div>` : ''}
-    ${over ? overHTML(g) : ''}
+    ${over ? (endView ? `<div class="endbar"><span>Game over · ${overHead(g)}</span><button class="btn main small" data-act="showresult" data-k="${esc(endKey)}">Show result</button></div>` : overHTML(g, endKey)) : ''}
   </div>`;
   if (keep) {
     // swap every other part of the table; the box (and its text, cursor and keyboard) is never touched
@@ -969,6 +975,8 @@ function boardHTML(g, seat, st, dim) {
     if (st.picking && U.pickSel === i) cls.push('sel');
     if (guessing && U.guessSel === i) cls.push('sel');
     if (!L && p.phase !== 'dunno' && Date.now() < (U.revealUntil || 0) && lsGet(secKey(g.snap.code, p.round))?.face === id) cls.push('mine');
+    else if (st.endFaces && st.endFaces[seat] === id) cls.push('mine');
+    if (st.endFaces && st.endFaces[other(seat)] === id) cls.push('target');
     return `<button class="${cls.join(' ')}" data-act="tile" data-seat="${seat}" data-i="${i}" aria-label="${esc(f.name)}${down ? ' (flipped down)' : ''}" aria-pressed="${down}">
       <span class="ph">${FC.picHTML(f)}<i class="xmark" aria-hidden="true"></i>${pmarksHTML(flips, i)}</span>${S.names ? `<span class="nm">${esc(f.name)}</span>` : ''}</button>`;
   }).join('');
@@ -1016,18 +1024,26 @@ setInterval(() => {
   if (!left && !U.timerRang) { U.timerRang = true; FX.play('alarm'); }
 }, 1000);
 
-function overHTML(g) {
+// the two mystery faces at the end of a round (shown faces, or the same-screen secrets)
+function endFacesOf(g) {
+  const p = g.pub, L = g.kind === 'local';
+  return [0, 1].map((i) => (p.reveals && p.reveals[i] && p.reveals[i].face) || (L && S.play.secrets[i] ? S.play.secrets[i].face : null));
+}
+function overHead(g) {
+  const p = g.pub, L = g.kind === 'local', N = g.names;
+  if (p.reason === 'left') return p.gone === g.me ? 'You left' : `${esc(N[p.gone])} left the game`;
+  if (L) return `${N[p.winner]} wins!`;
+  return p.winner === g.me ? 'You win!' : `${esc(N[p.winner])} wins`;
+}
+function overHTML(g, endKey) {
   const p = g.pub, L = g.kind === 'local';
   const N = g.names;
-  const faces = [0, 1].map((i) => (p.reveals && p.reveals[i] && p.reveals[i].face) || (L && S.play.secrets[i] ? S.play.secrets[i].face : null));
+  const faces = endFacesOf(g);
   const review = checkReview(p.log, faces, (id) => FC.face(id).tags);
   const flagFor = new Map(review.map((r) => [r.i, r.expect]));
   const vflags = new Map((p.flags || []).filter((f) => f.kind === 'verdict').map((f) => [f.i, f]));
   const lock = (p.flags || []).filter((f) => f.kind === 'lock');
-  let head;
-  if (p.reason === 'left') head = p.gone === g.me ? 'You left' : `${esc(N[p.gone])} left the game`;
-  else if (L) head = `${N[p.winner]} wins!`;
-  else head = p.winner === g.me ? 'You win!' : `${esc(N[p.winner])} wins`;
+  const head = overHead(g);
   const why = p.reason === 'guessed' ? `${L ? N[p.winner] : p.winner === g.me ? 'You' : esc(N[p.winner])} named the face.` : p.reason === 'wrong' ? `${L ? N[other(p.winner)] : other(p.winner) === g.me ? 'Your' : esc(N[other(p.winner)]) + "'s"}${L ? "'s" : ''} guess was wrong.` : '';
   // flips that hid the other player's face: "you flipped them down after question 3"
   const oops = [];
@@ -1055,6 +1071,7 @@ function overHTML(g) {
     ${oops.length ? `<p class="small muted">${oops.join(' ')}</p>` : ''}
     ${p.log.length ? `<details class="review"${review.length || vflags.size ? ' open' : ''}><summary>All questions (${p.log.length})${review.length || vflags.size ? ` · <b class="warn">${review.length + vflags.size} to check</b>` : ''}</summary><ol class="log">${rows}</ol></details>` : ''}
     <div class="row center">${canAgain ? `<button class="btn main" data-act="again" ${waiting ? 'disabled' : ''}>${waiting ? `Waiting for ${esc(N[other(g.me)])}…` : 'Play again'}</button>` : ''}<button class="btn" data-act="${L ? 'quitlocal' : 'leave'}">${L ? 'New game' : 'Leave'}</button></div>
+    <div class="row center"><button class="btn" data-act="seeboard" data-k="${esc(endKey || '')}">See the board</button></div>
   </div></div>`;
 }
 
@@ -1279,6 +1296,8 @@ document.addEventListener('click', async (ev) => {
     case 'sharelink': shareLink(); break;
     case 'menu': menuSheet(); break;
     case 'log': logSheet(); break;
+    case 'seeboard': U.endView = b.dataset.k; renderPlay(); break;
+    case 'showresult': U.endView = null; renderPlay(); break;
     case 'rules': closeSheet(); COACH.rules(KIT.rules()); break;
     case 'mystats': PF && PF.openPanel(); break;
     case 'credits': creditsSheet(); break;
