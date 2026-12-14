@@ -10,7 +10,7 @@ import * as PPL from './people.js';
 import * as ACCT from './account.js';
 import * as SORT from './sorter.js';
 
-const BUILD = '2026-12-01.3';
+const BUILD = '2026-12-14.1';
 const ONLINE_JS = './online.js?v=20261119a';
 const KEY = 'mystery-face:v1';
 const $ = (s, r = document) => r.querySelector(s);
@@ -82,7 +82,7 @@ const U = { marks: new Set(), pickSel: -1, guessing: false, guessSel: -1, peek: 
 
 // ------------------------------------------------------------------ kits
 FX.init({ game: 'mystery-face', accent: '#f0b354', clickSelector: 'button:not(.face)' });
-if (PF) PF.init({ game: 'mystery-face', achievements: KIT.ACHIEVEMENTS, draws: false, modes: { online: { name: 'Online' }, friends: { name: 'Same screen', hide: false } } });
+if (PF) PF.init({ game: 'mystery-face', achievements: KIT.ACHIEVEMENTS, draws: false, log: KIT.LOG, modes: { online: { name: 'Online' }, friends: { name: 'Same screen', hide: false } } });
 
 // ------------------------------------------------------------------ small ui helpers
 let toastT = null;
@@ -308,12 +308,32 @@ function recordOnce(key, pub, mySeat) {
   if (!PF || U.lastRec === key || lsGet('mystery-face:rec') === key) return;
   U.lastRec = key; lsSet('mystery-face:rec', key);
   const custom = !!pub.custom;
-  if (mySeat === null) { PF.recordResult({ mode: 'friends', won: null, extra: { custom, n: pub.board.length } }); return; }
+  if (mySeat === null) { PF.recordResult({ mode: 'friends', won: null, extra: { custom, n: pub.board.length }, log: KIT.details(pub, null) }); return; }
   if (pub.reason === 'left' && pub.gone === mySeat) return;
   const asked = pub.log.filter((e) => e.by === mySeat && !('guess' in e)).length;
-  const r = PF.recordResult({ mode: 'online', won: pub.winner === mySeat, extra: { asked, custom, n: pub.board.length } });
+  const r = PF.recordResult({ mode: 'online', won: pub.winner === mySeat, extra: { asked, custom, n: pub.board.length }, log: PF.openGame('online') ? { slot: 'online', ...KIT.details(pub, mySeat) } : false });
   if (r && pub.winner === mySeat) FX.celebrate({ kind: 'win', colors: ['#f0b354', '#6ea8fe', '#4ade80'] });
   else FX.celebrate({ kind: 'lose' });
+}
+
+// The game log (shared kit 2.0) follows the round: opens its record when both are ready (the board is settled),
+// or carries it on after a reload (repeats are ignored). A challenge is an online round: on one screen nobody's win is "mine".
+const isChal = () => !!(PF && U.snap && U.snap.pub && U.snap.pub.phase !== 'dunno' && inRoom() && PF.isChallenge('online'));
+function logSync() {
+  if (!PF) return;
+  try {
+    let room = null; try { room = localStorage.getItem('online.mystery-face'); } catch (e) { /* blocked */ }
+    if (!room && !inRoom()) PF.settle(false, 'online');
+    const g = G();
+    if (g && g.kind === 'online') {
+      const p = g.pub;
+      if (p && g.me >= 0 && p.phase !== 'dunno' && p.phase !== 'over' && !game.isOver(p)) PF.begin({ slot: 'online', key: g.snap.code + ':' + p.round, mode: 'online', players: 2, seat: p.first === g.me ? 1 : 2, variant: p.board.length + ' faces' });
+      return;
+    }
+    if (!S.play) { PF.settle(false); return; }
+    const st = S.play.state;
+    if (st.phase !== 'over' && st.phase !== 'dunno') PF.begin({ key: S.play.id + ':' + st.round, mode: 'friends', players: 2, variant: st.board.length + ' faces', challenge: false });
+  } catch (e) { /* stats never break the game */ }
 }
 
 // ------------------------------------------------------------------ starting games
@@ -399,6 +419,7 @@ async function leaveRoom() {
   if (!U.online) return;
   const g = G();
   if (g && g.kind === 'online' && g.pub && g.pub.phase !== 'over' && g.toAct.includes(g.me) && !game.isOver(g.pub)) await U.online.act({ t: 'quit' }).catch(() => {});
+  if (PF) PF.abandon('online');
   U.leaving = true;
   await U.online.leave();
   U.leaving = false;
@@ -413,6 +434,7 @@ function onSnap(snap) {
   U.snap = snap;
   if (snap.status === 'closed' || snap.status === 'left') {
     const mid = was && was.pub && !game.isOver(was.pub);
+    if (PF && !U.leaving) PF.cancel('online');   // the room closed under you: nobody's loss
     U.snap = null; prevPub = null; FC.useCustom(null); renderAll();
     // say it plainly, in a box that stays until it's read (Tim, 2026-11-19: "don't pretend like it's still connected")
     if (!U.leaving) sheet(`<h3>${snap.status === 'closed' ? 'The room closed' : 'You’re out of the room'}</h3><p class="muted">${snap.status === 'closed' ? (mid ? 'The game ended: the host left or lost the connection.' : 'The host left or lost the connection.') : 'This device is no longer in the room (the connection dropped or you were removed).'} Make a new room to play again.</p><div class="row end"><button class="btn main" data-act="sheetx">OK</button></div>`);
@@ -493,6 +515,7 @@ function sounds(a, b, me) {
 
 // ------------------------------------------------------------------ rendering
 function renderAll() {
+  logSync();
   document.querySelectorAll('.tabs button').forEach((b) => b.classList.toggle('on', b.dataset.tab === S.tab));
   document.querySelectorAll('.tab').forEach((t) => t.classList.toggle('on', t.id === 'tab-' + S.tab));
   if (S.tab === 'play') renderPlay();
@@ -523,12 +546,13 @@ addEventListener('offline', () => renderAll());
 function renderTop() {
   const g = G();
   const el = $('#topInfo');
+  const mark = isChal() && g ? PF.markHTML('online') : '';
   const showGame = g && g.pub && g.pub.score && !(g.kind === 'local' && U.home);
   const score = showGame ? `<span class="score" title="Score">${esc(g.names[0])} <b>${g.pub.score[0]}</b>–<b>${g.pub.score[1]}</b> ${esc(g.names[1])}</span>` : '';
   // Back + Home (Tim, 2026-11-06): on every in-game screen, top right
   const inRoomNow = U.online && U.snap && U.snap.status && U.snap.status !== 'none';
   const nav = (showGame || inRoomNow) && S.tab === 'play' ? `<span class="navbtns"><button class="btn small icon" data-act="back" aria-label="Back: undo the last action" ${canBack(g) ? '' : 'disabled'}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14L4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 010 11H11"/></svg></button><button class="btn small icon" data-act="home" aria-label="Home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h5v-6h4v6h5V10"/></svg></button></span>` : '';
-  el.innerHTML = score + nav;
+  el.innerHTML = mark + score + nav;
 }
 
 // ---- Back: undo the previous action, whatever it was
@@ -556,7 +580,7 @@ function canBack(g) {
   const top = U.oflips[U.oflips.length - 1];
   if (top && top.key === flipKey2(p)) return true;
   if ((p.phase === 'dunno' && U.marks.size) || (p.phase === 'pick' && U.pickSel >= 0)) return true;
-  return g.toAct.includes(g.me) && p.undo > 0;
+  return g.toAct.includes(g.me) && p.undo > 0 && !isChal();
 }
 async function goBack(g) {
   if (!g) return;
@@ -734,6 +758,7 @@ function renderLobby(el, sn) {
     <div class="row center"><button class="btn" data-act="sharelink">Share link</button></div>
     <div class="plates"><span class="plate"><i class="dot on"></i>${esc(sn.seats[sn.mySeat].name)} (you)</span><span class="plate${here ? '' : ' wait'}"><i class="dot${here && friend.online ? ' on' : ''}"></i>${here ? esc(friend.name) : 'Waiting for a friend…'}</span></div>
     <p class="muted small">${esc(o.custom ? o.custom.title : o.title || '')} · ${Math.min(o.n || 24, (o.pool || []).length)} faces${o.timer ? ` · ${o.timer}s turns` : ''}</p>
+    ${PF ? PF.challengeHTML() : ''}
     <div class="row center">${sn.isHost ? `<button class="btn main" data-act="ostart" ${here ? '' : 'disabled'}>Start</button>` : '<span class="muted">Waiting for the host to start…</span>'}<button class="btn" data-act="leave">Leave</button></div>
   </div>`;
 }
@@ -1286,6 +1311,7 @@ document.addEventListener('click', async (ev) => {
       // falls through
     case 'leave': case 'leaveask':
       if (!U.online) break;
+      if (isChal() && PF.openGame('online') && g && g.pub && g.pub.phase !== 'over') { PF.confirmQuit('online', { title: 'Leave this challenge game?', ok: 'Leave' }).then((y) => { if (y) leaveRoom(); }); break; }
       if (a === 'leaveask' || (g && g.pub && !['over'].includes(g.pub.phase) && !game.isOver(g.pub))) {
         sheet(`<h3>Leave the room?</h3><p class="muted">${g && g.pub && g.pub.phase !== 'over' ? 'The game ends and your friend wins this round.' : 'Your friend stays in the room.'}</p><div class="row end"><button class="btn" data-act="sheetx">Stay</button><button class="btn main danger" data-act="leave2">Leave</button></div>`);
       } else leaveRoom();
@@ -1478,4 +1504,4 @@ setTimeout(() => {
   COACH.offer({ id: 'mystery-face-first', title: 'New to Guess Whos?', text: 'See how a turn works.', yes: 'Show me', no: 'No thanks', onYes: () => COACH.rules(KIT.rules()), place: innerWidth < 900 || innerWidth >= 1280 ? 'top' : 'auto', avoid: ['[data-act="create"]', '[data-act="startlocal"]', '.srcs', '.modes'] });
 }, 900);
 if (window.PWA) window.PWA.safeToReload = () => (S.tab !== 'play' || (!S.play && !U.snap)) && !inRoom() && !U.sheet && !(document.activeElement && /INPUT|TEXTAREA/.test(document.activeElement.tagName));
-window.__mf = { S, U, G, game, build: BUILD, render: () => renderAll() };
+window.__mf = { S, U, G, game, build: BUILD, render: () => renderAll(), snap: onSnap };

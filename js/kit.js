@@ -11,6 +11,18 @@ export const ACHIEVEMENTS = [
   { id: 'streak', title: 'Hat trick', desc: 'Win 3 in a row', test: (c) => c.stats.bestStreak >= 3 },
 ];
 
+// The game log (shared kit 2.0): one record per round, names for the Stats tab and the round's own numbers
+export const LOG = { roundsName: 'Questions you asked', seatTitle: 'Who started', seats: { 1: 'You', 2: 'Your friend' }, note: 'No taking a move back. Leaving is a loss.', par: (q) => (q.m === 'online' ? 0.5 : null),
+  x: { wrong: { name: 'Wrong guesses', dp: 1 }, left: { name: 'Faces you had left', dp: 1 }, cut: { name: 'Faces ruled out per question', dp: 1 }, yes: { name: 'Your questions answered Yes', pct: true },
+    theirs: { name: 'Questions they asked', dp: 1 }, theirLeft: { name: 'Faces they had left', dp: 1 } } };
+/** pub: the round; me: your seat, or null on one screen (nobody's numbers are "yours") */
+export function details(pub, me) {
+  if (me === null) return { rounds: pub.log.filter((e) => !('guess' in e)).length };
+  const qs = (s) => pub.log.filter((e) => e.by === s && !('guess' in e)), mine = qs(me), told = mine.filter((e) => e.a === 'yes' || e.a === 'no'), left = pub.left || [];
+  return { rounds: mine.length, x: { wrong: pub.log.filter((e) => e.by === me && 'guess' in e && e.ok === false).length, left: left[me], cut: mine.length && left[me] != null ? (pub.board.length - left[me]) / mine.length : null,
+    yes: told.length ? told.filter((e) => e.a === 'yes').length / told.length : null, theirs: qs(1 - me).length, theirLeft: left[1 - me] } };
+}
+
 // Quick questions: plain looks questions anyone can answer from a picture, then one per kind of
 // person on the board (tags from the decks). A tag question carries its tag, so the end-of-game
 // review can check the answer against the face that was revealed.

@@ -1,6 +1,7 @@
 # Mystery Face: progress
 
 ## START HERE
+2026-12-14, build 2026-12-14.1: **game log + challenge games** (_profile 2.0), one record per round. `js/kit.js` has LOG/details, `js/app.js` logSync/isChal (key = room code + round; opens when both are ready). The **Challenge switch is in the room lobby**: an online round is the only kind with a "you"; same-screen rounds are logged as played. In a challenge round taking a sent move back is off, and leaving (or never coming back to the room) is a loss; a room the host closes while you're in it isn't. Check: `node tests/challenge-ui.mjs <url>` (stand-in room, blocked from the internet on purpose; not tried on a real room). `pwa-check` 17/18 also before this change (cancelled image loads).
 Read this file, then `CLAUDE.md`, then `docs/library-plan.md` (groups + deck format + smart sort), then `js/engine.js` (the rules). Last updated: 2026-11-24 (out-of-faces box + group Sort/View live, b7b4ff7).
 
 ## Goal right now
