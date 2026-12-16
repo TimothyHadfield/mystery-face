@@ -1,0 +1,747 @@
+{
+ "id": "us-national-parks",
+ "title": "US national parks",
+ "cat": "places",
+ "people": [
+  {
+   "id": "yellowstone",
+   "name": "Yellowstone",
+   "from": "Wyoming",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "national-park"
+   ],
+   "pv": 719619,
+   "img": "img/yellowstone.webp",
+   "credit": {
+    "author": "Rhododendrites",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Grand_Canyon_of_the_Yellowstone_Lower_Falls_(95819p).jpg"
+   },
+   "fame": 100
+  },
+  {
+   "id": "yosemite",
+   "name": "Yosemite",
+   "from": "California",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "national-park"
+   ],
+   "pv": 394794,
+   "img": "img/yosemite.webp",
+   "credit": {
+    "author": "Thomas Wolf, www.foto-tw.de",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Half_Dome_with_Eastern_Yosemite_Valley_(50MP).jpg"
+   },
+   "fame": 97
+  },
+  {
+   "id": "joshua-tree",
+   "name": "Joshua Tree",
+   "from": "California",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "national-park"
+   ],
+   "pv": 228360,
+   "img": "img/joshua-tree.webp",
+   "credit": {
+    "author": "Jarek Tuszyński",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Joshua_Tree_-_Cyclops_%2B_Potato_Head_-_Sunrise.jpg"
+   },
+   "fame": 94
+  },
+  {
+   "id": "mammoth-cave",
+   "name": "Mammoth Cave",
+   "from": "Kentucky",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "national-park"
+   ],
+   "pv": 209145,
+   "img": "img/mammoth-cave.webp",
+   "credit": {
+    "author": "Willis Thomas Lee",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Mammoth_Cave_Rotunda_(USGS_Lwt02830).jpg"
+   },
+   "fame": 92
+  },
+  {
+   "id": "zion",
+   "name": "Zion",
+   "from": "Utah",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "national-park"
+   ],
+   "pv": 179825,
+   "img": "img/zion.webp",
+   "credit": {
+    "author": "Diliff",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Zion_angels_landing_view.jpg"
+   },
+   "fame": 89
+  },
+  {
+   "id": "glacier",
+   "name": "Glacier",
+   "from": "Montana",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "national-park"
+   ],
+   "pv": 168469,
+   "img": "img/glacier.webp",
+   "credit": {
+    "author": "Robert M. Russell",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mountain_Goat_at_Hidden_Lake.jpg"
+   },
+   "fame": 86
+  },
+  {
+   "id": "acadia",
+   "name": "Acadia",
+   "from": "Maine",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "national-park"
+   ],
+   "pv": 167266,
+   "img": "img/acadia.webp",
+   "credit": {
+    "author": "Plh1234us",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Acadia_National_Park_02.JPG"
+   },
+   "fame": 84
+  },
+  {
+   "id": "sequoia",
+   "name": "Sequoia",
+   "from": "California",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "national-park"
+   ],
+   "pv": 166355,
+   "img": "img/sequoia.webp",
+   "credit": {
+    "author": "Marty Aligata",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:General_Sherman_Tree_in_Sequoia_National_Park_-_June_2022.jpg"
+   },
+   "fame": 81
+  },
+  {
+   "id": "grand-teton",
+   "name": "Grand Teton",
+   "from": "Wyoming",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "national-park"
+   ],
+   "pv": 159354,
+   "img": "img/grand-teton.webp",
+   "credit": {
+    "author": "Jon Sullivan, PD Photo.",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Barns_grand_tetons.jpg"
+   },
+   "fame": 78
+  },
+  {
+   "id": "death-valley",
+   "name": "Death Valley",
+   "from": "California & Nevada",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "national-park"
+   ],
+   "pv": 145618,
+   "img": "img/death-valley.webp",
+   "credit": {
+    "author": "Brocken Inaglory",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mesquite_Sand_Dunes_in_Death_Valley.jpg"
+   },
+   "fame": 75
+  },
+  {
+   "id": "great-smoky-mountains",
+   "name": "Great Smoky Mountains",
+   "from": "Tennessee & North Carolina",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "national-park"
+   ],
+   "pv": 144929,
+   "img": "img/great-smoky-mountains.webp",
+   "credit": {
+    "author": "AppalachianCentrist",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:View_atop_Cliff_Tops_on_Mount_LeConte,_GSMNP,_TN.jpg"
+   },
+   "fame": 72
+  },
+  {
+   "id": "olympic",
+   "name": "Olympic",
+   "from": "Washington",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "national-park"
+   ],
+   "pv": 131876,
+   "img": "img/olympic.webp",
+   "credit": {
+    "author": "Adbar",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cedar_Creek_Abbey_Island_Ruby_Beach.jpg"
+   },
+   "fame": 70
+  },
+  {
+   "id": "bryce-canyon",
+   "name": "Bryce Canyon",
+   "from": "Utah",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "national-park"
+   ],
+   "pv": 130708,
+   "img": "img/bryce-canyon.webp",
+   "credit": {
+    "author": "King of Hearts",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Inspiration_Point_Bryce_Canyon_November_2018_panorama.jpg"
+   },
+   "fame": 67
+  },
+  {
+   "id": "mesa-verde",
+   "name": "Mesa Verde",
+   "from": "Colorado",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "national-park"
+   ],
+   "pv": 130162,
+   "img": "img/mesa-verde.webp",
+   "credit": {
+    "author": "Tobi 87",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cliff_Palace-Colorado-Mesa_Verde_NP.jpg"
+   },
+   "fame": 64
+  },
+  {
+   "id": "arches",
+   "name": "Arches",
+   "from": "Utah",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "national-park"
+   ],
+   "pv": 130100,
+   "img": "img/arches.webp",
+   "credit": {
+    "author": "Palacemusic",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Delicate_arch_sunset.jpg"
+   },
+   "fame": 62
+  },
+  {
+   "id": "grand-canyon",
+   "name": "Grand Canyon",
+   "from": "Arizona",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "national-park"
+   ],
+   "pv": 128435,
+   "img": "img/grand-canyon.webp",
+   "credit": {
+    "author": "Murray Foubister",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dawn_on_the_S_rim_of_the_Grand_Canyon_(8645178272).jpg"
+   },
+   "fame": 59
+  },
+  {
+   "id": "big-bend",
+   "name": "Big Bend",
+   "from": "Texas",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "national-park"
+   ],
+   "pv": 121593,
+   "img": "img/big-bend.webp",
+   "credit": {
+    "author": "Michael from Minnesota (@Michael)",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Canyon,_Rio_Grande,_Texas.jpeg"
+   },
+   "fame": 56
+  },
+  {
+   "id": "badlands",
+   "name": "Badlands",
+   "from": "South Dakota",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "national-park"
+   ],
+   "pv": 119552,
+   "img": "img/badlands.webp",
+   "credit": {
+    "author": "Martin Kraft",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:MK00609_Badlands.jpg"
+   },
+   "fame": 53
+  },
+  {
+   "id": "white-sands",
+   "name": "White Sands",
+   "from": "New Mexico",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "national-park"
+   ],
+   "pv": 104275,
+   "img": "img/white-sands.webp",
+   "credit": {
+    "author": "uncredited National Park Service employee",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:White_Sands_National_Park_visitor_center_and_native_plant_garden,_New_Mexico,_United_States.jpg"
+   },
+   "fame": 50
+  },
+  {
+   "id": "carlsbad-caverns",
+   "name": "Carlsbad Caverns",
+   "from": "New Mexico",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "national-park"
+   ],
+   "pv": 98824,
+   "img": "img/carlsbad-caverns.webp",
+   "credit": {
+    "author": "Eric Guinther, User:Marshman",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Carlsbad_Interior_Formations.jpg"
+   },
+   "fame": 48
+  },
+  {
+   "id": "everglades",
+   "name": "Everglades",
+   "from": "Florida",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "national-park"
+   ],
+   "pv": 97470,
+   "img": "img/everglades.webp",
+   "credit": {
+    "author": "Everglades NPS from Homestead, Florida, United States",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Sunset_over_the_River_of_Grass,_NPSphoto,_G.Gardner_(9255157507).jpg"
+   },
+   "fame": 45
+  },
+  {
+   "id": "redwood",
+   "name": "Redwood",
+   "from": "California",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "national-park"
+   ],
+   "pv": 96263,
+   "img": "img/redwood.webp",
+   "credit": {
+    "author": "Michael Schweppe",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Redwood_National_Park,_fog_in_the_forest.jpg"
+   },
+   "fame": 42
+  },
+  {
+   "id": "petrified-forest",
+   "name": "Petrified Forest",
+   "from": "Arizona",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "national-park"
+   ],
+   "pv": 89807,
+   "img": "img/petrified-forest.webp",
+   "credit": {
+    "author": "Jeffhollett",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jasper_Forest_at_Petrified_Forest_NP_in_AZ_12.jpg"
+   },
+   "fame": 40
+  },
+  {
+   "id": "shenandoah",
+   "name": "Shenandoah",
+   "from": "Virginia",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "national-park"
+   ],
+   "pv": 87606,
+   "img": "img/shenandoah.webp",
+   "credit": {
+    "author": "Shenandoah National Park from Virginia",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Skyline_Drive_in_the_Fall_(21852619608).jpg"
+   },
+   "fame": 37
+  },
+  {
+   "id": "denali",
+   "name": "Denali",
+   "from": "Alaska",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "national-park"
+   ],
+   "pv": 77017,
+   "img": "img/denali.webp",
+   "credit": {
+    "author": "Denali National Park and Preserve",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Every_Road-_Denali_(7945497984).jpg"
+   },
+   "fame": 34
+  },
+  {
+   "id": "great-sand-dunes",
+   "name": "Great Sand Dunes",
+   "from": "Colorado",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "national-park"
+   ],
+   "pv": 71437,
+   "img": "img/great-sand-dunes.webp",
+   "credit": {
+    "author": "Lionello DelPiccolo liodp",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Great_Sand_Dunes_National_Park_and_Preserve,_United_States_(Unsplash).jpg"
+   },
+   "fame": 31
+  },
+  {
+   "id": "kings-canyon",
+   "name": "Kings Canyon",
+   "from": "California",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "national-park"
+   ],
+   "pv": 70050,
+   "img": "img/kings-canyon.webp",
+   "credit": {
+    "author": "Crd637",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:KingsCanyonNP.JPG"
+   },
+   "fame": 28
+  },
+  {
+   "id": "rocky-mountain",
+   "name": "Rocky Mountain",
+   "from": "Colorado",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "national-park"
+   ],
+   "pv": 67753,
+   "img": "img/rocky-mountain.webp",
+   "credit": {
+    "author": "Daniel Mayer (Mav)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rocky_Mountain_National_Park_in_September_2011_-_Glacier_Gorge_from_Bear_Lake.JPG"
+   },
+   "fame": 26
+  },
+  {
+   "id": "capitol-reef",
+   "name": "Capitol Reef",
+   "from": "Utah",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "national-park"
+   ],
+   "pv": 66005,
+   "img": "img/capitol-reef.webp",
+   "credit": {
+    "author": "Wolfgang Staudt",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Capitol_Reef_National_Park.jpg"
+   },
+   "fame": 23
+  },
+  {
+   "id": "gateway-arch",
+   "name": "Gateway Arch",
+   "from": "Missouri",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "national-park"
+   ],
+   "pv": 64865,
+   "img": "img/gateway-arch.webp",
+   "credit": {
+    "author": "Lewis Hulbert",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Gateway_Arch,_St._Louis.jpg"
+   },
+   "fame": 20
+  },
+  {
+   "id": "crater-lake",
+   "name": "Crater Lake",
+   "from": "Oregon",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "national-park"
+   ],
+   "pv": 62911,
+   "img": "img/crater-lake.webp",
+   "credit": {
+    "author": "Athleticamps derivative work: User:Maps and stuff (cropped to 2.5:1 ratio, eliminating sign and stone structure on right while centering on lake; increased brightness in dark areas; saved as a high quality JPG)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Above_Crater_Lake_(cropped).jpg"
+   },
+   "fame": 18
+  },
+  {
+   "id": "mount-rainier",
+   "name": "Mount Rainier",
+   "from": "Washington",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "national-park"
+   ],
+   "pv": 53874,
+   "img": "img/mount-rainier.webp",
+   "credit": {
+    "author": "Samuel Kerr",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mount_Rainier_from_above_Myrtle_Falls_in_August.JPG"
+   },
+   "fame": 15
+  },
+  {
+   "id": "canyonlands",
+   "name": "Canyonlands",
+   "from": "Utah",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "national-park"
+   ],
+   "pv": 52341,
+   "img": "img/canyonlands.webp",
+   "credit": {
+    "author": "au_ears",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Green_River_Overlook_Ekker_Butte.jpg"
+   },
+   "fame": 12
+  },
+  {
+   "id": "saguaro",
+   "name": "Saguaro",
+   "from": "Arizona",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "national-park"
+   ],
+   "pv": 48799,
+   "img": "img/saguaro.webp",
+   "credit": {
+    "author": "Saguaro Pictures",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Saguaro_Sunset.jpg"
+   },
+   "fame": 9
+  },
+  {
+   "id": "hot-springs",
+   "name": "Hot Springs",
+   "from": "Arkansas",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "national-park"
+   ],
+   "pv": 47591,
+   "img": "img/hot-springs.webp",
+   "credit": {
+    "author": "Brandonrush",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hot_Springs_National_Park_007.jpg"
+   },
+   "fame": 6
+  },
+  {
+   "id": "hawaii-volcanoes",
+   "name": "Hawaiʻi Volcanoes",
+   "from": "Hawaii",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "national-park"
+   ],
+   "pv": 45075,
+   "img": "img/hawaii-volcanoes.webp",
+   "credit": {
+    "author": "Brocken Inaglory",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:P%C4%81hoehoe_and_Aa_flows_at_Hawaii.jpg"
+   },
+   "fame": 4
+  },
+  {
+   "id": "haleakala",
+   "name": "Haleakalā",
+   "from": "Hawaii",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "national-park"
+   ],
+   "pv": 34037,
+   "img": "img/haleakala.webp",
+   "credit": {
+    "author": "Niagara66",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Haleakala_National_Park_02.jpg"
+   },
+   "fame": 1
+  }
+ ]
+}

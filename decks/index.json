@@ -1181,5 +1181,44 @@
    "img/kratos.webp",
    "img/chun-li.webp"
   ]
+ },
+ {
+  "id": "country-flags",
+  "title": "Country flags",
+  "cat": "places",
+  "count": 44,
+  "broad": false,
+  "preview": [
+   "img/united-states.webp",
+   "img/united-kingdom.webp",
+   "img/india.webp",
+   "img/israel.webp"
+  ]
+ },
+ {
+  "id": "us-national-parks",
+  "title": "US national parks",
+  "cat": "places",
+  "count": 37,
+  "broad": false,
+  "preview": [
+   "img/yellowstone.webp",
+   "img/yosemite.webp",
+   "img/joshua-tree.webp",
+   "img/mammoth-cave.webp"
+  ]
+ },
+ {
+  "id": "world-landmarks",
+  "title": "World landmarks",
+  "cat": "places",
+  "count": 43,
+  "broad": false,
+  "preview": [
+   "img/sagrada-familia.webp",
+   "img/burj-khalifa.webp",
+   "img/taj-mahal.webp",
+   "img/eiffel-tower.webp"
+  ]
  }
 ]

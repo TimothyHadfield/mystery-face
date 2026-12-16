@@ -1,0 +1,642 @@
+# Things groups (tools/groups/things.py). Tim, 2026-12-16: "things like maybe places, snacks, stores, cars, etc."
+# @id | Title | cat | tag | kind | crop|fit [| photo]
+# Wikipedia title | from | name= | file= | crop=cx,cy,side | fit=width-fraction
+
+# ---------------------------------------------------------------- places
+@us-national-parks | US national parks | places | national-park | place | crop
+Grand Canyon National Park | Arizona | name=Grand Canyon
+Yellowstone National Park | Wyoming | name=Yellowstone
+Yosemite National Park | California | name=Yosemite
+Zion National Park | Utah | name=Zion
+Great Smoky Mountains National Park | Tennessee & North Carolina | name=Great Smoky Mountains
+Rocky Mountain National Park | Colorado | name=Rocky Mountain
+Arches National Park | Utah | name=Arches
+Glacier National Park (U.S.) | Montana | name=Glacier
+Grand Teton National Park | Wyoming | name=Grand Teton
+Acadia National Park | Maine | name=Acadia
+Olympic National Park | Washington | name=Olympic
+Bryce Canyon National Park | Utah | name=Bryce Canyon
+Death Valley National Park | California & Nevada | name=Death Valley
+Joshua Tree National Park | California | name=Joshua Tree
+Everglades National Park | Florida | name=Everglades
+Mount Rainier National Park | Washington | name=Mount Rainier
+Denali National Park and Preserve | Alaska | name=Denali
+Sequoia National Park | California | name=Sequoia
+Hawaiʻi Volcanoes National Park | Hawaii | name=Hawaiʻi Volcanoes
+Shenandoah National Park | Virginia | name=Shenandoah
+Canyonlands National Park | Utah | name=Canyonlands
+Capitol Reef National Park | Utah | name=Capitol Reef
+Badlands National Park | South Dakota | name=Badlands
+Mammoth Cave National Park | Kentucky | name=Mammoth Cave
+Crater Lake National Park | Oregon | name=Crater Lake
+Carlsbad Caverns National Park | New Mexico | name=Carlsbad Caverns
+White Sands National Park | New Mexico | name=White Sands
+Saguaro National Park | Arizona | name=Saguaro
+Redwood National and State Parks | California | name=Redwood
+Big Bend National Park | Texas | name=Big Bend
+Petrified Forest National Park | Arizona | name=Petrified Forest
+Mesa Verde National Park | Colorado | name=Mesa Verde
+Haleakalā National Park | Hawaii | name=Haleakalā
+Great Sand Dunes National Park and Preserve | Colorado | name=Great Sand Dunes
+Kings Canyon National Park | California | name=Kings Canyon
+Hot Springs National Park | Arkansas | name=Hot Springs
+Gateway Arch National Park | Missouri | name=Gateway Arch
+
+@world-landmarks | World landmarks | places | landmark | place | crop
+Eiffel Tower | Paris, France
+Statue of Liberty | New York, USA
+Great Wall of China | China
+Taj Mahal | Agra, India
+Colosseum | Rome, Italy
+Machu Picchu | Peru
+Christ the Redeemer (statue) | Rio de Janeiro, Brazil
+Great Pyramid of Giza | Giza, Egypt
+Big Ben | London, UK
+Sydney Opera House | Sydney, Australia
+Leaning Tower of Pisa | Pisa, Italy
+Golden Gate Bridge | San Francisco, USA
+Mount Rushmore | South Dakota, USA
+Stonehenge | England, UK
+Petra | Jordan
+Burj Khalifa | Dubai, UAE
+Parthenon | Athens, Greece
+Sagrada Família | Barcelona, Spain
+Angkor Wat | Cambodia
+Chichen Itza | Mexico
+Tower Bridge | London, UK
+Empire State Building | New York, USA
+Space Needle | Seattle, USA | crop=0.5,0.3,1.0
+Neuschwanstein Castle | Bavaria, Germany
+Arc de Triomphe | Paris, France
+Notre-Dame de Paris | Paris, France | name=Notre-Dame
+Saint Basil's Cathedral | Moscow, Russia
+Brandenburg Gate | Berlin, Germany
+Moai | Easter Island, Chile
+Great Sphinx of Giza | Giza, Egypt
+Forbidden City | Beijing, China | file=Meridian Gate (Forbidden City) 2015 August.jpg
+Hagia Sophia | Istanbul, Turkey
+CN Tower | Toronto, Canada | file=Toronto - ON - Toronto Harbourfront7.jpg | crop=0.5,0.4,1.0
+Lincoln Memorial | Washington, D.C., USA
+White House | Washington, D.C., USA | file=North Façade White House.JPG
+Tokyo Tower | Tokyo, Japan
+Mount Fuji | Japan
+Niagara Falls | USA & Canada
+Buckingham Palace | London, UK
+Alhambra | Granada, Spain
+Trevi Fountain | Rome, Italy
+Hollywood Sign | Los Angeles, USA
+Salt Lake Temple | Salt Lake City, USA
+
+@country-flags | Country flags | places | flag | place | flag
+United States | North America | file=Flag of the United States.svg
+Canada | North America | file=Flag of Canada (Pantone).svg
+Mexico | North America | file=Flag of Mexico.svg
+Brazil | South America | file=Flag of Brazil.svg
+Argentina | South America | file=Flag of Argentina.svg
+Chile | South America | file=Flag of Chile.svg
+Colombia | South America | file=Flag of Colombia.svg
+Peru | South America | file=Flag of Peru.svg
+Jamaica | Caribbean | file=Flag of Jamaica.svg
+Cuba | Caribbean | file=Flag of Cuba.svg
+United Kingdom | Europe | file=Flag of the United Kingdom.svg
+Ireland | Europe | file=Flag of Ireland.svg
+France | Europe | file=Flag of France.svg
+Germany | Europe | file=Flag of Germany.svg
+Italy | Europe | file=Flag of Italy.svg
+Spain | Europe | file=Flag of Spain.svg
+Portugal | Europe | file=Flag of Portugal.svg
+Netherlands | Europe | file=Flag of the Netherlands.svg
+Belgium | Europe | file=Flag of Belgium.svg
+Switzerland | Europe | file=Flag of Switzerland.svg
+Sweden | Europe | file=Flag of Sweden.svg
+Norway | Europe | file=Flag of Norway.svg
+Denmark | Europe | file=Flag of Denmark.svg
+Finland | Europe | file=Flag of Finland.svg
+Iceland | Europe | file=Flag of Iceland.svg
+Greece | Europe | file=Flag of Greece.svg
+Poland | Europe | file=Flag of Poland.svg
+Ukraine | Europe | file=Flag of Ukraine.svg
+Turkey | Europe & Asia | file=Flag of Turkey.svg
+Egypt | Africa | file=Flag of Egypt.svg
+South Africa | Africa | file=Flag of South Africa.svg
+Nigeria | Africa | file=Flag of Nigeria.svg
+Kenya | Africa | file=Flag of Kenya.svg
+Israel | Middle East | file=Flag of Israel.svg
+India | Asia | file=Flag of India.svg
+China | Asia | file=Flag of the People's Republic of China.svg
+Japan | Asia | file=Flag of Japan.svg
+South Korea | Asia | file=Flag of South Korea.svg
+Vietnam | Asia | file=Flag of Vietnam.svg
+Thailand | Asia | file=Flag of Thailand.svg
+Philippines | Asia | file=Flag of the Philippines.svg
+Indonesia | Asia | file=Flag of Indonesia.svg
+Australia | Oceania | file=Flag of Australia (converted).svg
+New Zealand | Oceania | file=Flag of New Zealand.svg
+
+# ---------------------------------------------------------------- food
+@candy | Candy | food | candy | food | crop | photo
+Snickers | Mars
+M&M's | Mars
+Reese's Peanut Butter Cups | Hershey's
+Kit Kat | Hershey's / Nestlé
+Twix | Mars
+Hershey bar | Hershey's | name=Hershey's bar
+Skittles (confectionery) | Mars
+Starburst (confectionery) | Mars
+Milky Way (chocolate bar) | Mars
+3 Musketeers (chocolate bar) | Mars
+Butterfinger | Ferrero
+Baby Ruth | Ferrero
+Almond Joy | Hershey's
+Nerds (candy) | Ferrara
+Sour Patch Kids | Mondelez
+Swedish Fish | Mondelez
+Twizzlers | Hershey's
+Jolly Rancher | Hershey's
+Tootsie Roll | Tootsie Roll Industries
+Tootsie Pop | Tootsie Roll Industries
+Laffy Taffy | Ferrara
+Airheads (candy) | Perfetti Van Melle
+Hershey's Kisses | Hershey's
+Milk Duds | Hershey's
+Junior Mints | Tootsie Roll Industries
+Peeps | Just Born
+Candy corn | Halloween candy
+Smarties (tablet candy) | Smarties Candy Co.
+Hershey's Cookies 'n' Creme | Hershey's | name=Cookies 'n' Creme
+Toblerone | Mondelez
+Ferrero Rocher | Ferrero
+Cadbury Creme Egg | Cadbury
+Dum Dums | Spangler
+Pop Rocks | Zeta Espacial
+Gummy bear | Gummy candy
+
+@snacks | Chips & snacks | food | snack | food | crop | photo
+Doritos | Frito-Lay
+Cheetos | Frito-Lay
+Lay's | Frito-Lay
+Pringles | Kellanova
+Fritos | Frito-Lay
+Ruffles (potato chips) | Frito-Lay | name=Ruffles
+Tostitos | Frito-Lay
+Funyuns | Frito-Lay
+Takis | Barcel
+SunChips | Frito-Lay
+Goldfish (cracker) | Pepperidge Farm | name=Goldfish crackers
+Cheez-It | Kellanova
+Ritz Crackers | Mondelez
+Oreo | Mondelez
+Chips Ahoy! | Mondelez
+Pop-Tarts | Kellanova
+Twinkie | Hostess
+Hostess CupCake | Hostess
+Fig Newtons | Mondelez | name=Fig Newtons
+Nutter Butter | Mondelez
+Teddy Grahams | Mondelez
+Rice Krispies Treats | Kellogg's
+Slim Jim (snack food) | Conagra | name=Slim Jim
+Chex Mix | General Mills
+Cracker Jack | Frito-Lay
+Animal cracker | Snack | name=Animal crackers
+Nilla | Mondelez | name=Nilla Wafers
+Fruit Roll-Ups | General Mills
+Gushers | General Mills
+Wheat Thins | Mondelez
+Triscuit | Mondelez
+Cheese puffs | Snack
+Popcorn | Snack
+Pretzel | Snack
+Beef jerky | Snack | name=Beef jerky
+Trail mix | Snack
+Uncrustables | Smucker's
+
+@foods | Foods | food | dish | food | crop
+Pizza | Italy
+Hamburger | USA
+Hot dog | USA
+Taco | Mexico
+Burrito | Mexico
+Sushi | Japan
+Ramen | Japan
+Spaghetti | Italy
+Lasagna | Italy
+Macaroni and cheese | USA
+Pancake | Breakfast
+Waffle | Breakfast
+Doughnut | Bakery | name=Donut
+Bagel | Bakery
+Croissant | France
+French fries | Side dish
+Fried chicken | USA
+Ice cream | Dessert
+Cupcake | Dessert
+Cheesecake | Dessert
+Apple pie | Dessert
+Chocolate chip cookie | Dessert
+Chocolate brownie | Dessert | name=Brownie
+Nachos | Mexico
+Quesadilla | Mexico
+Grilled cheese | USA
+Peanut butter and jelly sandwich | USA | name=PB&J sandwich
+Fried egg | Breakfast
+Bacon | Breakfast
+Pad thai | Thailand
+Fried rice | China
+Dumpling | Asia
+Paella | Spain
+Cinnamon roll | Bakery
+Caesar salad | Salad
+Chicken nugget | USA
+Meatball | Italy
+Clam chowder | USA
+
+@fruits-veggies | Fruits & veggies | food | produce | food | crop
+Apple | Fruit | file=Red Apple.jpg
+Banana | Fruit
+Orange (fruit) | Fruit
+Strawberry | Fruit
+Grape | Fruit
+Watermelon | Fruit
+Pineapple | Fruit
+Mango | Fruit
+Blueberry | Fruit
+Cherry | Fruit
+Peach | Fruit | file=Autumn Red peaches.jpg
+Pear | Fruit
+Lemon | Fruit | file=Lemon - whole and split.jpg
+Lime (fruit) | Fruit
+Kiwifruit | Fruit | name=Kiwi | file=Kiwifruit cross section.jpg
+Coconut | Fruit | file=Kokosnuss-Coconut.jpg
+Avocado | Fruit
+Raspberry | Fruit
+Pomegranate | Fruit
+Papaya | Fruit | file=Papaya cut half.jpg
+Cantaloupe | Fruit | file=Cantaloupe cut and whole.jpg
+Plum | Fruit
+Pitaya | Fruit | name=Dragon fruit
+Carrot | Vegetable
+Broccoli | Vegetable | file=Liat Portal for Foodie Disorder - Broccoli from San Francisco farmers market.jpg
+Tomato | Vegetable
+Potato | Vegetable
+Maize | Vegetable | name=Corn | file=Corn on the cob - Massachusetts.jpg
+Cucumber | Vegetable
+Bell pepper | Vegetable
+Onion | Vegetable
+Garlic | Vegetable | file=Garlic Bulbs (Unsplash).jpg
+Pumpkin | Vegetable
+Eggplant | Vegetable
+Lettuce | Vegetable
+Cauliflower | Vegetable
+Radish | Vegetable
+
+# ---------------------------------------------------------------- stores & restaurants
+@fast-food-chains | Fast-food chains | brands | fast-food | store | crop | photo
+McDonald's | Burgers
+Burger King | Burgers
+Wendy's | Burgers
+Taco Bell | Tacos | file=A modern Taco Bell restaurant in Hiawassee, Georgia.jpg
+KFC | Chicken
+Subway (restaurant) | Subs
+Chick-fil-A | Chicken
+Popeyes | Chicken
+Domino's | Pizza | file=Dominos Pizza New Richmond Wisconsin 21Mar2020 01.jpg
+Pizza Hut | Pizza
+Arby's | Sandwiches
+Sonic Drive-In | Burgers | file=Sonic Drive-In, Pooler.jpg
+Dairy Queen | Ice cream
+Jack in the Box | Burgers
+Carl's Jr. | Burgers
+In-N-Out Burger | Burgers
+Five Guys | Burgers
+Shake Shack | Burgers
+Whataburger | Burgers | file=Whataburger in Thomasville, GA.jpg
+Chipotle Mexican Grill | Burritos
+Panda Express | Chinese
+Panera Bread | Bakery café
+Starbucks | Coffee | file=STARBUCKS COFFEE COCO PARK STORE, SHENZHEN.jpg
+Dunkin' | Donuts
+Krispy Kreme | Donuts
+Culver's | Burgers | file=Culver's, Macon.jpg
+Raising Cane's Chicken Fingers | Chicken | file=Raising Cane's Chicken Fingers, Cane's 1 - The Mothership, Original Cane's Restaurant Facade.jpg
+Wingstop | Wings
+Del Taco | Tacos
+Jersey Mike's Subs | Subs
+Jimmy John's | Subs
+Zaxby's | Chicken
+Cafe Rio | Mexican grill
+Crumbl | Cookies
+
+@restaurants | Sit-down restaurants | brands | restaurant | store | crop | photo
+Olive Garden | Italian
+Applebee's | American
+Chili's | Tex-Mex
+IHOP | Pancakes
+Denny's | Diner
+Red Lobster | Seafood
+Outback Steakhouse | Steak
+Texas Roadhouse | Steak
+The Cheesecake Factory | American
+Buffalo Wild Wings | Wings
+Cracker Barrel | Southern
+Red Robin | Burgers
+TGI Fridays | American
+Waffle House | Diner
+Golden Corral | Buffet
+P. F. Chang's | Chinese
+LongHorn Steakhouse | Steak
+Benihana | Japanese
+Hard Rock Cafe | American
+Rainforest Cafe | American
+Dave & Buster's | Food & games | file=Dave & Buster's Marietta exterior.JPG
+Bob Evans Restaurants | Diner
+Ruth's Chris Steak House | Steak
+
+@stores | Big stores | brands | store | store | crop | photo
+Walmart | Superstore | file=Walmart Supercenter - Stuart, FL.jpg
+Target Corporation | Superstore | name=Target | file=Target store in Stuart, FL.jpg
+Costco | Warehouse club
+The Home Depot | Home improvement | name=Home Depot
+Lowe's | Home improvement
+Best Buy | Electronics | file=BestBuy-EElCaminoReal-MountainViewCA-2026-06-19.jpg
+Walgreens | Pharmacy
+CVS Pharmacy | Pharmacy | name=CVS
+IKEA | Furniture | file=IKEA Halifax 2019.jpg
+Macy's | Department store
+Kohl's | Department store | file=Kohl's- Manitowoc, WI - Flickr - MichaelSteeber.jpg
+Dollar General | Discount | file=Dollar General, Barstow.jpg
+Dollar Tree | Discount
+Sam's Club | Warehouse club | file=Sam's Club Pittsfield Township Michigan.JPG
+7-Eleven | Convenience store
+GameStop | Video games
+Barnes & Noble | Books
+Dick's Sporting Goods | Sporting goods
+Apple Store | Apple products
+Nordstrom | Department store | file=Nordstrom Pacific Centre exterior.jpg
+JCPenney | Department store
+TJ Maxx | Discount clothes
+Ross Stores | Discount clothes | name=Ross
+Old Navy | Clothes
+Staples Inc. | Office supplies | name=Staples
+Michaels | Crafts
+Hobby Lobby | Crafts | file=Storefront of Hobby Lobby store at Brenham Crossing.jpg
+PetSmart | Pets
+Petco | Pets
+Ulta Beauty | Beauty
+Sephora | Beauty
+Bass Pro Shops | Outdoors
+Buc-ee's | Gas station | file=Buc-ee's Sevierville.jpg
+Scheels All Sports | Sporting goods | name=Scheels
+
+@grocery-stores | Grocery stores | brands | grocery | store | crop | photo
+Kroger | Supermarket | file=The exterior of a Kroger Marketplace store in Athens, Georgia 01.jpg
+Trader Joe's | Supermarket
+Whole Foods Market | Supermarket | file=Whole Foods Market in Colonie, New York.jpg
+Aldi | Supermarket
+Publix | Supermarket
+Safeway Inc. | Supermarket | name=Safeway | file=Exterior of Safeway Grocery Store.jpg
+H-E-B | Supermarket | file=H-E-B Grocery Store and Parked Cars, Texas (47550080862).jpg
+Meijer | Supermarket | file=Meijer Acme Township.jpg
+Wegmans | Supermarket | file=Wegmans store in Cherry Hill NJ.jpeg
+Smith's Food and Drug | Supermarket | name=Smith's | file=Smith's Food and Drug store in Provo, Utah.JPG
+Sprouts Farmers Market | Supermarket | name=Sprouts
+Food Lion | Supermarket
+Hy-Vee | Supermarket | file=Hy-Vee at Albert Lea, Minnesota 01.jpg
+WinCo Foods | Supermarket | name=WinCo
+Harris Teeter | Supermarket
+Fred Meyer | Supermarket
+Ralphs | Supermarket
+Stop & Shop | Supermarket | file=Stop and Shop (Lincoln Mall).jpg
+Lidl | Supermarket | file=Lidl store in Pamplona.jpg
+Piggly Wiggly | Supermarket
+King Soopers | Supermarket
+Fry's Food and Drug | Supermarket | name=Fry's
+Giant Eagle | Supermarket | file=Penn Hills Center Giant Eagle 2022-10-22 10-01-15.jpg
+ShopRite (United States) | Supermarket | name=ShopRite
+Winn-Dixie | Supermarket
+
+# ---------------------------------------------------------------- cars
+@sports-cars | Sports cars | cars | sports-car | car | fit
+Ford Mustang | Ford
+Chevrolet Corvette | Chevrolet
+Chevrolet Camaro | Chevrolet
+Dodge Challenger | Dodge
+Dodge Viper | Dodge
+Porsche 911 | Porsche
+Ferrari F40 | Ferrari
+Ferrari LaFerrari | Ferrari | name=LaFerrari
+Ferrari Testarossa | Ferrari
+Lamborghini Countach | Lamborghini
+Lamborghini Aventador | Lamborghini
+Lamborghini Huracán | Lamborghini
+McLaren F1 | McLaren
+McLaren P1 | McLaren
+Bugatti Veyron | Bugatti
+Bugatti Chiron | Bugatti
+Aston Martin DB5 | Aston Martin
+Jaguar E-Type | Jaguar
+Nissan GT-R | Nissan
+Toyota Supra | Toyota
+Mazda MX-5 | Mazda | name=Mazda Miata
+Subaru WRX | Subaru
+Mitsubishi Lancer Evolution | Mitsubishi
+Honda NSX | Honda
+Audi R8 | Audi
+Mercedes-Benz SLS AMG | Mercedes-Benz
+BMW M3 | BMW
+AC Cobra | AC / Shelby | name=Shelby Cobra
+Ford GT | Ford
+Pagani Zonda | Pagani
+Koenigsegg Agera | Koenigsegg
+Lotus Elise | Lotus
+DeLorean DMC-12 | DeLorean | name=DeLorean
+Pontiac Firebird | Pontiac
+Ford GT40 | Ford
+
+@trucks-suvs | Trucks & SUVs | cars | truck | car | fit
+Ford F-Series | Ford | name=Ford F-150
+Chevrolet Silverado | Chevrolet | file=Red 2019-20 Chevrolet Silverado at Canyon Ridge.jpg
+Ram pickup | Ram | name=Ram 1500
+Toyota Tacoma | Toyota
+Toyota Tundra | Toyota
+GMC Sierra | GMC
+Nissan Frontier | Nissan
+Honda Ridgeline | Honda
+Tesla Cybertruck | Tesla
+Rivian R1T | Rivian
+Jeep Wrangler | Jeep
+Ford Bronco | Ford
+Toyota 4Runner | Toyota
+Chevrolet Tahoe | Chevrolet
+Chevrolet Suburban | Chevrolet
+Cadillac Escalade | Cadillac
+Toyota Land Cruiser | Toyota
+Land Rover Defender | Land Rover
+Hummer H1 | Hummer
+Mercedes-Benz G-Class | Mercedes-Benz
+Ford Explorer | Ford
+Jeep Grand Cherokee | Jeep
+Toyota RAV4 | Toyota
+Honda CR-V | Honda
+Subaru Outback | Subaru
+Ford Expedition | Ford
+Lincoln Navigator | Lincoln
+Chevrolet El Camino | Chevrolet
+Ford Maverick (2022) | Ford | name=Ford Maverick
+Hummer H2 | Hummer
+Range Rover | Land Rover
+Kia Telluride | Kia
+
+@classic-everyday-cars | Everyday & classic cars | cars | car | car | fit
+Volkswagen Beetle | Volkswagen
+Ford Model T | Ford
+Mini | Mini | name=Mini Cooper
+Volkswagen Type 2 | Volkswagen | name=VW Bus
+Toyota Prius | Toyota
+Toyota Camry | Toyota
+Honda Civic | Honda
+Honda Accord | Honda
+Toyota Corolla | Toyota
+Tesla Model 3 | Tesla
+Tesla Model S | Tesla
+Tesla Model Y | Tesla
+Volkswagen Golf | Volkswagen
+Fiat 500 | Fiat
+Smart Fortwo | Smart
+Chevrolet Bel Air | Chevrolet
+Ford Thunderbird | Ford
+Chrysler PT Cruiser | Chrysler
+Pontiac Aztek | Pontiac
+Nissan Leaf | Nissan
+Kia Soul | Kia
+Volvo 240 | Volvo
+Citroën 2CV | Citroën
+Ford Crown Victoria | Ford
+Dodge Caravan | Dodge
+Honda Odyssey (North America) | Honda | name=Honda Odyssey
+Chevrolet Impala | Chevrolet
+Subaru Forester | Subaru
+Dodge Charger | Dodge
+Cadillac Eldorado | Cadillac
+Ford Focus | Ford
+Hyundai Elantra | Hyundai
+Mazda3 | Mazda | name=Mazda 3
+Jeep Cherokee (XJ) | Jeep | name=Jeep Cherokee
+
+# ---------------------------------------------------------------- animals
+@wild-animals | Wild animals | animals | animal | animal | crop
+Lion | Africa
+Tiger | Asia
+African bush elephant | Africa | name=Elephant
+Giraffe | Africa | file=Giraffe Ithala KZN South Africa Luca Galuzzi 2004.JPG
+Plains zebra | Africa | name=Zebra
+Gorilla | Africa
+Chimpanzee | Africa
+Giant panda | China
+Polar bear | Arctic
+Grizzly bear | North America
+Koala | Australia
+Hippopotamus | Africa
+White rhinoceros | Africa | name=Rhino
+Cheetah | Africa
+Leopard | Africa & Asia
+Wolf | North America & Eurasia
+Red fox | Worldwide
+Moose | North America
+Bald eagle | North America
+Emperor penguin | Antarctica | name=Penguin
+American flamingo | Americas | name=Flamingo
+Barn owl | Worldwide | name=Owl
+Common bottlenose dolphin | Oceans | name=Dolphin
+Orca | Oceans
+Great white shark | Oceans
+Common octopus | Oceans | name=Octopus
+Sea otter | Pacific
+Brown-throated sloth | South America | name=Sloth
+Dromedary | Africa & Asia | name=Camel
+Nile crocodile | Africa | name=Crocodile
+American alligator | USA | name=Alligator
+Indian peafowl | Asia | name=Peacock
+Raccoon | North America
+Striped skunk | North America | name=Skunk
+American bison | North America | name=Bison
+Meerkat | Africa
+Red panda | Asia
+Humpback whale | Oceans
+Fennec fox | Africa
+Snow leopard | Asia
+
+@dog-breeds | Dog breeds | animals | dog | animal | crop
+Labrador Retriever | Retriever
+Golden Retriever | Retriever
+German Shepherd | Herding
+French Bulldog | Companion
+Bulldog | Companion | file=English Bulldog red & white.jpg
+Poodle | Companion
+Beagle | Hound
+Rottweiler | Working
+Dachshund | Hound
+Pembroke Welsh Corgi | Herding | name=Corgi
+Siberian Husky | Working | name=Husky
+Boxer (dog) | Working
+Great Dane | Working
+Chihuahua (dog) | Toy
+Pug | Toy
+Shih Tzu | Toy
+Yorkshire Terrier | Toy
+Border Collie | Herding
+Australian Shepherd | Herding
+Pomeranian dog | Toy | name=Pomeranian
+Bernese Mountain Dog | Working
+St. Bernard (dog) | Working | name=Saint Bernard
+Dalmatian (dog) | Companion
+Cavalier King Charles Spaniel | Toy
+Shiba Inu | Companion
+Boston Terrier | Companion
+Basset Hound | Hound
+Bichon Frisé | Companion
+Greyhound | Hound
+Chow Chow | Companion
+American Pit Bull Terrier | Terrier | name=Pit bull
+American Cocker Spaniel | Sporting | name=Cocker Spaniel
+Akita (dog breed) | Working | name=Akita | crop=0.25,0.25,0.5
+Newfoundland dog | Working | name=Newfoundland
+Bloodhound | Hound
+Samoyed dog | Working | name=Samoyed
+Shetland Sheepdog | Herding
+Weimaraner | Sporting
+Bull Terrier | Terrier
+
+# ---------------------------------------------------------------- consoles
+@game-consoles | Game consoles | tech | console | gadget | fit | photo
+Nintendo Entertainment System | Nintendo, 1985 | name=NES
+Super Nintendo Entertainment System | Nintendo, 1991 | name=Super Nintendo
+Nintendo 64 | Nintendo, 1996
+GameCube | Nintendo, 2001
+Wii | Nintendo, 2006
+Wii U | Nintendo, 2012
+Nintendo Switch | Nintendo, 2017
+Game Boy | Nintendo, 1989
+Game Boy Color | Nintendo, 1998
+Game Boy Advance | Nintendo, 2001
+Nintendo DS | Nintendo, 2004
+Nintendo 3DS | Nintendo, 2011
+Virtual Boy | Nintendo, 1995
+PlayStation (console) | Sony, 1995 | name=PlayStation | file=PSX-Console-wController.jpg
+PlayStation 2 | Sony, 2000
+PlayStation 3 | Sony, 2006
+PlayStation 4 | Sony, 2013
+PlayStation 5 | Sony, 2020
+PlayStation Portable | Sony, 2005 | name=PSP
+PlayStation Vita | Sony, 2012
+Xbox (console) | Microsoft, 2001 | name=Xbox
+Xbox 360 | Microsoft, 2005
+Xbox One | Microsoft, 2013
+Xbox Series X and Series S | Microsoft, 2020 | name=Xbox Series S
+Sega Genesis | Sega, 1989
+Sega Saturn | Sega, 1995
+Dreamcast | Sega, 1999
+Game Gear | Sega, 1991
+Atari 2600 | Atari, 1977
+Steam Deck | Valve, 2022
+Meta Quest 3 | Meta, 2023
+ColecoVision | Coleco, 1982

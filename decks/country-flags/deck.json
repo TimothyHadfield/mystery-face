@@ -1,0 +1,887 @@
+{
+ "id": "country-flags",
+ "title": "Country flags",
+ "cat": "places",
+ "people": [
+  {
+   "id": "united-states",
+   "name": "United States",
+   "from": "North America",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "flag"
+   ],
+   "pv": 13327234,
+   "img": "img/united-states.webp",
+   "credit": {
+    "author": "Uploaded by Dbenbenn; edited by users such as Zscout370, Jacobolus, Indolences, and Technion.",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_States.svg"
+   },
+   "fame": 100
+  },
+  {
+   "id": "united-kingdom",
+   "name": "United Kingdom",
+   "from": "Europe",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "flag"
+   ],
+   "pv": 6872812,
+   "img": "img/united-kingdom.webp",
+   "credit": {
+    "author": "Original: Acts of Union 1800 Vector: Yaddah",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Kingdom_(3-5).svg"
+   },
+   "fame": 98
+  },
+  {
+   "id": "india",
+   "name": "India",
+   "from": "Asia",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "flag"
+   ],
+   "pv": 6364446,
+   "img": "img/india.webp",
+   "credit": {
+    "author": "Government of India",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_India.svg"
+   },
+   "fame": 95
+  },
+  {
+   "id": "israel",
+   "name": "Israel",
+   "from": "Middle East",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "flag"
+   ],
+   "pv": 5049194,
+   "img": "img/israel.webp",
+   "credit": {
+    "author": "Israel Belkind and Fanny Abramovitch (original) “The Provisional Council of State Proclamation of the Flag of the State of Israel” of 25 Tishrei 5709 (28 October 1948) provides the official specification for the design of the Israeli flag. The color of the Magen David and the stripes of the Israeli flag is not precisely specified by the above legislation. The color depicted in the current version of the image is typical of flags used in Israel today, although individual flags can and do vary. The flag legislation officially specifies dimensions of 220 cm × 160 cm. However, the sizes of actual flags vary (although the aspect ratio is usually retained).",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Israel.svg"
+   },
+   "fame": 93
+  },
+  {
+   "id": "china",
+   "name": "China",
+   "from": "Asia",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "flag"
+   ],
+   "pv": 4782243,
+   "img": "img/china.webp",
+   "credit": {
+    "author": "Zeng Liansong",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_People%27s_Republic_of_China.svg"
+   },
+   "fame": 91
+  },
+  {
+   "id": "canada",
+   "name": "Canada",
+   "from": "North America",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "flag"
+   ],
+   "pv": 4564384,
+   "img": "img/canada.webp",
+   "credit": {
+    "author": "Original: George F. G. Stanley Modified by: The original uploader was Illegitimate Barrister at Wikimedia Commons. The current SVG encoding is a rewrite performed by MapGrid.",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Canada_(Pantone).svg"
+   },
+   "fame": 88
+  },
+  {
+   "id": "australia",
+   "name": "Australia",
+   "from": "Oceania",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "flag"
+   ],
+   "pv": 4539205,
+   "img": "img/australia.webp",
+   "credit": {
+    "author": "Unknown (Vector graphics image by Ian Fieggen) (only minor code changes by uploader.)",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Australia_(converted).svg"
+   },
+   "fame": 86
+  },
+  {
+   "id": "japan",
+   "name": "Japan",
+   "from": "Asia",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "flag"
+   ],
+   "pv": 4269498,
+   "img": "img/japan.webp",
+   "credit": {
+    "author": "Various",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Japan.svg"
+   },
+   "fame": 84
+  },
+  {
+   "id": "germany",
+   "name": "Germany",
+   "from": "Europe",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "flag"
+   ],
+   "pv": 4164498,
+   "img": "img/germany.webp",
+   "credit": {
+    "author": "User:SKopp, User:Madden, and other users",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Germany.svg"
+   },
+   "fame": 82
+  },
+  {
+   "id": "argentina",
+   "name": "Argentina",
+   "from": "South America",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "flag"
+   ],
+   "pv": 3809455,
+   "img": "img/argentina.webp",
+   "credit": {
+    "author": "Manuel Belgrano",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Argentina.svg"
+   },
+   "fame": 79
+  },
+  {
+   "id": "turkey",
+   "name": "Turkey",
+   "from": "Europe & Asia",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "flag"
+   ],
+   "pv": 3729344,
+   "img": "img/turkey.webp",
+   "credit": {
+    "author": "David Benbennick (original author)",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Turkey.svg"
+   },
+   "fame": 77
+  },
+  {
+   "id": "spain",
+   "name": "Spain",
+   "from": "Europe",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "flag"
+   ],
+   "pv": 3664353,
+   "img": "img/spain.webp",
+   "credit": {
+    "author": "RelShot 263, Echando una mano; earlier version was Pedro A. Gracia Fajardo, escudo de Manual de Imagen Institucional de la Administración General del Estado",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Spain.svg"
+   },
+   "fame": 75
+  },
+  {
+   "id": "france",
+   "name": "France",
+   "from": "Europe",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "flag"
+   ],
+   "pv": 3533397,
+   "img": "img/france.webp",
+   "credit": {
+    "author": "Original: Unknown Vector: SKopp",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_France.svg"
+   },
+   "fame": 72
+  },
+  {
+   "id": "brazil",
+   "name": "Brazil",
+   "from": "South America",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "flag"
+   ],
+   "pv": 3488635,
+   "img": "img/brazil.webp",
+   "credit": {
+    "author": "Raimundo Teixeira Mendes",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Brazil.svg"
+   },
+   "fame": 70
+  },
+  {
+   "id": "mexico",
+   "name": "Mexico",
+   "from": "North America",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "flag"
+   ],
+   "pv": 3257978,
+   "img": "img/mexico.webp",
+   "credit": {
+    "author": "Omar Alejandro Covarrubias Neri, 9 April 2006. Based on the 1968 arms by Francisco Eppens Helguera and Juan Manuel Gabino Villascán.",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Mexico.svg"
+   },
+   "fame": 68
+  },
+  {
+   "id": "philippines",
+   "name": "Philippines",
+   "from": "Asia",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "flag"
+   ],
+   "pv": 3224166,
+   "img": "img/philippines.webp",
+   "credit": {
+    "author": "See File history below for details.",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Philippines.svg"
+   },
+   "fame": 65
+  },
+  {
+   "id": "netherlands",
+   "name": "Netherlands",
+   "from": "Europe",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "flag"
+   ],
+   "pv": 3173412,
+   "img": "img/netherlands.webp",
+   "credit": {
+    "author": "Zscout370",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Netherlands.svg"
+   },
+   "fame": 63
+  },
+  {
+   "id": "indonesia",
+   "name": "Indonesia",
+   "from": "Asia",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "flag"
+   ],
+   "pv": 3073327,
+   "img": "img/indonesia.webp",
+   "credit": {
+    "author": "Jayakatwang",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Indonesia.svg"
+   },
+   "fame": 61
+  },
+  {
+   "id": "new-zealand",
+   "name": "New Zealand",
+   "from": "Oceania",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "flag"
+   ],
+   "pv": 2911841,
+   "img": "img/new-zealand.webp",
+   "credit": {
+    "author": "Original: Albert Hastings Markham Vector: Zscout370, Hugh Jass, s. File history",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_New_Zealand.svg"
+   },
+   "fame": 59
+  },
+  {
+   "id": "south-africa",
+   "name": "South Africa",
+   "from": "Africa",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "flag"
+   ],
+   "pv": 2910846,
+   "img": "img/south-africa.webp",
+   "credit": {
+    "author": "Flag design by Frederick Brownell, image by Wikimedia Commons users",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Africa.svg"
+   },
+   "fame": 56
+  },
+  {
+   "id": "switzerland",
+   "name": "Switzerland",
+   "from": "Europe",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "flag"
+   ],
+   "pv": 2767118,
+   "img": "img/switzerland.webp",
+   "credit": {
+    "author": "Original: Unknown Vector: User:Marc Mongenet Credits: User:-xfi- User:Zscout370",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Switzerland.svg"
+   },
+   "fame": 54
+  },
+  {
+   "id": "italy",
+   "name": "Italy",
+   "from": "Europe",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "flag"
+   ],
+   "pv": 2703153,
+   "img": "img/italy.webp",
+   "credit": {
+    "author": "See below.",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Italy.svg"
+   },
+   "fame": 52
+  },
+  {
+   "id": "norway",
+   "name": "Norway",
+   "from": "Europe",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "flag"
+   ],
+   "pv": 2692738,
+   "img": "img/norway.webp",
+   "credit": {
+    "author": "Original: Fredrik Meltzer Vector: Gutten på Hemsen",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Norway.svg"
+   },
+   "fame": 49
+  },
+  {
+   "id": "poland",
+   "name": "Poland",
+   "from": "Europe",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "flag"
+   ],
+   "pv": 2597196,
+   "img": "img/poland.webp",
+   "credit": {
+    "author": "See below.",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Poland.svg"
+   },
+   "fame": 47
+  },
+  {
+   "id": "vietnam",
+   "name": "Vietnam",
+   "from": "Asia",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "flag"
+   ],
+   "pv": 2548358,
+   "img": "img/vietnam.webp",
+   "credit": {
+    "author": "See File history below for details.",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Vietnam.svg"
+   },
+   "fame": 45
+  },
+  {
+   "id": "ukraine",
+   "name": "Ukraine",
+   "from": "Europe",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "flag"
+   ],
+   "pv": 2545825,
+   "img": "img/ukraine.webp",
+   "credit": {
+    "author": "Government of Ukraine",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Ukraine.svg"
+   },
+   "fame": 42
+  },
+  {
+   "id": "sweden",
+   "name": "Sweden",
+   "from": "Europe",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "flag"
+   ],
+   "pv": 2529809,
+   "img": "img/sweden.webp",
+   "credit": {
+    "author": "Jon Harald Søby and others.",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Sweden.svg"
+   },
+   "fame": 40
+  },
+  {
+   "id": "portugal",
+   "name": "Portugal",
+   "from": "Europe",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "flag"
+   ],
+   "pv": 2431703,
+   "img": "img/portugal.webp",
+   "credit": {
+    "author": "Original: Columbano Bordalo Pinheiro (1910; generic design) Vector: Vítor Luís Rodrigues; António Martins-Tuválkin (2004; this specific vector set: see sources)",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Portugal.svg"
+   },
+   "fame": 38
+  },
+  {
+   "id": "egypt",
+   "name": "Egypt",
+   "from": "Africa",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "flag"
+   ],
+   "pv": 2358340,
+   "img": "img/egypt.webp",
+   "credit": {
+    "author": "ErrrrrWhat",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Egypt.svg"
+   },
+   "fame": 36
+  },
+  {
+   "id": "nigeria",
+   "name": "Nigeria",
+   "from": "Africa",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "flag"
+   ],
+   "pv": 2347930,
+   "img": "img/nigeria.webp",
+   "credit": {
+    "author": "Jon Harald Søby.",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Nigeria.svg"
+   },
+   "fame": 33
+  },
+  {
+   "id": "south-korea",
+   "name": "South Korea",
+   "from": "Asia",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "flag"
+   ],
+   "pv": 2329755,
+   "img": "img/south-korea.webp",
+   "credit": {
+    "author": "Original: Government of the Republic of Korea Vector: Great Brightstar and others",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Korea.svg"
+   },
+   "fame": 31
+  },
+  {
+   "id": "thailand",
+   "name": "Thailand",
+   "from": "Asia",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "flag"
+   ],
+   "pv": 2272982,
+   "img": "img/thailand.webp",
+   "credit": {
+    "author": "Zscout370 (talk · contribs)",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Thailand.svg"
+   },
+   "fame": 29
+  },
+  {
+   "id": "belgium",
+   "name": "Belgium",
+   "from": "Europe",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "flag"
+   ],
+   "pv": 2252579,
+   "img": "img/belgium.webp",
+   "credit": {
+    "author": "Dbenbenn and others",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Belgium.svg"
+   },
+   "fame": 26
+  },
+  {
+   "id": "cuba",
+   "name": "Cuba",
+   "from": "Caribbean",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "flag"
+   ],
+   "pv": 2193883,
+   "img": "img/cuba.webp",
+   "credit": {
+    "author": "Miguel Teurbe Tolón and Narciso López",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Cuba.svg"
+   },
+   "fame": 24
+  },
+  {
+   "id": "colombia",
+   "name": "Colombia",
+   "from": "South America",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "flag"
+   ],
+   "pv": 2183477,
+   "img": "img/colombia.webp",
+   "credit": {
+    "author": "See File history below for details.",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Colombia.svg"
+   },
+   "fame": 22
+  },
+  {
+   "id": "denmark",
+   "name": "Denmark",
+   "from": "Europe",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "flag"
+   ],
+   "pv": 2126456,
+   "img": "img/denmark.webp",
+   "credit": {
+    "author": "Madden and others",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Denmark.svg"
+   },
+   "fame": 19
+  },
+  {
+   "id": "iceland",
+   "name": "Iceland",
+   "from": "Europe",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "flag"
+   ],
+   "pv": 2067173,
+   "img": "img/iceland.webp",
+   "credit": {
+    "author": "Original: Matthías Þórðarson Vector: Árni Dagur and Magasjukur2",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Iceland.svg"
+   },
+   "fame": 17
+  },
+  {
+   "id": "ireland",
+   "name": "Ireland",
+   "from": "Europe",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "flag"
+   ],
+   "pv": 1952982,
+   "img": "img/ireland.webp",
+   "credit": {
+    "author": "Éire",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Ireland.svg"
+   },
+   "fame": 15
+  },
+  {
+   "id": "greece",
+   "name": "Greece",
+   "from": "Europe",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "flag"
+   ],
+   "pv": 1925402,
+   "img": "img/greece.webp",
+   "credit": {
+    "author": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Greece.svg"
+   },
+   "fame": 13
+  },
+  {
+   "id": "finland",
+   "name": "Finland",
+   "from": "Europe",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "flag"
+   ],
+   "pv": 1882760,
+   "img": "img/finland.webp",
+   "credit": {
+    "author": "Unknown",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Finland.svg"
+   },
+   "fame": 10
+  },
+  {
+   "id": "chile",
+   "name": "Chile",
+   "from": "South America",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "flag"
+   ],
+   "pv": 1475770,
+   "img": "img/chile.webp",
+   "credit": {
+    "author": "See file history below for details.",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Chile.svg"
+   },
+   "fame": 8
+  },
+  {
+   "id": "jamaica",
+   "name": "Jamaica",
+   "from": "Caribbean",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "flag"
+   ],
+   "pv": 1341485,
+   "img": "img/jamaica.webp",
+   "credit": {
+    "author": "The SVG code is valid. This vector image was created with Inkscape by SKopp, and then manually edited by Zscout370, Madden and others.",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Jamaica.svg"
+   },
+   "fame": 6
+  },
+  {
+   "id": "peru",
+   "name": "Peru",
+   "from": "South America",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "flag"
+   ],
+   "pv": 1292196,
+   "img": "img/peru.webp",
+   "credit": {
+    "author": "David Benbennick",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Peru.svg"
+   },
+   "fame": 3
+  },
+  {
+   "id": "kenya",
+   "name": "Kenya",
+   "from": "Africa",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "flag"
+   ],
+   "pv": 1236063,
+   "img": "img/kenya.webp",
+   "credit": {
+    "author": "User:Pumbaa80",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Kenya.svg"
+   },
+   "fame": 1
+  }
+ ]
+}

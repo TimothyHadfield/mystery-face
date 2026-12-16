@@ -1,0 +1,867 @@
+{
+ "id": "world-landmarks",
+ "title": "World landmarks",
+ "cat": "places",
+ "people": [
+  {
+   "id": "sagrada-familia",
+   "name": "Sagrada Família",
+   "from": "Barcelona, Spain",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "landmark"
+   ],
+   "pv": 2352176,
+   "img": "img/sagrada-familia.webp",
+   "credit": {
+    "author": "ProtoplasmaKid",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fachada_de_la_Sagrada_Familia_-_2026_-_a.jpg"
+   },
+   "fame": 100
+  },
+  {
+   "id": "burj-khalifa",
+   "name": "Burj Khalifa",
+   "from": "Dubai, UAE",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "landmark"
+   ],
+   "pv": 1642628,
+   "img": "img/burj-khalifa.webp",
+   "credit": {
+    "author": "imran shahabuddin",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Burj_Khalifa_(worlds_tallest_building)_and_the_Dubai_skyline_(25781049892).jpg"
+   },
+   "fame": 98
+  },
+  {
+   "id": "taj-mahal",
+   "name": "Taj Mahal",
+   "from": "Agra, India",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "landmark"
+   ],
+   "pv": 1548179,
+   "img": "img/taj-mahal.webp",
+   "credit": {
+    "author": "Yann; edited by Jim Carter",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_(Edited).jpeg"
+   },
+   "fame": 95
+  },
+  {
+   "id": "eiffel-tower",
+   "name": "Eiffel Tower",
+   "from": "Paris, France",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "landmark"
+   ],
+   "pv": 1464493,
+   "img": "img/eiffel-tower.webp",
+   "credit": {
+    "author": "Benh LIEU SONG",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Tour_Eiffel_Wikimedia_Commons_(cropped).jpg"
+   },
+   "fame": 93
+  },
+  {
+   "id": "statue-of-liberty",
+   "name": "Statue of Liberty",
+   "from": "New York, USA",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "landmark"
+   ],
+   "pv": 1444513,
+   "img": "img/statue-of-liberty.webp",
+   "credit": {
+    "author": "AskALotl",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Front_view_of_Statue_of_Liberty_(cropped).jpg"
+   },
+   "fame": 91
+  },
+  {
+   "id": "mount-rushmore",
+   "name": "Mount Rushmore",
+   "from": "South Dakota, USA",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "landmark"
+   ],
+   "pv": 1424736,
+   "img": "img/mount-rushmore.webp",
+   "credit": {
+    "author": "Thomas Wolf, www.foto-tw.de",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mount_Rushmore_detail_view_(100MP).jpg"
+   },
+   "fame": 88
+  },
+  {
+   "id": "great-wall-of-china",
+   "name": "Great Wall of China",
+   "from": "China",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "landmark"
+   ],
+   "pv": 1410973,
+   "img": "img/great-wall-of-china.webp",
+   "credit": {
+    "author": "Severin.stalder",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Great_Wall_of_China_at_Jinshanling-edit.jpg"
+   },
+   "fame": 86
+  },
+  {
+   "id": "machu-picchu",
+   "name": "Machu Picchu",
+   "from": "Peru",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "landmark"
+   ],
+   "pv": 1224156,
+   "img": "img/machu-picchu.webp",
+   "credit": {
+    "author": "Draceane",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Machu_Picchu,_2023_(012).jpg"
+   },
+   "fame": 84
+  },
+  {
+   "id": "colosseum",
+   "name": "Colosseum",
+   "from": "Rome, Italy",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "landmark"
+   ],
+   "pv": 1200104,
+   "img": "img/colosseum.webp",
+   "credit": {
+    "author": "FeaturedPics",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg"
+   },
+   "fame": 81
+  },
+  {
+   "id": "stonehenge",
+   "name": "Stonehenge",
+   "from": "England, UK",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "landmark"
+   ],
+   "pv": 1123081,
+   "img": "img/stonehenge.webp",
+   "credit": {
+    "author": "garethwiscombe",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Stonehenge2007_07_30.jpg"
+   },
+   "fame": 79
+  },
+  {
+   "id": "empire-state-building",
+   "name": "Empire State Building",
+   "from": "New York, USA",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "landmark"
+   ],
+   "pv": 1112588,
+   "img": "img/empire-state-building.webp",
+   "credit": {
+    "author": "Sam Valadi",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Empire_State_Building_(aerial_view).jpg"
+   },
+   "fame": 76
+  },
+  {
+   "id": "great-pyramid-of-giza",
+   "name": "Great Pyramid of Giza",
+   "from": "Giza, Egypt",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "landmark"
+   ],
+   "pv": 1070023,
+   "img": "img/great-pyramid-of-giza.webp",
+   "credit": {
+    "author": "Douwe C. van der Zee",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg"
+   },
+   "fame": 74
+  },
+  {
+   "id": "white-house",
+   "name": "White House",
+   "from": "Washington, D.C., USA",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "landmark"
+   ],
+   "pv": 1042297,
+   "img": "img/white-house.webp",
+   "credit": {
+    "author": "Nishkid64",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:North_Fa%C3%A7ade_White_House.JPG"
+   },
+   "fame": 72
+  },
+  {
+   "id": "hagia-sophia",
+   "name": "Hagia Sophia",
+   "from": "Istanbul, Turkey",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "landmark"
+   ],
+   "pv": 1016662,
+   "img": "img/hagia-sophia.webp",
+   "credit": {
+    "author": "Adli Wahid",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_(228968325).jpeg"
+   },
+   "fame": 69
+  },
+  {
+   "id": "petra",
+   "name": "Petra",
+   "from": "Jordan",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "landmark"
+   ],
+   "pv": 901156,
+   "img": "img/petra.webp",
+   "credit": {
+    "author": "Azurfrog",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Al_Deir_Petra.JPG"
+   },
+   "fame": 67
+  },
+  {
+   "id": "angkor-wat",
+   "name": "Angkor Wat",
+   "from": "Cambodia",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "landmark"
+   ],
+   "pv": 841754,
+   "img": "img/angkor-wat.webp",
+   "credit": {
+    "author": "Bjørn Christian Tørrissen",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Angkor_Wat.jpg"
+   },
+   "fame": 65
+  },
+  {
+   "id": "neuschwanstein-castle",
+   "name": "Neuschwanstein Castle",
+   "from": "Bavaria, Germany",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "landmark"
+   ],
+   "pv": 809367,
+   "img": "img/neuschwanstein-castle.webp",
+   "credit": {
+    "author": "AuHaidhausen",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Schloss_Neuschwanstein_(45_mm).jpg"
+   },
+   "fame": 62
+  },
+  {
+   "id": "christ-the-redeemer",
+   "name": "Christ the Redeemer",
+   "from": "Rio de Janeiro, Brazil",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "landmark"
+   ],
+   "pv": 749246,
+   "img": "img/christ-the-redeemer.webp",
+   "credit": {
+    "author": "Arne Müseler",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Christ_the_Redeemer_-_Cristo_Redentor.jpg"
+   },
+   "fame": 60
+  },
+  {
+   "id": "mount-fuji",
+   "name": "Mount Fuji",
+   "from": "Japan",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "landmark"
+   ],
+   "pv": 727989,
+   "img": "img/mount-fuji.webp",
+   "credit": {
+    "author": "Suicasmo",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg"
+   },
+   "fame": 58
+  },
+  {
+   "id": "buckingham-palace",
+   "name": "Buckingham Palace",
+   "from": "London, UK",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "landmark"
+   ],
+   "pv": 673190,
+   "img": "img/buckingham-palace.webp",
+   "credit": {
+    "author": "Julian Herzog (Website)",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Buckingham_Palace_London_Morning_2020_01_(cropped).jpg"
+   },
+   "fame": 55
+  },
+  {
+   "id": "notre-dame",
+   "name": "Notre-Dame",
+   "from": "Paris, France",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "landmark"
+   ],
+   "pv": 654739,
+   "img": "img/notre-dame.webp",
+   "credit": {
+    "author": "Ali Sabbagh",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Notre-Dame_de_Paris,_4_October_2017.jpg"
+   },
+   "fame": 53
+  },
+  {
+   "id": "golden-gate-bridge",
+   "name": "Golden Gate Bridge",
+   "from": "San Francisco, USA",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "landmark"
+   ],
+   "pv": 647929,
+   "img": "img/golden-gate-bridge.webp",
+   "credit": {
+    "author": "Frank Schulenburg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_as_seen_from_Battery_East.jpg"
+   },
+   "fame": 50
+  },
+  {
+   "id": "forbidden-city",
+   "name": "Forbidden City",
+   "from": "Beijing, China",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "landmark"
+   ],
+   "pv": 647199,
+   "img": "img/forbidden-city.webp",
+   "credit": {
+    "author": "Morio",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Meridian_Gate_(Forbidden_City)_2015_August.jpg"
+   },
+   "fame": 48
+  },
+  {
+   "id": "parthenon",
+   "name": "Parthenon",
+   "from": "Athens, Greece",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "landmark"
+   ],
+   "pv": 642361,
+   "img": "img/parthenon.webp",
+   "credit": {
+    "author": "Steve Swayne",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Parthenon_in_Athens.jpg"
+   },
+   "fame": 46
+  },
+  {
+   "id": "big-ben",
+   "name": "Big Ben",
+   "from": "London, UK",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "landmark"
+   ],
+   "pv": 637077,
+   "img": "img/big-ben.webp",
+   "credit": {
+    "author": "Christian David",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Elizabeth_Tower_and_the_north_front_of_the_Palace_of_Westminster,_London.jpg"
+   },
+   "fame": 43
+  },
+  {
+   "id": "chichen-itza",
+   "name": "Chichen Itza",
+   "from": "Mexico",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "landmark"
+   ],
+   "pv": 622282,
+   "img": "img/chichen-itza.webp",
+   "credit": {
+    "author": "Daniel Schwen",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chichen_Itza_3.jpg"
+   },
+   "fame": 41
+  },
+  {
+   "id": "niagara-falls",
+   "name": "Niagara Falls",
+   "from": "USA & Canada",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "landmark"
+   ],
+   "pv": 621069,
+   "img": "img/niagara-falls.webp",
+   "credit": {
+    "author": "Saffron Blaze",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:3Falls_Niagara.jpg"
+   },
+   "fame": 39
+  },
+  {
+   "id": "arc-de-triomphe",
+   "name": "Arc de Triomphe",
+   "from": "Paris, France",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "landmark"
+   ],
+   "pv": 603658,
+   "img": "img/arc-de-triomphe.webp",
+   "credit": {
+    "author": "ZeusUpsistos",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Arc_de_Triomphe_-_Ao%C3%BBt_2026.jpg"
+   },
+   "fame": 36
+  },
+  {
+   "id": "leaning-tower-of-pisa",
+   "name": "Leaning Tower of Pisa",
+   "from": "Pisa, Italy",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "landmark"
+   ],
+   "pv": 591775,
+   "img": "img/leaning-tower-of-pisa.webp",
+   "credit": {
+    "author": "Arne Müseler",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Italy_-_Pisa_-_Leaning_Tower.jpg"
+   },
+   "fame": 34
+  },
+  {
+   "id": "alhambra",
+   "name": "Alhambra",
+   "from": "Granada, Spain",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "landmark"
+   ],
+   "pv": 561410,
+   "img": "img/alhambra.webp",
+   "credit": {
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Granada_-_View_from_Mirador_de_San_Nicol%C3%A1s_-_02.jpg"
+   },
+   "fame": 32
+  },
+  {
+   "id": "trevi-fountain",
+   "name": "Trevi Fountain",
+   "from": "Rome, Italy",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "landmark"
+   ],
+   "pv": 483472,
+   "img": "img/trevi-fountain.webp",
+   "credit": {
+    "author": "NikonZ7II",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Trevi_Fountain_-_Roma.jpg"
+   },
+   "fame": 29
+  },
+  {
+   "id": "cn-tower",
+   "name": "CN Tower",
+   "from": "Toronto, Canada",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "landmark"
+   ],
+   "pv": 460912,
+   "img": "img/cn-tower.webp",
+   "credit": {
+    "author": "Wladyslaw",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Toronto_-_ON_-_Toronto_Harbourfront7.jpg"
+   },
+   "fame": 27
+  },
+  {
+   "id": "moai",
+   "name": "Moai",
+   "from": "Easter Island, Chile",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "landmark"
+   ],
+   "pv": 447586,
+   "img": "img/moai.webp",
+   "credit": {
+    "author": "Ian Sewell",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:AhuTongariki.JPG"
+   },
+   "fame": 25
+  },
+  {
+   "id": "sydney-opera-house",
+   "name": "Sydney Opera House",
+   "from": "Sydney, Australia",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "landmark"
+   ],
+   "pv": 426052,
+   "img": "img/sydney-opera-house.webp",
+   "credit": {
+    "author": "Mfield, Matthew Field, http://www.photography.mattfield.com",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sydney_opera_house_side_view.jpg"
+   },
+   "fame": 22
+  },
+  {
+   "id": "great-sphinx-of-giza",
+   "name": "Great Sphinx of Giza",
+   "from": "Giza, Egypt",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "landmark"
+   ],
+   "pv": 417975,
+   "img": "img/great-sphinx-of-giza.webp",
+   "credit": {
+    "author": "Hesham Ebaid",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Sphinx_with_the_third_pyramid.jpg"
+   },
+   "fame": 20
+  },
+  {
+   "id": "tower-bridge",
+   "name": "Tower Bridge",
+   "from": "London, UK",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "landmark"
+   ],
+   "pv": 354900,
+   "img": "img/tower-bridge.webp",
+   "credit": {
+    "author": "Fuzzypiggy",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_at_Dawn.jpg"
+   },
+   "fame": 18
+  },
+  {
+   "id": "brandenburg-gate",
+   "name": "Brandenburg Gate",
+   "from": "Berlin, Germany",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "landmark"
+   ],
+   "pv": 336904,
+   "img": "img/brandenburg-gate.webp",
+   "credit": {
+    "author": "Thomas Wolf, www.foto-tw.de",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_abends.jpg"
+   },
+   "fame": 15
+  },
+  {
+   "id": "hollywood-sign",
+   "name": "Hollywood Sign",
+   "from": "Los Angeles, USA",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "landmark"
+   ],
+   "pv": 280347,
+   "img": "img/hollywood-sign.webp",
+   "credit": {
+    "author": "Gnaphron",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hollywood_sign_(8485145044).jpg"
+   },
+   "fame": 13
+  },
+  {
+   "id": "saint-basil-s-cathedral",
+   "name": "Saint Basil's Cathedral",
+   "from": "Moscow, Russia",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "landmark"
+   ],
+   "pv": 265167,
+   "img": "img/saint-basil-s-cathedral.webp",
+   "credit": {
+    "author": "Tsy1980",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Saint_Basil%27s_Cathedral_in_Moscow.jpg"
+   },
+   "fame": 10
+  },
+  {
+   "id": "space-needle",
+   "name": "Space Needle",
+   "from": "Seattle, USA",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "landmark"
+   ],
+   "pv": 241705,
+   "img": "img/space-needle.webp",
+   "credit": {
+    "author": "Jordon Kalilich",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Space_Needle_2011-07-04.jpg"
+   },
+   "fame": 8
+  },
+  {
+   "id": "lincoln-memorial",
+   "name": "Lincoln Memorial",
+   "from": "Washington, D.C., USA",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "landmark"
+   ],
+   "pv": 240088,
+   "img": "img/lincoln-memorial.webp",
+   "credit": {
+    "author": "Martin Falbisoner",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lincoln_Memorial_east_side.JPG"
+   },
+   "fame": 6
+  },
+  {
+   "id": "tokyo-tower",
+   "name": "Tokyo Tower",
+   "from": "Tokyo, Japan",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "landmark"
+   ],
+   "pv": 238756,
+   "img": "img/tokyo-tower.webp",
+   "credit": {
+    "author": "Akonnchiroll",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tokyo_Tower_2023.jpg"
+   },
+   "fame": 3
+  },
+  {
+   "id": "salt-lake-temple",
+   "name": "Salt Lake Temple",
+   "from": "Salt Lake City, USA",
+   "gender": "x",
+   "kind": "place",
+   "tags": [
+    "places",
+    "landmark"
+   ],
+   "pv": 137031,
+   "img": "img/salt-lake-temple.webp",
+   "credit": {
+    "author": "Acroterion",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Salt_Lake_Temple_UT2.jpg"
+   },
+   "fame": 1
+  }
+ ]
+}

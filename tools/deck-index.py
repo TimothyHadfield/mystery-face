@@ -14,7 +14,7 @@ DECKS = os.path.join(ROOT, "decks")
 LEGACY = {"mixed": "mix", "movies": "film", "characters": "characters", "music": "music",
           "sports": "sports", "history": "politics", "cartoons": "animated"}
 CATS = ["mix", "sports", "politics", "science", "books", "film", "music", "internet",
-        "characters", "animated", "games"]
+        "characters", "animated", "games", "places", "food", "brands", "cars", "animals", "tech"]
 CHARACTER_CATS = {"characters", "animated", "games"}
 ID = re.compile(r"^[a-z0-9-]{1,40}$")
 

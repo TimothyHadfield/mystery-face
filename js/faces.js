@@ -14,8 +14,16 @@ const loading = new Map();
 // Categories (docs/library-plan.md). Each one is also a broad group "cat:<cat>" = every deck with that cat.
 export const CATS = { sports: 'Sports', politics: 'History & Politics', science: 'Science & Inventors', books: 'Books & Art',
   film: 'Movie & TV stars', music: 'Music', internet: 'Internet & Business', characters: 'Movie & TV characters',
-  animated: 'Animated & Cartoons', games: 'Video games', mix: 'Mixed' };
+  animated: 'Animated & Cartoons', games: 'Video games',
+  places: 'Places', food: 'Food & Snacks', brands: 'Stores & Restaurants', cars: 'Cars & Trucks', animals: 'Animals', tech: 'Gadgets',
+  mix: 'Mixed' };
 export const CHARACTER_CATS = new Set(['characters', 'animated', 'games']);
+// Things, not people (Tim, 2026-12-16: "non-character categories ... places, snacks, stores, cars")
+export const THING_CATS = new Set(['places', 'food', 'brands', 'cars', 'animals', 'tech']);
+/** A deck card that is a thing (its group's category is a thing category); custom people never are. */
+export const isThing = (id) => { const s = String(id || ''); if (s.startsWith('c/')) return false; const d = indexOf(s.split('/')[0]); return !!d && THING_CATS.has(d.cat); };
+/** Every card on the board is a thing: the game says "card" instead of "face". */
+export const allThings = (ids) => Array.isArray(ids) && ids.length > 0 && ids.every(isThing);
 
 export async function loadIndex() {
   if (INDEX) return INDEX;

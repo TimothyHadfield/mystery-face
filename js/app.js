@@ -10,7 +10,7 @@ import * as PPL from './people.js';
 import * as ACCT from './account.js';
 import * as SORT from './sorter.js';
 
-const BUILD = '2026-12-16.1';
+const BUILD = '2026-12-16.2';
 const ONLINE_JS = './online.js?v=9e5f984d';
 const KEY = 'mystery-face:v1';
 const $ = (s, r = document) => r.querySelector(s);
@@ -807,15 +807,20 @@ function stuckSheet(g) {
   const key = `${U.swapSeq || 0}:${JSON.stringify(st)}`;
   if (U.stuckSeen === key || U.sheet) return;
   U.stuckSeen = key;
-  const n = st.idx.length, them = n === 1 ? 'it' : 'them';
-  sheet(`<h3>Out of new faces</h3>
-    <p class="muted">Every face left in your groups has been shown, so ${n === 1 ? '1 face' : n + ' faces'} couldn't be swapped.</p>
-    ${st.recycle ? `<p class="small"><b>Recycle:</b> faces you swapped away can come back.</p>` : ''}
-    <p class="small"><b>Remove:</b> take ${them} off the board (${g.pub.board.length - Math.min(n, g.pub.board.length - 2)} faces left).</p>
+  const n = st.idx.length, them = n === 1 ? 'it' : 'them', w = wordsOf(g.pub.board);
+  sheet(`<h3>Out of new ${w.faces}</h3>
+    <p class="muted">Every ${w.face} left in your groups has been shown, so ${n === 1 ? '1 ' + w.face : n + ' ' + w.faces} couldn't be swapped.</p>
+    ${st.recycle ? `<p class="small"><b>Recycle:</b> ${w.faces} you swapped away can come back.</p>` : ''}
+    <p class="small"><b>Remove:</b> take ${them} off the board (${g.pub.board.length - Math.min(n, g.pub.board.length - 2)} ${w.faces} left).</p>
     <div class="row end"><button class="btn" data-act="sheetx">Keep ${them}</button>${st.recycle ? '<button class="btn" data-act="stuckrec">Recycle</button>' : ''}<button class="btn main" data-act="stuckrem">Remove</button></div>`);
 }
 
 const ANS = { yes: 'Yes', no: 'No', unsure: 'Not sure' };
+// A board of only things (places, food, stores, cars...: Tim, 2026-12-16) says "card" where a board of
+// people says "face". Any person on the board keeps the face words.
+const wordsOf = (board) => (FC.allThings(board)
+  ? { face: 'card', faces: 'cards', Face: 'Card', someone: 'one', who: 'what' }
+  : { face: 'face', faces: 'faces', Face: 'Face', someone: 'someone', who: 'who' });
 function lastQA(pub) {
   const e = [...pub.log].reverse().find((x) => !('guess' in x));
   return e;
@@ -825,6 +830,7 @@ function lastQA(pub) {
 function stepFor(g) {
   const p = g.pub, N = g.names;
   const L = g.kind === 'local';
+  const w = wordsOf(p.board);
   const meAct = (seat) => (L ? g.toAct.includes(seat) : g.toAct.includes(g.me) && seat === g.me);
   const nm = (s) => (L ? N[s] : s === g.me ? 'You' : N[s]);
   const opp = L ? null : other(g.me);
@@ -838,8 +844,8 @@ function stepFor(g) {
       const waitTxt = L ? '' : p.ready[opp] ? `${esc(N[opp])} is ready.` : `${esc(N[opp])} is looking…`;
       const fresh = mine && (p.fresh || []).length;
       return {
-        text: mine ? (fresh ? `<b>New faces are lit up.</b> Don't want one? Tap it, then Swap.` : `<b>Don't want someone this time?</b> Tap them, then Swap.`) : `Waiting for ${esc(N[opp])}…`,
-        sub: mine ? `${p.spare} spare face${p.spare === 1 ? '' : 's'} left. ${waitTxt}` : '',
+        text: mine ? (fresh ? `<b>New ${w.faces} are lit up.</b> Don't want one? Tap it, then Swap.` : `<b>Don't want ${w.someone} this time?</b> Tap them, then Swap.`) : `Waiting for ${esc(N[opp])}…`,
+        sub: mine ? `${p.spare} spare ${p.spare === 1 ? w.face : w.faces} left. ${waitTxt}` : '',
         dock: mine ? `<button class="btn" data-act="swap" ${nMarked ? '' : 'disabled'}>${nMarked ? `Swap ${nMarked} marked` : 'Swap marked'}</button><button class="btn main" data-act="ready">Ready</button>` : '',
       };
     }
@@ -848,17 +854,17 @@ function stepFor(g) {
         const who = S.play.pick;
         if (who === null || who === undefined) {
           const next = [0, 1].find((i) => !p.commits[i]);
-          return { cover: { title: `${N[other(next)]}, look away`, text: `${N[next]} picks a mystery face.`, btn: `I'm ${N[next]}`, act: 'pickstart', v: next } };
+          return { cover: { title: `${N[other(next)]}, look away`, text: `${N[next]} picks a mystery ${w.face}.`, btn: `I'm ${N[next]}`, act: 'pickstart', v: next } };
         }
-        return { text: `<b>${N[who]}:</b> tap your mystery face`, dock: `<button class="btn" data-act="random">Random</button><button class="btn main" data-act="lockin" ${U.pickSel >= 0 ? '' : 'disabled'}>Lock in${U.pickSel >= 0 ? ': ' + esc(FC.face(p.board[U.pickSel]).name) : ''}</button>`, picking: true };
+        return { text: `<b>${N[who]}:</b> tap your mystery ${w.face}`, dock: `<button class="btn" data-act="random">Random</button><button class="btn main" data-act="lockin" ${U.pickSel >= 0 ? '' : 'disabled'}>Lock in${U.pickSel >= 0 ? ': ' + esc(FC.face(p.board[U.pickSel]).name) : ''}</button>`, picking: true };
       }
       if (p.commits[g.me]) return { text: `Locked in. Waiting for ${esc(N[opp])} to pick…` };
-      return { text: '<b>Pick your mystery face</b>', sub: `${esc(N[opp])} has to guess it.`, dock: `<button class="btn" data-act="random">Random</button><button class="btn main" data-act="lockin" ${U.pickSel >= 0 ? '' : 'disabled'}>Lock in${U.pickSel >= 0 ? ': ' + esc(FC.face(p.board[U.pickSel]).name) : ''}</button>`, picking: true };
+      return { text: `<b>Pick your mystery ${w.face}</b>`, sub: `${esc(N[opp])} has to guess it.`, dock: `<button class="btn" data-act="random">Random</button><button class="btn main" data-act="lockin" ${U.pickSel >= 0 ? '' : 'disabled'}>Lock in${U.pickSel >= 0 ? ': ' + esc(FC.face(p.board[U.pickSel]).name) : ''}</button>`, picking: true };
     }
     case 'ask': {
       const t = p.turn;
       if (U.guessing && meAct(t)) return guessStep(g, t);
-      if (L) return { text: `<b>${N[t]}:</b> ask out loud, flip faces, then Asked`, sub: 'Or tap Guess to name their face.', dock: `<button class="btn" data-act="guess">Guess</button><button class="btn main" data-act="asked">Asked · ${leftCount(g, t)} left</button>`, board: t, flipping: true };
+      if (L) return { text: `<b>${N[t]}:</b> ask out loud, flip ${w.faces}, then Asked`, sub: `Or tap Guess to name their ${w.face}.`, dock: `<button class="btn" data-act="guess">Guess</button><button class="btn main" data-act="asked">Asked · ${leftCount(g, t)} left</button>`, board: t, flipping: true };
       if (t !== g.me) return { text: `${esc(N[t])} is asking…`, sub: q && q.a ? `Last: ${esc(nm(q.by))} asked ${qtxt}: ${ANS[q.a]}` : '' };
       return { text: '<b>Your turn:</b> ask a yes/no question', ask: true, dock: '' };
     }
@@ -873,23 +879,23 @@ function stepFor(g) {
       const left = leftCount(g, t);
       if (U.guessing && meAct(t)) return guessStep(g, t);
       const said = q && q.a ? `${L ? N[other(t)] : esc(N[other(t)])} said <b>${ANS[q.a]}</b>${q.q ? ` to ${qtxt}` : ''}.` : '';
-      if (L) return { text: `<b>${N[t]}:</b> flip faces down, then Next`, sub: said, dock: `<button class="btn main" data-act="done">Next · ${left} left</button>`, board: t, flipping: true };
-      if (t !== g.me) return { text: `${esc(N[t])} is flipping faces…`, sub: q ? `You said ${ANS[q.a] || ''} to ${qtxt}` : '' };
-      return { text: said || 'Flip faces down', sub: 'Tap faces it can\'t be, then Next.', dock: `<button class="btn main" data-act="done">Next · ${left} left</button>`, flipping: true };
+      if (L) return { text: `<b>${N[t]}:</b> flip ${w.faces} down, then Next`, sub: said, dock: `<button class="btn main" data-act="done">Next · ${left} left</button>`, board: t, flipping: true };
+      if (t !== g.me) return { text: `${esc(N[t])} is flipping ${w.faces}…`, sub: q ? `You said ${ANS[q.a] || ''} to ${qtxt}` : '' };
+      return { text: said || `Flip ${w.faces} down`, sub: `Tap ${w.faces} it can't be, then Next.`, dock: `<button class="btn main" data-act="done">Next · ${left} left</button>`, flipping: true };
     }
     case 'verdict': {
       const by = p.pending.by;
       const nmF = esc(FC.face(p.pending.face).name);
-      if (!L && by !== g.me && !secretOf(g, g.me)) return { text: `${esc(N[by])} guesses <b>${nmF}</b>. Is that your face?`, dock: `<button class="btn" data-act="verdict" data-v="0">No</button><button class="btn main" data-act="verdict" data-v="1">Yes</button>` };
+      if (!L && by !== g.me && !secretOf(g, g.me)) return { text: `${esc(N[by])} guesses <b>${nmF}</b>. Is that your ${w.face}?`, dock: `<button class="btn" data-act="verdict" data-v="0">No</button><button class="btn main" data-act="verdict" data-v="1">Yes</button>` };
       return { text: `${by === g.me ? 'You guess' : esc(N[by]) + ' guesses'} <b>${nmF}</b>…`, sub: 'Checking…' };
     }
-    case 'reveal': return { text: 'Showing both faces…' };
+    case 'reveal': return { text: `Showing both ${w.faces}…` };
   }
   return { text: '' };
 }
 function guessStep(g, t) {
   const p = g.pub;
-  return { text: '<b>Guess:</b> tap who you think it is', sub: 'Wrong: they get a red X and the turn passes.', dock: `<button class="btn" data-act="guessx">Cancel</button>`, guessing: true, board: t };
+  return { text: `<b>Guess:</b> tap ${wordsOf(p.board).who} you think it is`, sub: 'Wrong: they get a red X and the turn passes.', dock: `<button class="btn" data-act="guessx">Cancel</button>`, guessing: true, board: t };
 }
 const answerBtns = () => `<button class="btn ans" data-act="answer" data-v="yes">Yes</button><button class="btn ans" data-act="answer" data-v="no">No</button><button class="btn ans" data-act="answer" data-v="unsure">Not sure</button>`;
 function leftCount(g, seat) {
@@ -959,13 +965,14 @@ function renderGame(el, g) {
 
 function myFaceChip(g, seat) {
   const sec = secretOf(g, seat);
-  if (!sec) return `<button class="mychip none" data-act="nosecret"><span class="nt" style="--h:220">?</span><em>Your face</em></button>`;
+  const w = wordsOf(g.pub.board);
+  if (!sec) return `<button class="mychip none" data-act="nosecret"><span class="nt" style="--h:220">?</span><em>Your ${w.face}</em></button>`;
   // Online, the face stays covered until you tap it, then shows for a few seconds (Tim, 2026-11-19: "you also
   // have to click your hidden selected character in order to reveal them temporarily, just in case you're
   // playing in person, on seperate devices"). Tap again while it shows = the big view.
-  if (Date.now() >= (U.revealUntil || 0)) return `<button class="mychip hid" data-act="revealme" aria-label="Your face (hidden): tap to see it"><span class="nt mc-cover">?</span><em>Tap</em></button>`;
+  if (Date.now() >= (U.revealUntil || 0)) return `<button class="mychip hid" data-act="revealme" aria-label="Your ${w.face} (hidden): tap to see it"><span class="nt mc-cover">?</span><em>Tap</em></button>`;
   const f = FC.face(sec.face);
-  return `<button class="mychip" data-act="zoomme" aria-label="Your face: ${esc(f.name)}"><span class="ph">${FC.picHTML(f)}</span><em>${esc(f.name)}</em></button>`;
+  return `<button class="mychip" data-act="zoomme" aria-label="Your ${w.face}: ${esc(f.name)}"><span class="ph">${FC.picHTML(f)}</span><em>${esc(f.name)}</em></button>`;
 }
 const REVEAL_MS = 3000;
 let revealT = null;
@@ -1008,7 +1015,8 @@ function boardHTML(g, seat, st, dim) {
     return `<button class="${cls.join(' ')}" data-act="tile" data-seat="${seat}" data-i="${i}" aria-label="${esc(f.name)}${down ? ' (flipped down)' : ''}" aria-pressed="${down}">
       <span class="ph">${FC.picHTML(f)}<i class="xmark" aria-hidden="true"></i>${pmarksHTML(flips, i)}</span>${S.names ? `<span class="nm">${esc(f.name)}</span>` : ''}</button>`;
   }).join('');
-  const peek = L && playing ? `<button class="peek" data-act="peek" data-seat="${seat}" aria-label="${esc(g.names[seat])}'s face: press and hold to peek"><span class="ph">${sec ? FC.picHTML(FC.face(sec.face)) : ''}</span><span class="pk-cover"><b>?</b></span><em>${esc(g.names[seat])}'s face <span>hold</span></em></button>` : '';
+  const wf = wordsOf(p.board).face;
+  const peek = L && playing ? `<button class="peek" data-act="peek" data-seat="${seat}" aria-label="${esc(g.names[seat])}'s ${wf}: press and hold to peek"><span class="ph">${sec ? FC.picHTML(FC.face(sec.face)) : ''}</span><span class="pk-cover"><b>?</b></span><em>${esc(g.names[seat])}'s ${wf} <span>hold</span></em></button>` : '';
   const fit = fitAttrs(p.board.length, L && playing);
   return `<div class="boardbox${dim ? ' other' : ''}" data-seat="${seat}">${L && playing ? `<div class="bhead"><b>${esc(g.names[seat])}</b>${peek}</div>` : ''}<div class="board${S.names ? ' names' : ''}${S.names ? fit.cls : ''}" style="--n:${p.board.length}${fit.style}">${tiles}</div></div>`;
 }
@@ -1019,7 +1027,7 @@ function askDock(g) {
   const onBoard = new Set();
   for (const id of p.board) for (const t of FC.face(id).tags) onBoard.add(t);
   const tagChips = tags.filter((t) => onBoard.has(t.tag)).slice(0, 8).map((t) => `<button class="chip" data-act="chip" data-tag="${esc(t.tag)}">${esc(KIT.tagQuestion(t.tag))}</button>`);
-  const looks = p.custom && g.custom && g.custom.people.every((x) => !x.img) ? [] : KIT.LOOKS;
+  const looks = p.custom && g.custom && g.custom.people.every((x) => !x.img) ? [] : FC.allThings(p.board) ? KIT.THING_LOOKS : KIT.LOOKS;
   // "Guess instead" sits in the question row (fit pass 2026-11-27): a row of its own cost the board ~40 px
   return `<div class="askrow"><input id="qIn" maxlength="120" placeholder="Type a yes/no question" autocomplete="off" enterkeyhint="send" aria-label="Your question"><button class="btn main" data-act="ask">Ask</button><button class="btn" data-act="guess">Guess instead</button></div>
     <div class="chips qchips">${tagChips.join('')}${looks.map((l) => `<button class="chip" data-act="chip">${esc(l)}</button>`).join('')}</div>`;
@@ -1072,7 +1080,8 @@ function overHTML(g, endKey) {
   const vflags = new Map((p.flags || []).filter((f) => f.kind === 'verdict').map((f) => [f.i, f]));
   const lock = (p.flags || []).filter((f) => f.kind === 'lock');
   const head = overHead(g);
-  const why = p.reason === 'guessed' ? `${L ? N[p.winner] : p.winner === g.me ? 'You' : esc(N[p.winner])} named the face.` : p.reason === 'wrong' ? `${L ? N[other(p.winner)] : other(p.winner) === g.me ? 'Your' : esc(N[other(p.winner)]) + "'s"}${L ? "'s" : ''} guess was wrong.` : '';
+  const w = wordsOf(p.board);
+  const why = p.reason === 'guessed' ? `${L ? N[p.winner] : p.winner === g.me ? 'You' : esc(N[p.winner])} named the ${w.face}.` : p.reason === 'wrong' ? `${L ? N[other(p.winner)] : other(p.winner) === g.me ? 'Your' : esc(N[other(p.winner)]) + "'s"}${L ? "'s" : ''} guess was wrong.` : '';
   // flips that hid the other player's face: "you flipped them down after question 3"
   const oops = [];
   for (const s of (L ? [0, 1] : [g.me])) {
@@ -1082,11 +1091,11 @@ function overHTML(g, endKey) {
   const card = (i) => {
     const f = faces[i] ? FC.face(faces[i]) : null;
     const r = p.reveals && p.reveals[i];
-    const badge = r ? (r.ok ? '<span class="ok">✓ matches the lock</span>' : r.face ? '<span class="bad">✗ not the face locked in</span>' : '<span class="bad">not shown</span>') : '';
-    return `<div class="rv"><span class="ph">${f ? FC.picHTML(f) : '<span class="nt" style="--h:220">?</span>'}</span><b>${f ? esc(f.name) : '?'}</b><span class="small muted">${!L && i === g.me ? 'Your face' : esc(N[i]) + "'s face"}</span>${L ? '' : badge}</div>`;
+    const badge = r ? (r.ok ? '<span class="ok">✓ matches the lock</span>' : r.face ? `<span class="bad">✗ not the ${w.face} locked in</span>` : '<span class="bad">not shown</span>') : '';
+    return `<div class="rv"><span class="ph">${f ? FC.picHTML(f) : '<span class="nt" style="--h:220">?</span>'}</span><b>${f ? esc(f.name) : '?'}</b><span class="small muted">${!L && i === g.me ? 'Your ' + w.face : esc(N[i]) + "'s " + w.face}</span>${L ? '' : badge}</div>`;
   };
   const rows = p.log.map((e, i) => {
-    if ('guess' in e) return `<li class="${vflags.has(i) ? 'flag' : ''}"><b>${esc(N[e.by])}</b> guessed <b>${esc(FC.face(e.guess).name)}</b>: ${e.ok ? 'right' : 'wrong'}${vflags.has(i) ? ' <em>← the faces say otherwise</em>' : ''}</li>`;
+    if ('guess' in e) return `<li class="${vflags.has(i) ? 'flag' : ''}"><b>${esc(N[e.by])}</b> guessed <b>${esc(FC.face(e.guess).name)}</b>: ${e.ok ? 'right' : 'wrong'}${vflags.has(i) ? ` <em>← the ${w.faces} say otherwise</em>` : ''}</li>`;
     const fl = flagFor.get(i);
     return `<li class="${fl ? 'flag' : ''}"><b>${esc(N[e.by])}</b>: ${e.q ? esc(e.q) : '<i>asked out loud</i>'} <span class="a a-${e.a || 'x'}">${ANS[e.a] || '–'}</span>${fl ? ` <em>← ${esc(FC.face(faces[other(e.by)]).name)} looks like a ${fl === 'yes' ? 'Yes' : 'No'}</em>` : ''}</li>`;
   }).join('');
@@ -1095,7 +1104,7 @@ function overHTML(g, endKey) {
   return `<div class="over"><div class="ocard">
     <h2>${head}</h2>${why ? `<p class="muted">${why}</p>` : ''}
     <div class="reveal">${card(0)}${card(1)}</div>
-    ${lock.length ? `<p class="bad small">${lock.map((f) => esc(N[f.seat]) + "'s face doesn't match the one locked in at the start.").join(' ')}</p>` : ''}
+    ${lock.length ? `<p class="bad small">${lock.map((f) => esc(N[f.seat]) + "'s " + w.face + " doesn't match the one locked in at the start.").join(' ')}</p>` : ''}
     ${oops.length ? `<p class="small muted">${oops.join(' ')}</p>` : ''}
     ${p.log.length ? `<details class="review"${review.length || vflags.size ? ' open' : ''}><summary>All questions (${p.log.length})${review.length || vflags.size ? ` · <b class="warn">${review.length + vflags.size} to check</b>` : ''}</summary><ol class="log">${rows}</ol></details>` : ''}
     <div class="row center">${canAgain ? `<button class="btn main" data-act="again" ${waiting ? 'disabled' : ''}>${waiting ? `Waiting for ${esc(N[other(g.me)])}…` : 'Play again'}</button>` : ''}<button class="btn" data-act="${L ? 'quitlocal' : 'leave'}">${L ? 'New game' : 'Leave'}</button></div>
@@ -1467,7 +1476,7 @@ function zoomMe(g) {
   if (!g) return;
   const sec = secretOf(g, g.me); if (!sec) return;
   const f = FC.face(sec.face);
-  sheet(`<div class="zoom"><span class="ph">${FC.picHTML(f)}</span><h3>${esc(f.name)}</h3><p class="muted small">Your mystery face</p></div><div class="row end"><button class="btn main" data-act="sheetx">Close</button></div>`);
+  sheet(`<div class="zoom"><span class="ph">${FC.picHTML(f)}</span><h3>${esc(f.name)}</h3><p class="muted small">Your mystery ${wordsOf(g.pub.board).face}</p></div><div class="row end"><button class="btn main" data-act="sheetx">Close</button></div>`);
 }
 async function shareLink() {
   const sn = U.snap; if (!sn || !sn.code) return;

@@ -36,7 +36,14 @@ const TAGQ = {
   cartoon: 'A cartoon?', animated: 'A cartoon?', fictional: 'Made up (fictional)?', character: 'A character?',
   science: 'A scientist?', scientist: 'A scientist?', business: 'In business?', royalty: 'Royalty?', art: 'An artist?', artist: 'An artist?',
   writer: 'A writer?', author: 'A writer?', space: 'An astronaut?', robot: 'A robot?', monster: 'A monster?', alien: 'An alien?', blob: 'A blob?',
+  // things (2026-12-16)
+  places: 'A place?', food: 'Food?', brands: 'A store or restaurant?', cars: 'A car?', animals: 'An animal?', tech: 'A gadget?',
+  'national-park': 'A national park?', landmark: 'A landmark?', flag: 'A flag?', candy: 'Candy?', snack: 'A snack?', dish: 'A meal?',
+  produce: 'A fruit or veggie?', 'fast-food': 'Fast food?', restaurant: 'A sit-down restaurant?', store: 'A store?', grocery: 'A grocery store?',
+  'sports-car': 'A sports car?', truck: 'A truck or SUV?', car: 'A car?', animal: 'An animal?', dog: 'A dog?', console: 'A game console?',
 };
+// a board of things (places, food, stores, cars...): looks questions that fit a thing
+export const THING_LOOKS = ['Red?', 'Blue?', 'Green?', 'Yellow?', 'Black?', 'Mostly white?', 'Has writing on it?', 'Outdoors?', 'Bigger than a person?', 'From the US?'];
 export function tagQuestion(tag) {
   return TAGQ[tag] || `Known for ${tag.replace(/[-_]/g, ' ')}?`;
 }
