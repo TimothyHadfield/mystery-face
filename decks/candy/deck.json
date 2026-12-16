@@ -1,0 +1,687 @@
+{
+ "id": "candy",
+ "title": "Candy",
+ "cat": "food",
+ "people": [
+  {
+   "id": "m-m-s",
+   "name": "M&M's",
+   "from": "Mars",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "candy"
+   ],
+   "pv": 373212,
+   "img": "img/m-m-s.webp",
+   "credit": {
+    "author": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Plain-M%26Ms-Pile.jpg"
+   },
+   "fame": 100
+  },
+  {
+   "id": "ferrero-rocher",
+   "name": "Ferrero Rocher",
+   "from": "Ferrero",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "candy"
+   ],
+   "pv": 358252,
+   "img": "img/ferrero-rocher.webp",
+   "credit": {
+    "author": "Jacek Halicki",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2023_Ferrero_Rocher_(1).jpg"
+   },
+   "fame": 97
+  },
+  {
+   "id": "toblerone",
+   "name": "Toblerone",
+   "from": "Mondelez",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "candy"
+   ],
+   "pv": 271960,
+   "img": "img/toblerone.webp",
+   "credit": {
+    "author": "Ashley Pomeroy",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Toblerone_3362.jpg"
+   },
+   "fame": 94
+  },
+  {
+   "id": "snickers",
+   "name": "Snickers",
+   "from": "Mars",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "candy"
+   ],
+   "pv": 209940,
+   "img": "img/snickers.webp",
+   "credit": {
+    "author": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Snickers-broken.png"
+   },
+   "fame": 91
+  },
+  {
+   "id": "reese-s-peanut-butter-cups",
+   "name": "Reese's Peanut Butter Cups",
+   "from": "Hershey's",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "candy"
+   ],
+   "pv": 183549,
+   "img": "img/reese-s-peanut-butter-cups.webp",
+   "credit": {
+    "author": "Evan-Amos",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Reeses-PB-Cups-Size-Trio.jpg"
+   },
+   "fame": 88
+  },
+  {
+   "id": "candy-corn",
+   "name": "Candy corn",
+   "from": "Halloween candy",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "candy"
+   ],
+   "pv": 154180,
+   "img": "img/candy-corn.webp",
+   "credit": {
+    "author": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Candy-Corn.jpg"
+   },
+   "fame": 85
+  },
+  {
+   "id": "milky-way",
+   "name": "Milky Way",
+   "from": "Mars",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "candy"
+   ],
+   "pv": 143085,
+   "img": "img/milky-way.webp",
+   "credit": {
+    "author": "Evan-Amos",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Milky-Way-Bars-USUK-Whole.jpg"
+   },
+   "fame": 82
+  },
+  {
+   "id": "skittles",
+   "name": "Skittles",
+   "from": "Mars",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "candy"
+   ],
+   "pv": 126291,
+   "img": "img/skittles.webp",
+   "credit": {
+    "author": "User PiccoloNamek on en.wikipedia",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Skittles-Louisiana-2003.jpg"
+   },
+   "fame": 79
+  },
+  {
+   "id": "twix",
+   "name": "Twix",
+   "from": "Mars",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "candy"
+   ],
+   "pv": 122208,
+   "img": "img/twix.webp",
+   "credit": {
+    "author": "Evan-Amos",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Peanut-Butter-Twix.jpg"
+   },
+   "fame": 76
+  },
+  {
+   "id": "tootsie-roll",
+   "name": "Tootsie Roll",
+   "from": "Tootsie Roll Industries",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "candy"
+   ],
+   "pv": 117112,
+   "img": "img/tootsie-roll.webp",
+   "credit": {
+    "author": "Evan-Amos",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tootsie-Roll-WU.jpg"
+   },
+   "fame": 73
+  },
+  {
+   "id": "gummy-bear",
+   "name": "Gummy bear",
+   "from": "Gummy candy",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "candy"
+   ],
+   "pv": 108778,
+   "img": "img/gummy-bear.webp",
+   "credit": {
+    "author": "Jebulon",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Oursons_g%C3%A9latine_march%C3%A9_Rouffignac.jpg"
+   },
+   "fame": 70
+  },
+  {
+   "id": "3-musketeers",
+   "name": "3 Musketeers",
+   "from": "Mars",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "candy"
+   ],
+   "pv": 106773,
+   "img": "img/3-musketeers.webp",
+   "credit": {
+    "author": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:3-Musketeers-Bar.jpg"
+   },
+   "fame": 67
+  },
+  {
+   "id": "nerds",
+   "name": "Nerds",
+   "from": "Ferrara",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "candy"
+   ],
+   "pv": 105551,
+   "img": "img/nerds.webp",
+   "credit": {
+    "author": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Nerds-Candies.jpg"
+   },
+   "fame": 64
+  },
+  {
+   "id": "swedish-fish",
+   "name": "Swedish Fish",
+   "from": "Mondelez",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "candy"
+   ],
+   "pv": 102948,
+   "img": "img/swedish-fish.webp",
+   "credit": {
+    "author": "Thetorpedodog (talk · contribs)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Swedishfish.jpg"
+   },
+   "fame": 61
+  },
+  {
+   "id": "butterfinger",
+   "name": "Butterfinger",
+   "from": "Ferrero",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "candy"
+   ],
+   "pv": 102383,
+   "img": "img/butterfinger.webp",
+   "credit": {
+    "author": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Butterfinger-Snackerz-Candies.jpg"
+   },
+   "fame": 58
+  },
+  {
+   "id": "starburst",
+   "name": "Starburst",
+   "from": "Mars",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "candy"
+   ],
+   "pv": 93578,
+   "img": "img/starburst.webp",
+   "credit": {
+    "author": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Starburst-Candies.jpg"
+   },
+   "fame": 55
+  },
+  {
+   "id": "cadbury-creme-egg",
+   "name": "Cadbury Creme Egg",
+   "from": "Cadbury",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "candy"
+   ],
+   "pv": 93026,
+   "img": "img/cadbury-creme-egg.webp",
+   "credit": {
+    "author": "Evan-Amos",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Cadbury-Creme-Egg-Whole-%26-Split.jpg"
+   },
+   "fame": 52
+  },
+  {
+   "id": "jolly-rancher",
+   "name": "Jolly Rancher",
+   "from": "Hershey's",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "candy"
+   ],
+   "pv": 92647,
+   "img": "img/jolly-rancher.webp",
+   "credit": {
+    "author": "Mene Tekel",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jolly_Ranchers.jpg"
+   },
+   "fame": 49
+  },
+  {
+   "id": "sour-patch-kids",
+   "name": "Sour Patch Kids",
+   "from": "Mondelez",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "candy"
+   ],
+   "pv": 92278,
+   "img": "img/sour-patch-kids.webp",
+   "credit": {
+    "author": "Evan-Amos",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Sour-Patch-Kids.jpg"
+   },
+   "fame": 46
+  },
+  {
+   "id": "baby-ruth",
+   "name": "Baby Ruth",
+   "from": "Ferrero",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "candy"
+   ],
+   "pv": 83269,
+   "img": "img/baby-ruth.webp",
+   "credit": {
+    "author": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Baby-Ruth-Split.jpg"
+   },
+   "fame": 43
+  },
+  {
+   "id": "pop-rocks",
+   "name": "Pop Rocks",
+   "from": "Zeta Espacial",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "candy"
+   ],
+   "pv": 76116,
+   "img": "img/pop-rocks.webp",
+   "credit": {
+    "author": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Pop-Rocks.jpg"
+   },
+   "fame": 40
+  },
+  {
+   "id": "twizzlers",
+   "name": "Twizzlers",
+   "from": "Hershey's",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "candy"
+   ],
+   "pv": 64921,
+   "img": "img/twizzlers.webp",
+   "credit": {
+    "author": "Famartin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2019-11-16_00_55_13_A_packet_of_Strawberry_Twizzlers_Twists_in_the_Dulles_section_of_Sterling,_Loudoun_County,_Virginia.jpg"
+   },
+   "fame": 37
+  },
+  {
+   "id": "peeps",
+   "name": "Peeps",
+   "from": "Just Born",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "candy"
+   ],
+   "pv": 60209,
+   "img": "img/peeps.webp",
+   "credit": {
+    "author": "Zeete",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Just_Born_Peeps_in_an_Easter_Basket.jpg"
+   },
+   "fame": 34
+  },
+  {
+   "id": "smarties",
+   "name": "Smarties",
+   "from": "Smarties Candy Co.",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "candy"
+   ],
+   "pv": 56427,
+   "img": "img/smarties.webp",
+   "credit": {
+    "author": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Giant-Smarties-US.jpg"
+   },
+   "fame": 31
+  },
+  {
+   "id": "tootsie-pop",
+   "name": "Tootsie Pop",
+   "from": "Tootsie Roll Industries",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "candy"
+   ],
+   "pv": 54324,
+   "img": "img/tootsie-pop.webp",
+   "credit": {
+    "author": "AgnosticPreachersKid",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:State_Fair_of_Virginia_-_Tootsie_Pop.jpg"
+   },
+   "fame": 28
+  },
+  {
+   "id": "hershey-s-bar",
+   "name": "Hershey's bar",
+   "from": "Hershey's",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "candy"
+   ],
+   "pv": 53519,
+   "img": "img/hershey-s-bar.webp",
+   "credit": {
+    "author": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Hershey-bar-open.JPG"
+   },
+   "fame": 25
+  },
+  {
+   "id": "hershey-s-kisses",
+   "name": "Hershey's Kisses",
+   "from": "Hershey's",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "candy"
+   ],
+   "pv": 52880,
+   "img": "img/hershey-s-kisses.webp",
+   "credit": {
+    "author": "Kfarren23",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hershey%27s_KISSES_Chocolate_Flavors_Written_on_Paper_Plume.jpg"
+   },
+   "fame": 22
+  },
+  {
+   "id": "airheads",
+   "name": "Airheads",
+   "from": "Perfetti Van Melle",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "candy"
+   ],
+   "pv": 47036,
+   "img": "img/airheads.webp",
+   "credit": {
+    "author": "Harrison Keely",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Airheads_candy_flavors.jpg"
+   },
+   "fame": 19
+  },
+  {
+   "id": "milk-duds",
+   "name": "Milk Duds",
+   "from": "Hershey's",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "candy"
+   ],
+   "pv": 46917,
+   "img": "img/milk-duds.webp",
+   "credit": {
+    "author": "Memo Sett",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:MilkDudsinawhitebowl.jpg"
+   },
+   "fame": 16
+  },
+  {
+   "id": "almond-joy",
+   "name": "Almond Joy",
+   "from": "Hershey's",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "candy"
+   ],
+   "pv": 41722,
+   "img": "img/almond-joy.webp",
+   "credit": {
+    "author": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Almond-joy-broken.jpg"
+   },
+   "fame": 13
+  },
+  {
+   "id": "laffy-taffy",
+   "name": "Laffy Taffy",
+   "from": "Ferrara",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "candy"
+   ],
+   "pv": 28548,
+   "img": "img/laffy-taffy.webp",
+   "credit": {
+    "author": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Laffy-Taffy-Slab.jpg"
+   },
+   "fame": 10
+  },
+  {
+   "id": "dum-dums",
+   "name": "Dum Dums",
+   "from": "Spangler",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "candy"
+   ],
+   "pv": 26015,
+   "img": "img/dum-dums.webp",
+   "credit": {
+    "author": "DDGuy",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dum_Dums_Lollipops.jpg"
+   },
+   "fame": 7
+  },
+  {
+   "id": "junior-mints",
+   "name": "Junior Mints",
+   "from": "Tootsie Roll Industries",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "candy"
+   ],
+   "pv": 22199,
+   "img": "img/junior-mints.webp",
+   "credit": {
+    "author": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Junior-Mints-Candy.jpg"
+   },
+   "fame": 4
+  },
+  {
+   "id": "cookies-n-creme",
+   "name": "Cookies 'n' Creme",
+   "from": "Hershey's",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "candy"
+   ],
+   "pv": 16693,
+   "img": "img/cookies-n-creme.webp",
+   "credit": {
+    "author": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Candy-Hersheys-CookiesCreme-Broken.jpg"
+   },
+   "fame": 1
+  }
+ ]
+}

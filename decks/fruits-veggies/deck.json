@@ -1,0 +1,747 @@
+{
+ "id": "fruits-veggies",
+ "title": "Fruits & veggies",
+ "cat": "food",
+ "people": [
+  {
+   "id": "apple",
+   "name": "Apple",
+   "from": "Fruit",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "produce"
+   ],
+   "pv": 970330,
+   "img": "img/apple.webp",
+   "credit": {
+    "author": "Abhijit Tembhekar from Mumbai, India",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Red_Apple.jpg"
+   },
+   "fame": 100
+  },
+  {
+   "id": "banana",
+   "name": "Banana",
+   "from": "Fruit",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "produce"
+   ],
+   "pv": 809922,
+   "img": "img/banana.webp",
+   "credit": {
+    "author": "TimothyPilgrim",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Bananavarieties.jpg"
+   },
+   "fame": 97
+  },
+  {
+   "id": "potato",
+   "name": "Potato",
+   "from": "Vegetable",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "produce"
+   ],
+   "pv": 685710,
+   "img": "img/potato.webp",
+   "credit": {
+    "author": "Scott Bauer, USDA ARS",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Patates.jpg"
+   },
+   "fame": 94
+  },
+  {
+   "id": "avocado",
+   "name": "Avocado",
+   "from": "Fruit",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "produce"
+   ],
+   "pv": 648271,
+   "img": "img/avocado.webp",
+   "credit": {
+    "author": "B.navez",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Persea_americana_fruit_2.JPG"
+   },
+   "fame": 92
+  },
+  {
+   "id": "tomato",
+   "name": "Tomato",
+   "from": "Vegetable",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "produce"
+   ],
+   "pv": 635649,
+   "img": "img/tomato.webp",
+   "credit": {
+    "author": "Softeis",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Tomato_je.jpg"
+   },
+   "fame": 89
+  },
+  {
+   "id": "strawberry",
+   "name": "Strawberry",
+   "from": "Fruit",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "produce"
+   ],
+   "pv": 631343,
+   "img": "img/strawberry.webp",
+   "credit": {
+    "author": "Ivar Leidus",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Garden_strawberry_(Fragaria_%C3%97_ananassa)_single2.jpg"
+   },
+   "fame": 86
+  },
+  {
+   "id": "corn",
+   "name": "Corn",
+   "from": "Vegetable",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "produce"
+   ],
+   "pv": 607809,
+   "img": "img/corn.webp",
+   "credit": {
+    "author": "Daderot",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Corn_on_the_cob_-_Massachusetts.jpg"
+   },
+   "fame": 84
+  },
+  {
+   "id": "pineapple",
+   "name": "Pineapple",
+   "from": "Fruit",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "produce"
+   ],
+   "pv": 534471,
+   "img": "img/pineapple.webp",
+   "credit": {
+    "author": "Suniltg at Malayalam Wikipedia",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E0%B4%95%E0%B5%88%E0%B4%A4%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B4%95%E0%B5%8D%E0%B4%95.jpg"
+   },
+   "fame": 81
+  },
+  {
+   "id": "pomegranate",
+   "name": "Pomegranate",
+   "from": "Fruit",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "produce"
+   ],
+   "pv": 487218,
+   "img": "img/pomegranate.webp",
+   "credit": {
+    "author": "Augustus Binu : flickr",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pomegranate_Juice_(2019).jpg"
+   },
+   "fame": 78
+  },
+  {
+   "id": "orange",
+   "name": "Orange",
+   "from": "Fruit",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "produce"
+   ],
+   "pv": 483983,
+   "img": "img/orange.webp",
+   "credit": {
+    "author": "Ivar Leidus",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Oranges_-_whole-halved-segment.jpg"
+   },
+   "fame": 75
+  },
+  {
+   "id": "mango",
+   "name": "Mango",
+   "from": "Fruit",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "produce"
+   ],
+   "pv": 480289,
+   "img": "img/mango.webp",
+   "credit": {
+    "author": "Ivar Leidus",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mangos_-_single_and_halved.jpg"
+   },
+   "fame": 72
+  },
+  {
+   "id": "coconut",
+   "name": "Coconut",
+   "from": "Fruit",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "produce"
+   ],
+   "pv": 440834,
+   "img": "img/coconut.webp",
+   "credit": {
+    "author": "Robert Wetzlmayr",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Kokosnuss-Coconut.jpg"
+   },
+   "fame": 70
+  },
+  {
+   "id": "eggplant",
+   "name": "Eggplant",
+   "from": "Vegetable",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "produce"
+   ],
+   "pv": 425325,
+   "img": "img/eggplant.webp",
+   "credit": {
+    "author": "Joydeep",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Solanum_melongena_24_08_2012_(1).JPG"
+   },
+   "fame": 67
+  },
+  {
+   "id": "lemon",
+   "name": "Lemon",
+   "from": "Fruit",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "produce"
+   ],
+   "pv": 424017,
+   "img": "img/lemon.webp",
+   "credit": {
+    "author": "Ivar Leidus",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lemon_-_whole_and_split.jpg"
+   },
+   "fame": 64
+  },
+  {
+   "id": "watermelon",
+   "name": "Watermelon",
+   "from": "Fruit",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "produce"
+   ],
+   "pv": 412692,
+   "img": "img/watermelon.webp",
+   "credit": {
+    "author": "Fred Hsu (Wikipedia:User:Fred Hsu on en.wikipedia)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Taiwan_2009_Tainan_City_Organic_Farm_Watermelon_FRD_7962.jpg"
+   },
+   "fame": 62
+  },
+  {
+   "id": "broccoli",
+   "name": "Broccoli",
+   "from": "Vegetable",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "produce"
+   ],
+   "pv": 408601,
+   "img": "img/broccoli.webp",
+   "credit": {
+    "author": "HaJunkiyada",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Broccoli_from_San_Francisco_farmers_market.jpg"
+   },
+   "fame": 59
+  },
+  {
+   "id": "kiwi",
+   "name": "Kiwi",
+   "from": "Fruit",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "produce"
+   ],
+   "pv": 395064,
+   "img": "img/kiwi.webp",
+   "credit": {
+    "author": "Ivar Leidus",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kiwifruit_cross_section.jpg"
+   },
+   "fame": 56
+  },
+  {
+   "id": "onion",
+   "name": "Onion",
+   "from": "Vegetable",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "produce"
+   ],
+   "pv": 348117,
+   "img": "img/onion.webp",
+   "credit": {
+    "author": "Colin",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mixed_onions.jpg"
+   },
+   "fame": 53
+  },
+  {
+   "id": "blueberry",
+   "name": "Blueberry",
+   "from": "Fruit",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "produce"
+   ],
+   "pv": 339679,
+   "img": "img/blueberry.webp",
+   "credit": {
+    "author": "The original Uploader was Oven Fresh at English Wikipedia",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Blueberries.jpg"
+   },
+   "fame": 50
+  },
+  {
+   "id": "cucumber",
+   "name": "Cucumber",
+   "from": "Vegetable",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "produce"
+   ],
+   "pv": 315155,
+   "img": "img/cucumber.webp",
+   "credit": {
+    "author": "Stephen Ausmus, USDA ARS",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:ARS_cucumber.jpg"
+   },
+   "fame": 48
+  },
+  {
+   "id": "cherry",
+   "name": "Cherry",
+   "from": "Fruit",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "produce"
+   ],
+   "pv": 309979,
+   "img": "img/cherry.webp",
+   "credit": {
+    "author": "spurekar",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cherry_season_(48216568227).jpg"
+   },
+   "fame": 45
+  },
+  {
+   "id": "papaya",
+   "name": "Papaya",
+   "from": "Fruit",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "produce"
+   ],
+   "pv": 301035,
+   "img": "img/papaya.webp",
+   "credit": {
+    "author": "Maksym Kozlenko",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Papaya_cut_half.jpg"
+   },
+   "fame": 42
+  },
+  {
+   "id": "peach",
+   "name": "Peach",
+   "from": "Fruit",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "produce"
+   ],
+   "pv": 295448,
+   "img": "img/peach.webp",
+   "credit": {
+    "author": "Jack Dykinga, USDA",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Autumn_Red_peaches.jpg"
+   },
+   "fame": 40
+  },
+  {
+   "id": "pumpkin",
+   "name": "Pumpkin",
+   "from": "Vegetable",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "produce"
+   ],
+   "pv": 290066,
+   "img": "img/pumpkin.webp",
+   "credit": {
+    "author": "Infrogmation of New Orleans",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:FrenchMarketPumpkinsB.jpg"
+   },
+   "fame": 37
+  },
+  {
+   "id": "garlic",
+   "name": "Garlic",
+   "from": "Vegetable",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "produce"
+   ],
+   "pv": 280327,
+   "img": "img/garlic.webp",
+   "credit": {
+    "author": "Matthew Pilachowski matthewpilachowski",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Garlic_Bulbs_(Unsplash).jpg"
+   },
+   "fame": 34
+  },
+  {
+   "id": "carrot",
+   "name": "Carrot",
+   "from": "Vegetable",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "produce"
+   ],
+   "pv": 277237,
+   "img": "img/carrot.webp",
+   "credit": {
+    "author": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Vegetable-Carrot-Bundle-wStalks.jpg"
+   },
+   "fame": 31
+  },
+  {
+   "id": "bell-pepper",
+   "name": "Bell pepper",
+   "from": "Vegetable",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "produce"
+   ],
+   "pv": 266464,
+   "img": "img/bell-pepper.webp",
+   "credit": {
+    "author": "Kham Tran - www.khamtran.com",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Green-Yellow-Red-Pepper-2009.jpg"
+   },
+   "fame": 28
+  },
+  {
+   "id": "plum",
+   "name": "Plum",
+   "from": "Fruit",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "produce"
+   ],
+   "pv": 240421,
+   "img": "img/plum.webp",
+   "credit": {
+    "author": "Ivar Leidus",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Plums_African_Rose_-_whole,_halved_and_slice.jpg"
+   },
+   "fame": 26
+  },
+  {
+   "id": "grape",
+   "name": "Grape",
+   "from": "Fruit",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "produce"
+   ],
+   "pv": 240284,
+   "img": "img/grape.webp",
+   "credit": {
+    "author": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Grapes,_Rostov-on-Don,_Russia.jpg"
+   },
+   "fame": 23
+  },
+  {
+   "id": "pear",
+   "name": "Pear",
+   "from": "Fruit",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "produce"
+   ],
+   "pv": 218515,
+   "img": "img/pear.webp",
+   "credit": {
+    "author": "Keith Weller",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Pears.jpg"
+   },
+   "fame": 20
+  },
+  {
+   "id": "raspberry",
+   "name": "Raspberry",
+   "from": "Fruit",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "produce"
+   ],
+   "pv": 204387,
+   "img": "img/raspberry.webp",
+   "credit": {
+    "author": "Ivar Leidus",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Raspberries_(Rubus_idaeus).jpg"
+   },
+   "fame": 18
+  },
+  {
+   "id": "lettuce",
+   "name": "Lettuce",
+   "from": "Vegetable",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "produce"
+   ],
+   "pv": 195214,
+   "img": "img/lettuce.webp",
+   "credit": {
+    "author": "en:User:Geographer",
+    "license": "CC BY 1.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Iceberg_lettuce_in_SB.jpg"
+   },
+   "fame": 15
+  },
+  {
+   "id": "cantaloupe",
+   "name": "Cantaloupe",
+   "from": "Fruit",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "produce"
+   ],
+   "pv": 188976,
+   "img": "img/cantaloupe.webp",
+   "credit": {
+    "author": "Atomicbre at English Wikipedia",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cantaloupe_cut_and_whole.jpg"
+   },
+   "fame": 12
+  },
+  {
+   "id": "dragon-fruit",
+   "name": "Dragon fruit",
+   "from": "Fruit",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "produce"
+   ],
+   "pv": 184624,
+   "img": "img/dragon-fruit.webp",
+   "credit": {
+    "author": "SMasters",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pitaya_cross_section_ed2.jpg"
+   },
+   "fame": 9
+  },
+  {
+   "id": "cauliflower",
+   "name": "Cauliflower",
+   "from": "Vegetable",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "produce"
+   ],
+   "pv": 182097,
+   "img": "img/cauliflower.webp",
+   "credit": {
+    "author": "Coyau",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chou-fleur_02.jpg"
+   },
+   "fame": 6
+  },
+  {
+   "id": "radish",
+   "name": "Radish",
+   "from": "Vegetable",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "produce"
+   ],
+   "pv": 180669,
+   "img": "img/radish.webp",
+   "credit": {
+    "author": "Self, en:User:Jengod",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Radish_3371103037_4ab07db0bf_o.jpg"
+   },
+   "fame": 4
+  },
+  {
+   "id": "lime",
+   "name": "Lime",
+   "from": "Fruit",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "produce"
+   ],
+   "pv": 174527,
+   "img": "img/lime.webp",
+   "credit": {
+    "author": "Prosthetic Head",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lime_Blossom.jpg"
+   },
+   "fame": 1
+  }
+ ]
+}

@@ -1,0 +1,687 @@
+{
+ "id": "classic-everyday-cars",
+ "title": "Everyday & classic cars",
+ "cat": "cars",
+ "people": [
+  {
+   "id": "toyota-corolla",
+   "name": "Toyota Corolla",
+   "from": "Toyota",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "car"
+   ],
+   "pv": 775360,
+   "img": "img/toyota-corolla.webp",
+   "credit": {
+    "author": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Toyota_Corolla_Hybrid_(E210)_IMG_4338.jpg"
+   },
+   "fame": 100
+  },
+  {
+   "id": "honda-civic",
+   "name": "Honda Civic",
+   "from": "Honda",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "car"
+   ],
+   "pv": 756213,
+   "img": "img/honda-civic.webp",
+   "credit": {
+    "author": "© M 93",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Honda_Civic_e-HEV_Sport_(XI)_%E2%80%93_f_30062024.jpg"
+   },
+   "fame": 97
+  },
+  {
+   "id": "volkswagen-beetle",
+   "name": "Volkswagen Beetle",
+   "from": "Volkswagen",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "car"
+   ],
+   "pv": 627895,
+   "img": "img/volkswagen-beetle.webp",
+   "credit": {
+    "author": "Vwexport1300",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:VW_K%C3%A4fer_Baujahr_1966.jpg"
+   },
+   "fame": 94
+  },
+  {
+   "id": "honda-accord",
+   "name": "Honda Accord",
+   "from": "Honda",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "car"
+   ],
+   "pv": 594155,
+   "img": "img/honda-accord.webp",
+   "credit": {
+    "author": "MercurySable99",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2023_Honda_Accord_LX,_front_left,_07-13-2023.jpg"
+   },
+   "fame": 91
+  },
+  {
+   "id": "toyota-camry",
+   "name": "Toyota Camry",
+   "from": "Toyota",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "car"
+   ],
+   "pv": 535560,
+   "img": "img/toyota-camry.webp",
+   "credit": {
+    "author": "EurovisionNim",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2018_Toyota_Camry_(ASV70R)_Ascent_sedan_(2018-08-27)_01.jpg"
+   },
+   "fame": 88
+  },
+  {
+   "id": "chevrolet-impala",
+   "name": "Chevrolet Impala",
+   "from": "Chevrolet",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "car"
+   ],
+   "pv": 505365,
+   "img": "img/chevrolet-impala.webp",
+   "credit": {
+    "author": "Dennis Elzinga",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chevrolet_Impala_(14373209694)_(cropped).jpg"
+   },
+   "fame": 85
+  },
+  {
+   "id": "ford-model-t",
+   "name": "Ford Model T",
+   "from": "Ford",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "car"
+   ],
+   "pv": 449702,
+   "img": "img/ford-model-t.webp",
+   "credit": {
+    "author": "ModelTMitch",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:1925_Ford_Model_T_touring.jpg"
+   },
+   "fame": 82
+  },
+  {
+   "id": "volkswagen-golf",
+   "name": "Volkswagen Golf",
+   "from": "Volkswagen",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "car"
+   ],
+   "pv": 445590,
+   "img": "img/volkswagen-golf.webp",
+   "credit": {
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2020_Volkswagen_Golf_Style_1.5_Front.jpg"
+   },
+   "fame": 79
+  },
+  {
+   "id": "mazda-3",
+   "name": "Mazda 3",
+   "from": "Mazda",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "car"
+   ],
+   "pv": 437786,
+   "img": "img/mazda-3.webp",
+   "credit": {
+    "author": "TTTNIS",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Mazda3_SKYACTIV-G.jpg"
+   },
+   "fame": 76
+  },
+  {
+   "id": "toyota-prius",
+   "name": "Toyota Prius",
+   "from": "Toyota",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "car"
+   ],
+   "pv": 394062,
+   "img": "img/toyota-prius.webp",
+   "credit": {
+    "author": "© M 93",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Toyota_Prius_2.0_HEV_Limited_(V)_%E2%80%93_f_18112022.jpg"
+   },
+   "fame": 73
+  },
+  {
+   "id": "dodge-charger",
+   "name": "Dodge Charger",
+   "from": "Dodge",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "car"
+   ],
+   "pv": 387665,
+   "img": "img/dodge-charger.webp",
+   "credit": {
+    "author": "MercurySable99",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:1969_Dodge_Charger_R-T,_front_right_(2022_Ellwood_City_Fall_Fest_%26_Car_Cruise).jpg"
+   },
+   "fame": 70
+  },
+  {
+   "id": "tesla-model-y",
+   "name": "Tesla Model Y",
+   "from": "Tesla",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "car"
+   ],
+   "pv": 368894,
+   "img": "img/tesla-model-y.webp",
+   "credit": {
+    "author": "© M 93",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Tesla_Model_Y_Premium_(Facelift)_%E2%80%93_f_05052026.jpg"
+   },
+   "fame": 67
+  },
+  {
+   "id": "mini-cooper",
+   "name": "Mini Cooper",
+   "from": "Mini",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "car"
+   ],
+   "pv": 367971,
+   "img": "img/mini-cooper.webp",
+   "credit": {
+    "author": "DeFacto",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Morris_Mini-Minor_1959_(621_AOK).jpg"
+   },
+   "fame": 64
+  },
+  {
+   "id": "subaru-forester",
+   "name": "Subaru Forester",
+   "from": "Subaru",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "car"
+   ],
+   "pv": 355500,
+   "img": "img/subaru-forester.webp",
+   "credit": {
+    "author": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Subaru_Forester_(SL)_e-BOXER_DSC_8811.jpg"
+   },
+   "fame": 61
+  },
+  {
+   "id": "ford-focus",
+   "name": "Ford Focus",
+   "from": "Ford",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "car"
+   ],
+   "pv": 334723,
+   "img": "img/ford-focus.webp",
+   "credit": {
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2018_Ford_Focus_ST-Line_X_1.0.jpg"
+   },
+   "fame": 58
+  },
+  {
+   "id": "tesla-model-3",
+   "name": "Tesla Model 3",
+   "from": "Tesla",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "car"
+   ],
+   "pv": 324644,
+   "img": "img/tesla-model-3.webp",
+   "credit": {
+    "author": "Alexander-93",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tesla_Model_3_(2023)_Autofr%C3%BChling_Ulm_IMG_9282.jpg"
+   },
+   "fame": 55
+  },
+  {
+   "id": "hyundai-elantra",
+   "name": "Hyundai Elantra",
+   "from": "Hyundai",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "car"
+   ],
+   "pv": 313813,
+   "img": "img/hyundai-elantra.webp",
+   "credit": {
+    "author": "Cutlass",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:2023_Hyundai_Elantra_Limited_in_Silver,_front_left,_04-04-2026.jpg"
+   },
+   "fame": 52
+  },
+  {
+   "id": "ford-crown-victoria",
+   "name": "Ford Crown Victoria",
+   "from": "Ford",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "car"
+   ],
+   "pv": 259307,
+   "img": "img/ford-crown-victoria.webp",
+   "credit": {
+    "author": "IFCAR",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_Crown_Victoria_LX.jpg"
+   },
+   "fame": 49
+  },
+  {
+   "id": "tesla-model-s",
+   "name": "Tesla Model S",
+   "from": "Tesla",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "car"
+   ],
+   "pv": 254598,
+   "img": "img/tesla-model-s.webp",
+   "credit": {
+    "author": "Peteratkins",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tesla_Model_S_(Facelift_ab_04-2016)_(cropped).jpg"
+   },
+   "fame": 46
+  },
+  {
+   "id": "cadillac-eldorado",
+   "name": "Cadillac Eldorado",
+   "from": "Cadillac",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "car"
+   ],
+   "pv": 241180,
+   "img": "img/cadillac-eldorado.webp",
+   "credit": {
+    "author": "Greg Gjerdingen from Willmar, USA",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:67_Cadillac_Eldorado_(14277560774)_cropped.jpg"
+   },
+   "fame": 43
+  },
+  {
+   "id": "ford-thunderbird",
+   "name": "Ford Thunderbird",
+   "from": "Ford",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "car"
+   ],
+   "pv": 231140,
+   "img": "img/ford-thunderbird.webp",
+   "credit": {
+    "author": "Greg Gjerdingen from Willmar, USA",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:1957_Ford_Thunderbird_(28911503716)_(cropped).jpg"
+   },
+   "fame": 40
+  },
+  {
+   "id": "smart-fortwo",
+   "name": "Smart Fortwo",
+   "from": "Smart",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "car"
+   ],
+   "pv": 225202,
+   "img": "img/smart-fortwo.webp",
+   "credit": {
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2016_Smart_Fortwo_Passion_Automatic_1.0_Front.jpg"
+   },
+   "fame": 37
+  },
+  {
+   "id": "citroen-2cv",
+   "name": "Citroën 2CV",
+   "from": "Citroën",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "car"
+   ],
+   "pv": 218755,
+   "img": "img/citroen-2cv.webp",
+   "credit": {
+    "author": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Citroen_2CV_1X7A7979.jpg"
+   },
+   "fame": 34
+  },
+  {
+   "id": "nissan-leaf",
+   "name": "Nissan Leaf",
+   "from": "Nissan",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "car"
+   ],
+   "pv": 205006,
+   "img": "img/nissan-leaf.webp",
+   "credit": {
+    "author": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nissan_Leaf_(ZE2)_autoMOBIL_T%C3%BCbingen_2025_DSC_2752.jpg"
+   },
+   "fame": 31
+  },
+  {
+   "id": "vw-bus",
+   "name": "VW Bus",
+   "from": "Volkswagen",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "car"
+   ],
+   "pv": 203854,
+   "img": "img/vw-bus.webp",
+   "credit": {
+    "author": "Raizy",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:0385_Porsche_Diesel_Bus_blau.jpg"
+   },
+   "fame": 28
+  },
+  {
+   "id": "fiat-500",
+   "name": "Fiat 500",
+   "from": "Fiat",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "car"
+   ],
+   "pv": 197078,
+   "img": "img/fiat-500.webp",
+   "credit": {
+    "author": "IFCAR",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:1970_Fiat_500_L_--_2011_DC_1.jpg"
+   },
+   "fame": 25
+  },
+  {
+   "id": "jeep-cherokee",
+   "name": "Jeep Cherokee",
+   "from": "Jeep",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "car"
+   ],
+   "pv": 181905,
+   "img": "img/jeep-cherokee.webp",
+   "credit": {
+    "author": "IFCAR",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Jeep_Cherokee_2-door.jpg"
+   },
+   "fame": 22
+  },
+  {
+   "id": "honda-odyssey",
+   "name": "Honda Odyssey",
+   "from": "Honda",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "car"
+   ],
+   "pv": 168811,
+   "img": "img/honda-odyssey.webp",
+   "credit": {
+    "author": "Kevauto",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2018_Honda_Odyssey_Touring_3.5L,_front_8.18.19.jpg"
+   },
+   "fame": 19
+  },
+  {
+   "id": "chevrolet-bel-air",
+   "name": "Chevrolet Bel Air",
+   "from": "Chevrolet",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "car"
+   ],
+   "pv": 165834,
+   "img": "img/chevrolet-bel-air.webp",
+   "credit": {
+    "author": "Chevrolet pre-1978",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:57_Chevy_BelAir.jpg"
+   },
+   "fame": 16
+  },
+  {
+   "id": "dodge-caravan",
+   "name": "Dodge Caravan",
+   "from": "Dodge",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "car"
+   ],
+   "pv": 154642,
+   "img": "img/dodge-caravan.webp",
+   "credit": {
+    "author": "IFCAR",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:2011_Dodge_Grand_Caravan_Mainstreet_--_02-17-2011.jpg"
+   },
+   "fame": 13
+  },
+  {
+   "id": "chrysler-pt-cruiser",
+   "name": "Chrysler PT Cruiser",
+   "from": "Chrysler",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "car"
+   ],
+   "pv": 150909,
+   "img": "img/chrysler-pt-cruiser.webp",
+   "credit": {
+    "author": "IFCAR",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:2006-2009_Chrysler_PT_Cruiser.jpg"
+   },
+   "fame": 10
+  },
+  {
+   "id": "volvo-240",
+   "name": "Volvo 240",
+   "from": "Volvo",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "car"
+   ],
+   "pv": 146890,
+   "img": "img/volvo-240.webp",
+   "credit": {
+    "author": "OSX",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:1988-1991_Volvo_240_GL_station_wagon_(2011-06-15)_01.jpg"
+   },
+   "fame": 7
+  },
+  {
+   "id": "pontiac-aztek",
+   "name": "Pontiac Aztek",
+   "from": "Pontiac",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "car"
+   ],
+   "pv": 135975,
+   "img": "img/pontiac-aztek.webp",
+   "credit": {
+    "author": "IFCAR",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:2002-05_Pontiac_Aztek.jpg"
+   },
+   "fame": 4
+  },
+  {
+   "id": "kia-soul",
+   "name": "Kia Soul",
+   "from": "Kia",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "car"
+   ],
+   "pv": 116538,
+   "img": "img/kia-soul.webp",
+   "credit": {
+    "author": "Kevauto",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2023_Kia_Soul_GT-Line_(facelift),_front_12.11.22.jpg"
+   },
+   "fame": 1
+  }
+ ]
+}

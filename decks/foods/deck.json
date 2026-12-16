@@ -1,0 +1,767 @@
+{
+ "id": "foods",
+ "title": "Foods",
+ "cat": "food",
+ "people": [
+  {
+   "id": "hamburger",
+   "name": "Hamburger",
+   "from": "USA",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "dish"
+   ],
+   "pv": 621552,
+   "img": "img/hamburger.webp",
+   "credit": {
+    "author": "Hongreddotbrewhouse",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:RedDot_Burger.jpg"
+   },
+   "fame": 100
+  },
+  {
+   "id": "pizza",
+   "name": "Pizza",
+   "from": "Italy",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "dish"
+   ],
+   "pv": 588971,
+   "img": "img/pizza.webp",
+   "credit": {
+    "author": "igorovsyannykov",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Pizza-3007395.jpg"
+   },
+   "fame": 97
+  },
+  {
+   "id": "sushi",
+   "name": "Sushi",
+   "from": "Japan",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "dish"
+   ],
+   "pv": 560176,
+   "img": "img/sushi.webp",
+   "credit": {
+    "author": "chidorian from Japan",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sushi_platter.jpg"
+   },
+   "fame": 95
+  },
+  {
+   "id": "hot-dog",
+   "name": "Hot dog",
+   "from": "USA",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "dish"
+   ],
+   "pv": 557229,
+   "img": "img/hot-dog.webp",
+   "credit": {
+    "author": "Czar, original photographed by Renee Comet",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Hot_dog_with_mustard.png"
+   },
+   "fame": 92
+  },
+  {
+   "id": "caesar-salad",
+   "name": "Caesar salad",
+   "from": "Salad",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "dish"
+   ],
+   "pv": 527373,
+   "img": "img/caesar-salad.webp",
+   "credit": {
+    "author": "Geoff Peters from Vancouver, BC, Canada",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Caesar_salad_(2).jpg"
+   },
+   "fame": 89
+  },
+  {
+   "id": "ice-cream",
+   "name": "Ice cream",
+   "from": "Dessert",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "dish"
+   ],
+   "pv": 490237,
+   "img": "img/ice-cream.webp",
+   "credit": {
+    "author": "Steven Depolo",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vanilla_Ice_Cream_Cone_at_Camp_Manitoulin.jpg"
+   },
+   "fame": 87
+  },
+  {
+   "id": "french-fries",
+   "name": "French fries",
+   "from": "Side dish",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "dish"
+   ],
+   "pv": 463780,
+   "img": "img/french-fries.webp",
+   "credit": {
+    "author": "StockSnap",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:French_Fries.JPG"
+   },
+   "fame": 84
+  },
+  {
+   "id": "ramen",
+   "name": "Ramen",
+   "from": "Japan",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "dish"
+   ],
+   "pv": 440692,
+   "img": "img/ramen.webp",
+   "credit": {
+    "author": "Quercus acuta",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Shoyu_Ramen%EF%BC%88Tokyo_Ramen%EF%BC%89_-_01.jpg"
+   },
+   "fame": 81
+  },
+  {
+   "id": "paella",
+   "name": "Paella",
+   "from": "Spain",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "dish"
+   ],
+   "pv": 357624,
+   "img": "img/paella.webp",
+   "credit": {
+    "author": "Jan Harenburg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:01_Paella_Valenciana_original.jpg"
+   },
+   "fame": 79
+  },
+  {
+   "id": "croissant",
+   "name": "Croissant",
+   "from": "France",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "dish"
+   ],
+   "pv": 320861,
+   "img": "img/croissant.webp",
+   "credit": {
+    "author": "Petr Kratochvil",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Croissant-Petr_Kratochvil.jpg"
+   },
+   "fame": 76
+  },
+  {
+   "id": "pad-thai",
+   "name": "Pad thai",
+   "from": "Thailand",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "dish"
+   ],
+   "pv": 320550,
+   "img": "img/pad-thai.webp",
+   "credit": {
+    "author": "Takeaway",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Phat_Thai_kung_Chang_Khien_street_stall.jpg"
+   },
+   "fame": 73
+  },
+  {
+   "id": "bagel",
+   "name": "Bagel",
+   "from": "Bakery",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "dish"
+   ],
+   "pv": 300607,
+   "img": "img/bagel.webp",
+   "credit": {
+    "author": "Shisma",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bagel_with_sesame_3.jpg"
+   },
+   "fame": 71
+  },
+  {
+   "id": "taco",
+   "name": "Taco",
+   "from": "Mexico",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "dish"
+   ],
+   "pv": 292732,
+   "img": "img/taco.webp",
+   "credit": {
+    "author": "Larry Miller",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:001_Tacos_de_carnitas,_carne_asada_y_al_pastor.jpg"
+   },
+   "fame": 68
+  },
+  {
+   "id": "donut",
+   "name": "Donut",
+   "from": "Bakery",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "dish"
+   ],
+   "pv": 280594,
+   "img": "img/donut.webp",
+   "credit": {
+    "author": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Glazed-Donut.jpg"
+   },
+   "fame": 65
+  },
+  {
+   "id": "lasagna",
+   "name": "Lasagna",
+   "from": "Italy",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "dish"
+   ],
+   "pv": 255678,
+   "img": "img/lasagna.webp",
+   "credit": {
+    "author": "jules / stonesoup",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lasagne_-_stonesoup.jpg"
+   },
+   "fame": 63
+  },
+  {
+   "id": "dumpling",
+   "name": "Dumpling",
+   "from": "Asia",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "dish"
+   ],
+   "pv": 247519,
+   "img": "img/dumpling.webp",
+   "credit": {
+    "author": "Honmustak Chooica",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:HK_SYP_%E8%A5%BF%E7%87%9F%E7%9B%A4_Sai_Ying_Pun_Kwan_Yick_Building_%E5%90%8D%E6%98%9F%E6%B5%B7%E9%AE%AE%E9%85%92%E5%AE%B6_Star_Seafood_Restaurant_food_%E5%90%9E%E9%BA%B5_Wonton_dim_sum_October_2020_SS2_01.jpg"
+   },
+   "fame": 60
+  },
+  {
+   "id": "pancake",
+   "name": "Pancake",
+   "from": "Breakfast",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "dish"
+   ],
+   "pv": 246465,
+   "img": "img/pancake.webp",
+   "credit": {
+    "author": "Mae Mu",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Foodiesfeed.com_pouring-honey-on-pancakes-with-walnuts.jpg"
+   },
+   "fame": 57
+  },
+  {
+   "id": "bacon",
+   "name": "Bacon",
+   "from": "Breakfast",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "dish"
+   ],
+   "pv": 240409,
+   "img": "img/bacon.webp",
+   "credit": {
+    "author": "Made20rder555",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Made20bacon.png"
+   },
+   "fame": 55
+  },
+  {
+   "id": "cheesecake",
+   "name": "Cheesecake",
+   "from": "Dessert",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "dish"
+   ],
+   "pv": 239637,
+   "img": "img/cheesecake.webp",
+   "credit": {
+    "author": "zingyyellow",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Baked_cheesecake_with_raspberries_and_blueberries.jpg"
+   },
+   "fame": 52
+  },
+  {
+   "id": "burrito",
+   "name": "Burrito",
+   "from": "Mexico",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "dish"
+   ],
+   "pv": 237102,
+   "img": "img/burrito.webp",
+   "credit": {
+    "author": "samuelfernandezrivera",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Burrito.JPG"
+   },
+   "fame": 49
+  },
+  {
+   "id": "macaroni-and-cheese",
+   "name": "Macaroni and cheese",
+   "from": "USA",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "dish"
+   ],
+   "pv": 222965,
+   "img": "img/macaroni-and-cheese.webp",
+   "credit": {
+    "author": "Texasfoodgawker",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Original_Mac_n_Cheese_.jpg"
+   },
+   "fame": 46
+  },
+  {
+   "id": "fried-chicken",
+   "name": "Fried chicken",
+   "from": "USA",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "dish"
+   ],
+   "pv": 211388,
+   "img": "img/fried-chicken.webp",
+   "credit": {
+    "author": "Evan-Amos",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Fried-Chicken-Set.jpg"
+   },
+   "fame": 44
+  },
+  {
+   "id": "spaghetti",
+   "name": "Spaghetti",
+   "from": "Italy",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "dish"
+   ],
+   "pv": 192439,
+   "img": "img/spaghetti.webp",
+   "credit": {
+    "author": "Nnaluci",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Spaghettoni.jpg"
+   },
+   "fame": 41
+  },
+  {
+   "id": "waffle",
+   "name": "Waffle",
+   "from": "Breakfast",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "dish"
+   ],
+   "pv": 190335,
+   "img": "img/waffle.webp",
+   "credit": {
+    "author": "Parkerman & Christie from San Diego, USA",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Waffles_with_Strawberries.jpg"
+   },
+   "fame": 38
+  },
+  {
+   "id": "quesadilla",
+   "name": "Quesadilla",
+   "from": "Mexico",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "dish"
+   ],
+   "pv": 190187,
+   "img": "img/quesadilla.webp",
+   "credit": {
+    "author": "nsaum75¡שיחת!‎",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Empanada_flor_de_Calabaza.jpg"
+   },
+   "fame": 36
+  },
+  {
+   "id": "cinnamon-roll",
+   "name": "Cinnamon roll",
+   "from": "Bakery",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "dish"
+   ],
+   "pv": 168191,
+   "img": "img/cinnamon-roll.webp",
+   "credit": {
+    "author": "Kritzolina",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cinnamon_roll_in_Stockholm.jpg"
+   },
+   "fame": 33
+  },
+  {
+   "id": "nachos",
+   "name": "Nachos",
+   "from": "Mexico",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "dish"
+   ],
+   "pv": 164572,
+   "img": "img/nachos.webp",
+   "credit": {
+    "author": "chee.hong from Kuala Lumpur, Malaysia",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nachos-cheese.jpg"
+   },
+   "fame": 30
+  },
+  {
+   "id": "fried-rice",
+   "name": "Fried rice",
+   "from": "China",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "dish"
+   ],
+   "pv": 158537,
+   "img": "img/fried-rice.webp",
+   "credit": {
+    "author": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Koh_Mak,_Thailand,_Fried_rice_with_seafood,_Thai_fried_rice.jpg"
+   },
+   "fame": 28
+  },
+  {
+   "id": "apple-pie",
+   "name": "Apple pie",
+   "from": "Dessert",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "dish"
+   ],
+   "pv": 141915,
+   "img": "img/apple-pie.webp",
+   "credit": {
+    "author": "Shisma",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Apple_pie_14.jpg"
+   },
+   "fame": 25
+  },
+  {
+   "id": "chicken-nugget",
+   "name": "Chicken nugget",
+   "from": "USA",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "dish"
+   ],
+   "pv": 129107,
+   "img": "img/chicken-nugget.webp",
+   "credit": {
+    "author": "James Palinsad",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chicken_Nuggets.jpg"
+   },
+   "fame": 22
+  },
+  {
+   "id": "pb-j-sandwich",
+   "name": "PB&J sandwich",
+   "from": "USA",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "dish"
+   ],
+   "pv": 124880,
+   "img": "img/pb-j-sandwich.webp",
+   "credit": {
+    "author": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Peanut-Butter-Jelly-Sandwich.jpg"
+   },
+   "fame": 20
+  },
+  {
+   "id": "chocolate-chip-cookie",
+   "name": "Chocolate chip cookie",
+   "from": "Dessert",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "dish"
+   ],
+   "pv": 123030,
+   "img": "img/chocolate-chip-cookie.webp",
+   "credit": {
+    "author": "brainloc on sxc.hu (Bob Smith)",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Choco_chip_cookie.png"
+   },
+   "fame": 17
+  },
+  {
+   "id": "brownie",
+   "name": "Brownie",
+   "from": "Dessert",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "dish"
+   ],
+   "pv": 117230,
+   "img": "img/brownie.webp",
+   "credit": {
+    "author": "Ɱ",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chocolatebrownie.JPG"
+   },
+   "fame": 14
+  },
+  {
+   "id": "grilled-cheese",
+   "name": "Grilled cheese",
+   "from": "USA",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "dish"
+   ],
+   "pv": 106453,
+   "img": "img/grilled-cheese.webp",
+   "credit": {
+    "author": "Willis Lam",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Classic_Grilled_Cheese_Sandwich_(25791331763)_(cropped).jpg"
+   },
+   "fame": 12
+  },
+  {
+   "id": "meatball",
+   "name": "Meatball",
+   "from": "Italy",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "dish"
+   ],
+   "pv": 105676,
+   "img": "img/meatball.webp",
+   "credit": {
+    "author": "ralphhogaboom",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Soup_with_meatballs-01.jpg"
+   },
+   "fame": 9
+  },
+  {
+   "id": "clam-chowder",
+   "name": "Clam chowder",
+   "from": "USA",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "dish"
+   ],
+   "pv": 95271,
+   "img": "img/clam-chowder.webp",
+   "credit": {
+    "author": "Jon SullivanThe original uploader was Y6y6y6 at English Wikipedia.",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Quail_07_bg_041506.jpg"
+   },
+   "fame": 6
+  },
+  {
+   "id": "fried-egg",
+   "name": "Fried egg",
+   "from": "Breakfast",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "dish"
+   ],
+   "pv": 83552,
+   "img": "img/fried-egg.webp",
+   "credit": {
+    "author": "Matthew Murdoch",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fried_Egg_2.jpg"
+   },
+   "fame": 4
+  },
+  {
+   "id": "cupcake",
+   "name": "Cupcake",
+   "from": "Dessert",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "dish"
+   ],
+   "pv": 65741,
+   "img": "img/cupcake.webp",
+   "credit": {
+    "author": "Marc-Lautenbacher",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cupcakes,_chocolate_and_strawberry_flavour.jpg"
+   },
+   "fame": 1
+  }
+ ]
+}

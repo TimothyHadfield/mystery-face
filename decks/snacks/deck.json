@@ -1,0 +1,747 @@
+{
+ "id": "snacks",
+ "title": "Chips & snacks",
+ "cat": "food",
+ "people": [
+  {
+   "id": "oreo",
+   "name": "Oreo",
+   "from": "Mondelez",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "snack"
+   ],
+   "pv": 332614,
+   "img": "img/oreo.webp",
+   "credit": {
+    "author": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Oreo-Two-Cookies.png"
+   },
+   "fame": 100
+  },
+  {
+   "id": "popcorn",
+   "name": "Popcorn",
+   "from": "Snack",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "snack"
+   ],
+   "pv": 300765,
+   "img": "img/popcorn.webp",
+   "credit": {
+    "author": "Bill Ebbesen",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Popcorn_-_Studio_-_2011.jpg"
+   },
+   "fame": 97
+  },
+  {
+   "id": "pringles",
+   "name": "Pringles",
+   "from": "Kellanova",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "snack"
+   ],
+   "pv": 280139,
+   "img": "img/pringles.webp",
+   "credit": {
+    "author": "Famartin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2020-09-06_16_12_15_An_open_can_of_Original_Pringles_in_the_Franklin_Farm_section_of_Oak_Hill,_Fairfax_County,_Virginia.jpg"
+   },
+   "fame": 94
+  },
+  {
+   "id": "lay-s",
+   "name": "Lay's",
+   "from": "Frito-Lay",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "snack"
+   ],
+   "pv": 266877,
+   "img": "img/lay-s.webp",
+   "credit": {
+    "author": "Famartin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2019-02-26_13_04_53_Lay%27s_Salt_and_Vinegar_Flavored_Potato_Chips_in_the_Dulles_section_of_Sterling,_Loudoun_County,_Virginia.jpg"
+   },
+   "fame": 92
+  },
+  {
+   "id": "pretzel",
+   "name": "Pretzel",
+   "from": "Snack",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "snack"
+   ],
+   "pv": 251894,
+   "img": "img/pretzel.webp",
+   "credit": {
+    "author": "Sundar1",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:BrezelnSalz02_(cropped).JPG"
+   },
+   "fame": 89
+  },
+  {
+   "id": "doritos",
+   "name": "Doritos",
+   "from": "Frito-Lay",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "snack"
+   ],
+   "pv": 242578,
+   "img": "img/doritos.webp",
+   "credit": {
+    "author": "Larry D. Moore",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nacho_Cheese_Flavor_Doritos_Ready_to_Party.jpg"
+   },
+   "fame": 86
+  },
+  {
+   "id": "cheetos",
+   "name": "Cheetos",
+   "from": "Frito-Lay",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "snack"
+   ],
+   "pv": 207390,
+   "img": "img/cheetos.webp",
+   "credit": {
+    "author": "Scott Ehardt",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:CheetosCrop.jpg"
+   },
+   "fame": 84
+  },
+  {
+   "id": "pop-tarts",
+   "name": "Pop-Tarts",
+   "from": "Kellanova",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "snack"
+   ],
+   "pv": 134416,
+   "img": "img/pop-tarts.webp",
+   "credit": {
+    "author": "Famartin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2020-02-28_23_50_27_An_unfrosted_blueberry_pop-tart_broken_into_two_pieces_in_the_Franklin_Farm_section_of_Oak_Hill,_Fairfax_County,_Virginia.jpg"
+   },
+   "fame": 81
+  },
+  {
+   "id": "twinkie",
+   "name": "Twinkie",
+   "from": "Hostess",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "snack"
+   ],
+   "pv": 120006,
+   "img": "img/twinkie.webp",
+   "credit": {
+    "author": "Larry D. Moore",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hostess_twinkies.jpg"
+   },
+   "fame": 78
+  },
+  {
+   "id": "takis",
+   "name": "Takis",
+   "from": "Barcel",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "snack"
+   ],
+   "pv": 117864,
+   "img": "img/takis.webp",
+   "credit": {
+    "author": "Thomson200",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Barcel_Guacamole_Takis.jpg"
+   },
+   "fame": 75
+  },
+  {
+   "id": "beef-jerky",
+   "name": "Beef jerky",
+   "from": "Snack",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "snack"
+   ],
+   "pv": 110904,
+   "img": "img/beef-jerky.webp",
+   "credit": {
+    "author": "Larry Jacobsen from Cheyenne Wyoming",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jerky_(1).jpg"
+   },
+   "fame": 72
+  },
+  {
+   "id": "cheez-it",
+   "name": "Cheez-It",
+   "from": "Kellanova",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "snack"
+   ],
+   "pv": 104200,
+   "img": "img/cheez-it.webp",
+   "credit": {
+    "author": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Cheez-It-Crackers.jpg"
+   },
+   "fame": 70
+  },
+  {
+   "id": "cracker-jack",
+   "name": "Cracker Jack",
+   "from": "Frito-Lay",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "snack"
+   ],
+   "pv": 99041,
+   "img": "img/cracker-jack.webp",
+   "credit": {
+    "author": "Lindsey Turner",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cracker_jacks.jpg"
+   },
+   "fame": 67
+  },
+  {
+   "id": "trail-mix",
+   "name": "Trail mix",
+   "from": "Snack",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "snack"
+   ],
+   "pv": 94721,
+   "img": "img/trail-mix.webp",
+   "credit": {
+    "author": "Famartin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2021-05-15_04_45_03_A_sample_of_Kirkland_Trail_Mix_in_the_Dulles_section_of_Sterling,_Loudoun_County,_Virginia.jpg"
+   },
+   "fame": 64
+  },
+  {
+   "id": "goldfish-crackers",
+   "name": "Goldfish crackers",
+   "from": "Pepperidge Farm",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "snack"
+   ],
+   "pv": 91976,
+   "img": "img/goldfish-crackers.webp",
+   "credit": {
+    "author": "Evan-Amos",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Goldfish-Crackers.jpg"
+   },
+   "fame": 62
+  },
+  {
+   "id": "ritz-crackers",
+   "name": "Ritz Crackers",
+   "from": "Mondelez",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "snack"
+   ],
+   "pv": 86494,
+   "img": "img/ritz-crackers.webp",
+   "credit": {
+    "author": "Famartin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2020-07-19_12_17_29_A_sample_of_Nabisco_Mini_Ritz_crackers_in_the_Dulles_section_of_Sterling,_Loudoun_County,_Virginia.jpg"
+   },
+   "fame": 59
+  },
+  {
+   "id": "slim-jim",
+   "name": "Slim Jim",
+   "from": "Conagra",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "snack"
+   ],
+   "pv": 75784,
+   "img": "img/slim-jim.webp",
+   "credit": {
+    "author": "Fend",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Slim_Jim.jpg"
+   },
+   "fame": 56
+  },
+  {
+   "id": "fritos",
+   "name": "Fritos",
+   "from": "Frito-Lay",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "snack"
+   ],
+   "pv": 67275,
+   "img": "img/fritos.webp",
+   "credit": {
+    "author": "Mx. Granger",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Fritos_on_a_white_background.jpg"
+   },
+   "fame": 53
+  },
+  {
+   "id": "fig-newtons",
+   "name": "Fig Newtons",
+   "from": "Mondelez",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "snack"
+   ],
+   "pv": 66683,
+   "img": "img/fig-newtons.webp",
+   "credit": {
+    "author": "Famartin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2020-07-01_21_36_31_An_individual_Nabisco_Fig_Newton_in_the_Franklin_Farm_section_of_Oak_Hill,_Fairfax_County,_Virginia.jpg"
+   },
+   "fame": 50
+  },
+  {
+   "id": "chips-ahoy",
+   "name": "Chips Ahoy!",
+   "from": "Mondelez",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "snack"
+   ],
+   "pv": 50927,
+   "img": "img/chips-ahoy.webp",
+   "credit": {
+    "author": "BrokenSphere",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chips_Ahoy!_regular_chocolate_chip_cookies.JPG"
+   },
+   "fame": 48
+  },
+  {
+   "id": "animal-crackers",
+   "name": "Animal crackers",
+   "from": "Snack",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "snack"
+   ],
+   "pv": 50674,
+   "img": "img/animal-crackers.webp",
+   "credit": {
+    "author": "Baseball Bugs Uploaded by Baseball Bugs at en.wikipedia",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Barnum%27s_animals_examples.JPG"
+   },
+   "fame": 45
+  },
+  {
+   "id": "ruffles",
+   "name": "Ruffles",
+   "from": "Frito-Lay",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "snack"
+   ],
+   "pv": 50565,
+   "img": "img/ruffles.webp",
+   "credit": {
+    "author": "Ser Amantio di Nicolao",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Opened_bag_of_Ruffles_All_Dressed_potato_chips_(cropped).jpg"
+   },
+   "fame": 42
+  },
+  {
+   "id": "triscuit",
+   "name": "Triscuit",
+   "from": "Mondelez",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "snack"
+   ],
+   "pv": 44715,
+   "img": "img/triscuit.webp",
+   "credit": {
+    "author": "Famartin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2020-07-01_18_53_28_An_individual_Original_Triscuit_in_the_Franklin_Farm_section_of_Oak_Hill,_Fairfax_County,_Virginia.jpg"
+   },
+   "fame": 40
+  },
+  {
+   "id": "uncrustables",
+   "name": "Uncrustables",
+   "from": "Smucker's",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "snack"
+   ],
+   "pv": 41717,
+   "img": "img/uncrustables.webp",
+   "credit": {
+    "author": "Austin Kirk",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Smucker%27s_Uncrustable_Cut_-_Day_26_of_100_Project_(8126561088).jpg"
+   },
+   "fame": 37
+  },
+  {
+   "id": "funyuns",
+   "name": "Funyuns",
+   "from": "Frito-Lay",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "snack"
+   ],
+   "pv": 41272,
+   "img": "img/funyuns.webp",
+   "credit": {
+    "author": "Dwight Burdette",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Regular_Funyuns.JPG"
+   },
+   "fame": 34
+  },
+  {
+   "id": "nutter-butter",
+   "name": "Nutter Butter",
+   "from": "Mondelez",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "snack"
+   ],
+   "pv": 40443,
+   "img": "img/nutter-butter.webp",
+   "credit": {
+    "author": "Geoff",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nutter_Butter_cookies.JPG"
+   },
+   "fame": 31
+  },
+  {
+   "id": "cheese-puffs",
+   "name": "Cheese puffs",
+   "from": "Snack",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "snack"
+   ],
+   "pv": 39222,
+   "img": "img/cheese-puffs.webp",
+   "credit": {
+    "author": "Chris Woodrich",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:No_Name_cheese_flavour_twists,_Canada,_detail_02.jpg"
+   },
+   "fame": 28
+  },
+  {
+   "id": "rice-krispies-treats",
+   "name": "Rice Krispies Treats",
+   "from": "Kellogg's",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "snack"
+   ],
+   "pv": 37783,
+   "img": "img/rice-krispies-treats.webp",
+   "credit": {
+    "author": "ImGz",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:RKTsquares.jpg"
+   },
+   "fame": 26
+  },
+  {
+   "id": "gushers",
+   "name": "Gushers",
+   "from": "General Mills",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "snack"
+   ],
+   "pv": 36672,
+   "img": "img/gushers.webp",
+   "credit": {
+    "author": "Thomson200",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Betty_Crocker_Fruit_Gushers_pieces_(cropped).jpg"
+   },
+   "fame": 23
+  },
+  {
+   "id": "tostitos",
+   "name": "Tostitos",
+   "from": "Frito-Lay",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "snack"
+   ],
+   "pv": 35523,
+   "img": "img/tostitos.webp",
+   "credit": {
+    "author": "Famartin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2019-12-16_15_52_18_Tostitos_Bite_Size_tortilla_chips_and_Salsa_Con_Queso_dip_in_the_Dulles_section_of_Sterling,_Loudoun_County,_Virginia.jpg"
+   },
+   "fame": 20
+  },
+  {
+   "id": "sunchips",
+   "name": "SunChips",
+   "from": "Frito-Lay",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "snack"
+   ],
+   "pv": 34975,
+   "img": "img/sunchips.webp",
+   "credit": {
+    "author": "Famartin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2019-01-29_18_45_20_Garden_Salsa_Sun_Chips_in_the_Dulles_section_of_Sterling,_Loudoun_County,_Virginia.jpg"
+   },
+   "fame": 18
+  },
+  {
+   "id": "nilla-wafers",
+   "name": "Nilla Wafers",
+   "from": "Mondelez",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "snack"
+   ],
+   "pv": 30623,
+   "img": "img/nilla-wafers.webp",
+   "credit": {
+    "author": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Nilla-Wafers.jpg"
+   },
+   "fame": 15
+  },
+  {
+   "id": "chex-mix",
+   "name": "Chex Mix",
+   "from": "General Mills",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "snack"
+   ],
+   "pv": 30450,
+   "img": "img/chex-mix.webp",
+   "credit": {
+    "author": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Chex-Mix-Pile.jpg"
+   },
+   "fame": 12
+  },
+  {
+   "id": "fruit-roll-ups",
+   "name": "Fruit Roll-Ups",
+   "from": "General Mills",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "snack"
+   ],
+   "pv": 29247,
+   "img": "img/fruit-roll-ups.webp",
+   "credit": {
+    "author": "Thomson200",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Betty_Crocker_Fruit_Roll-Ups.jpg"
+   },
+   "fame": 9
+  },
+  {
+   "id": "teddy-grahams",
+   "name": "Teddy Grahams",
+   "from": "Mondelez",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "snack"
+   ],
+   "pv": 23537,
+   "img": "img/teddy-grahams.webp",
+   "credit": {
+    "author": "AccurateZoomer",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:TeddyCookieHoney.jpg"
+   },
+   "fame": 6
+  },
+  {
+   "id": "hostess-cupcake",
+   "name": "Hostess CupCake",
+   "from": "Hostess",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "snack"
+   ],
+   "pv": 20970,
+   "img": "img/hostess-cupcake.webp",
+   "credit": {
+    "author": "Evan-Amos",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Hostess-Cupcake-Whole.jpg"
+   },
+   "fame": 4
+  },
+  {
+   "id": "wheat-thins",
+   "name": "Wheat Thins",
+   "from": "Mondelez",
+   "gender": "x",
+   "kind": "food",
+   "tags": [
+    "food",
+    "snack"
+   ],
+   "pv": 14240,
+   "img": "img/wheat-thins.webp",
+   "credit": {
+    "author": "Famartin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2020-07-01_18_52_04_An_individual_Nabisco_Original_Wheat_Thin_in_the_Franklin_Farm_section_of_Oak_Hill,_Fairfax_County,_Virginia.jpg"
+   },
+   "fame": 1
+  }
+ ]
+}

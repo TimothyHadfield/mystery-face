@@ -1,0 +1,467 @@
+{
+ "id": "restaurants",
+ "title": "Sit-down restaurants",
+ "cat": "brands",
+ "people": [
+  {
+   "id": "hard-rock-cafe",
+   "name": "Hard Rock Cafe",
+   "from": "American",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "restaurant"
+   ],
+   "pv": 247424,
+   "img": "img/hard-rock-cafe.webp",
+   "credit": {
+    "author": "Adz2042",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hard_Rock_Cafe_London.jpg"
+   },
+   "fame": 100
+  },
+  {
+   "id": "the-cheesecake-factory",
+   "name": "The Cheesecake Factory",
+   "from": "American",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "restaurant"
+   ],
+   "pv": 214443,
+   "img": "img/the-cheesecake-factory.webp",
+   "credit": {
+    "author": "Harrison Keely",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:A_Cheesecake_Factory_restaurant_at_The_Summit_mall_in_Birmingham,_Alabama_01.jpg"
+   },
+   "fame": 96
+  },
+  {
+   "id": "benihana",
+   "name": "Benihana",
+   "from": "Japanese",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "restaurant"
+   ],
+   "pv": 189695,
+   "img": "img/benihana.webp",
+   "credit": {
+    "author": "Leonard J. DeFrancisci",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Benihana_restaurant_(Manhattan,_New_York).jpg"
+   },
+   "fame": 91
+  },
+  {
+   "id": "waffle-house",
+   "name": "Waffle House",
+   "from": "Diner",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "restaurant"
+   ],
+   "pv": 179617,
+   "img": "img/waffle-house.webp",
+   "credit": {
+    "author": "Harrison Keely",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:A_Waffle_House_restaurant_in_Jasper,_Georgia,_US.jpg"
+   },
+   "fame": 86
+  },
+  {
+   "id": "cracker-barrel",
+   "name": "Cracker Barrel",
+   "from": "Southern",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "restaurant"
+   ],
+   "pv": 176809,
+   "img": "img/cracker-barrel.webp",
+   "credit": {
+    "author": "Todd Van Hoosear",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cracker_Barrel_-_40469441593.jpg"
+   },
+   "fame": 82
+  },
+  {
+   "id": "texas-roadhouse",
+   "name": "Texas Roadhouse",
+   "from": "Steak",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "restaurant"
+   ],
+   "pv": 176448,
+   "img": "img/texas-roadhouse.webp",
+   "credit": {
+    "author": "The Bushranger",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Texas_Roadhouse,_Dothan,_Alabama.jpg"
+   },
+   "fame": 78
+  },
+  {
+   "id": "olive-garden",
+   "name": "Olive Garden",
+   "from": "Italian",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "restaurant"
+   ],
+   "pv": 168358,
+   "img": "img/olive-garden.webp",
+   "credit": {
+    "author": "Famartin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2021-08-18_19_54_47_The_exterior_front_entrance_of_the_Olive_Garden_in_the_Fair_Lakes_Shopping_Center_in_Fair_Lakes,_Fairfax_County,_Virginia_during_the_evening.jpg"
+   },
+   "fame": 73
+  },
+  {
+   "id": "denny-s",
+   "name": "Denny's",
+   "from": "Diner",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "restaurant"
+   ],
+   "pv": 168038,
+   "img": "img/denny-s.webp",
+   "credit": {
+    "author": "Billy Hathorn",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Denny%27s_Restaurant,_Webb_County,_TX_IMG_3175.JPG"
+   },
+   "fame": 68
+  },
+  {
+   "id": "chili-s",
+   "name": "Chili's",
+   "from": "Tex-Mex",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "restaurant"
+   ],
+   "pv": 147967,
+   "img": "img/chili-s.webp",
+   "credit": {
+    "author": "Michael Martin from Cypress, Texas",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chili%27s_Brownsville_-_Flickr_-_pinemikey.jpg"
+   },
+   "fame": 64
+  },
+  {
+   "id": "red-lobster",
+   "name": "Red Lobster",
+   "from": "Seafood",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "restaurant"
+   ],
+   "pv": 144457,
+   "img": "img/red-lobster.webp",
+   "credit": {
+    "author": "Harrison Keely",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:A_Red_Lobster_seafood_restaurant_in_Chattanooga,_Tennessee_09.jpg"
+   },
+   "fame": 60
+  },
+  {
+   "id": "ihop",
+   "name": "IHOP",
+   "from": "Pancakes",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "restaurant"
+   ],
+   "pv": 143165,
+   "img": "img/ihop.webp",
+   "credit": {
+    "author": "Harrison Keely",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_exterior_of_a_modern_IHOP_restaurant_in_Greenville,_South_Carolina_03.jpg"
+   },
+   "fame": 55
+  },
+  {
+   "id": "tgi-fridays",
+   "name": "TGI Fridays",
+   "from": "American",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "restaurant"
+   ],
+   "pv": 136415,
+   "img": "img/tgi-fridays.webp",
+   "credit": {
+    "author": "Mike Mozart from Funny YouTube, USA",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:TGI_Friday%27s_Restaurant_Waterbury_CT_branch_June_2014_(14349873515).jpg"
+   },
+   "fame": 50
+  },
+  {
+   "id": "applebee-s",
+   "name": "Applebee's",
+   "from": "American",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "restaurant"
+   ],
+   "pv": 126172,
+   "img": "img/applebee-s.webp",
+   "credit": {
+    "author": "Michael Rivera",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Applebee%27s,_Griffin.JPG"
+   },
+   "fame": 46
+  },
+  {
+   "id": "buffalo-wild-wings",
+   "name": "Buffalo Wild Wings",
+   "from": "Wings",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "restaurant"
+   ],
+   "pv": 121221,
+   "img": "img/buffalo-wild-wings.webp",
+   "credit": {
+    "author": "Sk5893",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Buffalo_Wild_Wings_Exterior.jpg"
+   },
+   "fame": 42
+  },
+  {
+   "id": "ruth-s-chris-steak-house",
+   "name": "Ruth's Chris Steak House",
+   "from": "Steak",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "restaurant"
+   ],
+   "pv": 119075,
+   "img": "img/ruth-s-chris-steak-house.webp",
+   "credit": {
+    "author": "Mx. Granger",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Ruth%27s_Chris_Steak_House,_Charlotte.jpg"
+   },
+   "fame": 37
+  },
+  {
+   "id": "outback-steakhouse",
+   "name": "Outback Steakhouse",
+   "from": "Steak",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "restaurant"
+   ],
+   "pv": 109225,
+   "img": "img/outback-steakhouse.webp",
+   "credit": {
+    "author": "Wikideas1",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Outback_Steakhouse.jpg"
+   },
+   "fame": 32
+  },
+  {
+   "id": "p-f-chang-s",
+   "name": "P. F. Chang's",
+   "from": "Chinese",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "restaurant"
+   ],
+   "pv": 103198,
+   "img": "img/p-f-chang-s.webp",
+   "credit": {
+    "author": "ajay_suresh",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:P._F._Chang%27s_(51787277577).jpg"
+   },
+   "fame": 28
+  },
+  {
+   "id": "dave-buster-s",
+   "name": "Dave & Buster's",
+   "from": "Food & games",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "restaurant"
+   ],
+   "pv": 100963,
+   "img": "img/dave-buster-s.webp",
+   "credit": {
+    "author": "Michael Rivera",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dave_%26_Buster%27s_Marietta_exterior.JPG"
+   },
+   "fame": 24
+  },
+  {
+   "id": "rainforest-cafe",
+   "name": "Rainforest Cafe",
+   "from": "American",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "restaurant"
+   ],
+   "pv": 99149,
+   "img": "img/rainforest-cafe.webp",
+   "credit": {
+    "author": "Joetregembo",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rainforest-cafe-auburn-hills-michigan.jpg"
+   },
+   "fame": 19
+  },
+  {
+   "id": "red-robin",
+   "name": "Red Robin",
+   "from": "Burgers",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "restaurant"
+   ],
+   "pv": 70997,
+   "img": "img/red-robin.webp",
+   "credit": {
+    "author": "Cbraccialini",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Red_Robin_Restaurant_Exterior_2015.jpg"
+   },
+   "fame": 14
+  },
+  {
+   "id": "golden-corral",
+   "name": "Golden Corral",
+   "from": "Buffet",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "restaurant"
+   ],
+   "pv": 65689,
+   "img": "img/golden-corral.webp",
+   "credit": {
+    "author": "Ildar Sagdejev (Specious)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2008-11-20_Golden_Corral_in_Durham.jpg"
+   },
+   "fame": 10
+  },
+  {
+   "id": "bob-evans-restaurants",
+   "name": "Bob Evans Restaurants",
+   "from": "Diner",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "restaurant"
+   ],
+   "pv": 62553,
+   "img": "img/bob-evans-restaurants.webp",
+   "credit": {
+    "author": "Youngamerican (talk) (Uploads)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:BobEvansHuntWV.jpg"
+   },
+   "fame": 6
+  },
+  {
+   "id": "longhorn-steakhouse",
+   "name": "LongHorn Steakhouse",
+   "from": "Steak",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "restaurant"
+   ],
+   "pv": 56593,
+   "img": "img/longhorn-steakhouse.webp",
+   "credit": {
+    "author": "The Bushranger",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:LongHorn_Steakhouse,_Thomasville,_Georgia.jpg"
+   },
+   "fame": 1
+  }
+ ]
+}

@@ -1,0 +1,647 @@
+{
+ "id": "game-consoles",
+ "title": "Game consoles",
+ "cat": "tech",
+ "people": [
+  {
+   "id": "playstation-5",
+   "name": "PlayStation 5",
+   "from": "Sony, 2020",
+   "gender": "x",
+   "kind": "gadget",
+   "tags": [
+    "tech",
+    "console"
+   ],
+   "pv": 1591338,
+   "img": "img/playstation-5.webp",
+   "credit": {
+    "author": "Howardcorn33",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Black_and_white_Playstation_5_base_edition_with_controller.png"
+   },
+   "fame": 100
+  },
+  {
+   "id": "nintendo-switch",
+   "name": "Nintendo Switch",
+   "from": "Nintendo, 2017",
+   "gender": "x",
+   "kind": "gadget",
+   "tags": [
+    "tech",
+    "console"
+   ],
+   "pv": 1156229,
+   "img": "img/nintendo-switch.webp",
+   "credit": {
+    "author": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-wJoyCons-BlRd-Standing-FL.jpg"
+   },
+   "fame": 97
+  },
+  {
+   "id": "playstation-2",
+   "name": "PlayStation 2",
+   "from": "Sony, 2000",
+   "gender": "x",
+   "kind": "gadget",
+   "tags": [
+    "tech",
+    "console"
+   ],
+   "pv": 876456,
+   "img": "img/playstation-2.webp",
+   "credit": {
+    "author": "Perchybits",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Sony_PlayStation_2.png"
+   },
+   "fame": 94
+  },
+  {
+   "id": "playstation-4",
+   "name": "PlayStation 4",
+   "from": "Sony, 2013",
+   "gender": "x",
+   "kind": "gadget",
+   "tags": [
+    "tech",
+    "console"
+   ],
+   "pv": 862363,
+   "img": "img/playstation-4.webp",
+   "credit": {
+    "author": "JoeJohnson2 (complied cropped adjusted)",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:PS4_consoles_montage.jpg"
+   },
+   "fame": 90
+  },
+  {
+   "id": "playstation-3",
+   "name": "PlayStation 3",
+   "from": "Sony, 2006",
+   "gender": "x",
+   "kind": "gadget",
+   "tags": [
+    "tech",
+    "console"
+   ],
+   "pv": 757886,
+   "img": "img/playstation-3.webp",
+   "credit": {
+    "author": "Evan-Amos (original photos)",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:PS3_consoles_montage_HQ.png"
+   },
+   "fame": 87
+  },
+  {
+   "id": "playstation",
+   "name": "PlayStation",
+   "from": "Sony, 1995",
+   "gender": "x",
+   "kind": "gadget",
+   "tags": [
+    "tech",
+    "console"
+   ],
+   "pv": 657128,
+   "img": "img/playstation.webp",
+   "credit": {
+    "author": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:PSX-Console-wController.jpg"
+   },
+   "fame": 84
+  },
+  {
+   "id": "xbox-360",
+   "name": "Xbox 360",
+   "from": "Microsoft, 2005",
+   "gender": "x",
+   "kind": "gadget",
+   "tags": [
+    "tech",
+    "console"
+   ],
+   "pv": 652457,
+   "img": "img/xbox-360.webp",
+   "credit": {
+    "author": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Microsoft-Xbox-360-E-wController.jpg"
+   },
+   "fame": 81
+  },
+  {
+   "id": "xbox-series-s",
+   "name": "Xbox Series S",
+   "from": "Microsoft, 2020",
+   "gender": "x",
+   "kind": "gadget",
+   "tags": [
+    "tech",
+    "console"
+   ],
+   "pv": 638248,
+   "img": "img/xbox-series-s.webp",
+   "credit": {
+    "author": "AsmodeanUnderscore",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Xbox_Series_S_with_controller_(transparent_background).png"
+   },
+   "fame": 78
+  },
+  {
+   "id": "nintendo-ds",
+   "name": "Nintendo DS",
+   "from": "Nintendo, 2004",
+   "gender": "x",
+   "kind": "gadget",
+   "tags": [
+    "tech",
+    "console"
+   ],
+   "pv": 637396,
+   "img": "img/nintendo-ds.webp",
+   "credit": {
+    "author": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Nintendo-DS-Fat-Blue.png"
+   },
+   "fame": 74
+  },
+  {
+   "id": "nes",
+   "name": "NES",
+   "from": "Nintendo, 1985",
+   "gender": "x",
+   "kind": "gadget",
+   "tags": [
+    "tech",
+    "console"
+   ],
+   "pv": 629112,
+   "img": "img/nes.webp",
+   "credit": {
+    "author": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:NES-Console-Set.png"
+   },
+   "fame": 71
+  },
+  {
+   "id": "wii",
+   "name": "Wii",
+   "from": "Nintendo, 2006",
+   "gender": "x",
+   "kind": "gadget",
+   "tags": [
+    "tech",
+    "console"
+   ],
+   "pv": 616592,
+   "img": "img/wii.webp",
+   "credit": {
+    "author": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Wii-Console.png"
+   },
+   "fame": 68
+  },
+  {
+   "id": "psp",
+   "name": "PSP",
+   "from": "Sony, 2005",
+   "gender": "x",
+   "kind": "gadget",
+   "tags": [
+    "tech",
+    "console"
+   ],
+   "pv": 607232,
+   "img": "img/psp.webp",
+   "credit": {
+    "author": "Psp-1000.jpg: Evan-Amos derivative work: Alphathon™ (talk)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:PSP-1000.png"
+   },
+   "fame": 65
+  },
+  {
+   "id": "nintendo-3ds",
+   "name": "Nintendo 3DS",
+   "from": "Nintendo, 2011",
+   "gender": "x",
+   "kind": "gadget",
+   "tags": [
+    "tech",
+    "console"
+   ],
+   "pv": 575676,
+   "img": "img/nintendo-3ds.webp",
+   "credit": {
+    "author": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Nintendo-3DS-AquaOpen.png"
+   },
+   "fame": 62
+  },
+  {
+   "id": "xbox-one",
+   "name": "Xbox One",
+   "from": "Microsoft, 2013",
+   "gender": "x",
+   "kind": "gadget",
+   "tags": [
+    "tech",
+    "console"
+   ],
+   "pv": 570744,
+   "img": "img/xbox-one.webp",
+   "credit": {
+    "author": "Evan-Amos (original photos)",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Xbox_One_consoles_montage.png"
+   },
+   "fame": 58
+  },
+  {
+   "id": "gamecube",
+   "name": "GameCube",
+   "from": "Nintendo, 2001",
+   "gender": "x",
+   "kind": "gadget",
+   "tags": [
+    "tech",
+    "console"
+   ],
+   "pv": 520515,
+   "img": "img/gamecube.webp",
+   "credit": {
+    "author": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:GameCube-Console-Set.png"
+   },
+   "fame": 55
+  },
+  {
+   "id": "game-boy",
+   "name": "Game Boy",
+   "from": "Nintendo, 1989",
+   "gender": "x",
+   "kind": "gadget",
+   "tags": [
+    "tech",
+    "console"
+   ],
+   "pv": 518137,
+   "img": "img/game-boy.webp",
+   "credit": {
+    "author": "Transfrom JPEG version and remove white background. Original by Evan-Amos.",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Game-Boy-FL.png"
+   },
+   "fame": 52
+  },
+  {
+   "id": "super-nintendo",
+   "name": "Super Nintendo",
+   "from": "Nintendo, 1991",
+   "gender": "x",
+   "kind": "gadget",
+   "tags": [
+    "tech",
+    "console"
+   ],
+   "pv": 507101,
+   "img": "img/super-nintendo.webp",
+   "credit": {
+    "author": "Evan-Amos",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:SNES-Mod1-Console-Set.png"
+   },
+   "fame": 49
+  },
+  {
+   "id": "nintendo-64",
+   "name": "Nintendo 64",
+   "from": "Nintendo, 1996",
+   "gender": "x",
+   "kind": "gadget",
+   "tags": [
+    "tech",
+    "console"
+   ],
+   "pv": 503430,
+   "img": "img/nintendo-64.webp",
+   "credit": {
+    "author": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Nintendo-64-wController-L.jpg"
+   },
+   "fame": 46
+  },
+  {
+   "id": "game-boy-advance",
+   "name": "Game Boy Advance",
+   "from": "Nintendo, 2001",
+   "gender": "x",
+   "kind": "gadget",
+   "tags": [
+    "tech",
+    "console"
+   ],
+   "pv": 480341,
+   "img": "img/game-boy-advance.webp",
+   "credit": {
+    "author": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Nintendo-Game-Boy-Advance-Purple-FL.png"
+   },
+   "fame": 43
+  },
+  {
+   "id": "sega-genesis",
+   "name": "Sega Genesis",
+   "from": "Sega, 1989",
+   "gender": "x",
+   "kind": "gadget",
+   "tags": [
+    "tech",
+    "console"
+   ],
+   "pv": 475592,
+   "img": "img/sega-genesis.webp",
+   "credit": {
+    "author": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Sega-Mega-Drive-JP-Mk1-Console-Set.jpg"
+   },
+   "fame": 39
+  },
+  {
+   "id": "dreamcast",
+   "name": "Dreamcast",
+   "from": "Sega, 1999",
+   "gender": "x",
+   "kind": "gadget",
+   "tags": [
+    "tech",
+    "console"
+   ],
+   "pv": 458515,
+   "img": "img/dreamcast.webp",
+   "credit": {
+    "author": "Evan-Amos",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dreamcast-Console-Set.png"
+   },
+   "fame": 36
+  },
+  {
+   "id": "xbox",
+   "name": "Xbox",
+   "from": "Microsoft, 2001",
+   "gender": "x",
+   "kind": "gadget",
+   "tags": [
+    "tech",
+    "console"
+   ],
+   "pv": 424031,
+   "img": "img/xbox.webp",
+   "credit": {
+    "author": "Remove white background. Original by Evan-Amos.",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Xbox-Console-wDuke-L.png"
+   },
+   "fame": 33
+  },
+  {
+   "id": "playstation-vita",
+   "name": "PlayStation Vita",
+   "from": "Sony, 2012",
+   "gender": "x",
+   "kind": "gadget",
+   "tags": [
+    "tech",
+    "console"
+   ],
+   "pv": 413412,
+   "img": "img/playstation-vita.webp",
+   "credit": {
+    "author": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:PlayStation-Vita-1101-FL.png"
+   },
+   "fame": 30
+  },
+  {
+   "id": "wii-u",
+   "name": "Wii U",
+   "from": "Nintendo, 2012",
+   "gender": "x",
+   "kind": "gadget",
+   "tags": [
+    "tech",
+    "console"
+   ],
+   "pv": 406320,
+   "img": "img/wii-u.webp",
+   "credit": {
+    "author": "Takimata (edited by:Tokyoship)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wii_U_Console_and_Gamepad.png"
+   },
+   "fame": 27
+  },
+  {
+   "id": "sega-saturn",
+   "name": "Sega Saturn",
+   "from": "Sega, 1995",
+   "gender": "x",
+   "kind": "gadget",
+   "tags": [
+    "tech",
+    "console"
+   ],
+   "pv": 386852,
+   "img": "img/sega-saturn.webp",
+   "credit": {
+    "author": "Evan-Amos",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sega-Saturn-Console-Set-Mk2.png"
+   },
+   "fame": 23
+  },
+  {
+   "id": "steam-deck",
+   "name": "Steam Deck",
+   "from": "Valve, 2022",
+   "gender": "x",
+   "kind": "gadget",
+   "tags": [
+    "tech",
+    "console"
+   ],
+   "pv": 384447,
+   "img": "img/steam-deck.webp",
+   "credit": {
+    "author": "Liam Dawe/GamingOnLinux, PNG version by VulcanSphere",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Steam_Deck_(front).png"
+   },
+   "fame": 20
+  },
+  {
+   "id": "atari-2600",
+   "name": "Atari 2600",
+   "from": "Atari, 1977",
+   "gender": "x",
+   "kind": "gadget",
+   "tags": [
+    "tech",
+    "console"
+   ],
+   "pv": 307098,
+   "img": "img/atari-2600.webp",
+   "credit": {
+    "author": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Atari-2600-Wood-4Sw-Set.png"
+   },
+   "fame": 17
+  },
+  {
+   "id": "game-boy-color",
+   "name": "Game Boy Color",
+   "from": "Nintendo, 1998",
+   "gender": "x",
+   "kind": "gadget",
+   "tags": [
+    "tech",
+    "console"
+   ],
+   "pv": 296392,
+   "img": "img/game-boy-color.webp",
+   "credit": {
+    "author": "Evan-Amos, modified by Gunnar.offel",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Nintendo-Game-Boy-Color-FL.png"
+   },
+   "fame": 14
+  },
+  {
+   "id": "virtual-boy",
+   "name": "Virtual Boy",
+   "from": "Nintendo, 1995",
+   "gender": "x",
+   "kind": "gadget",
+   "tags": [
+    "tech",
+    "console"
+   ],
+   "pv": 188009,
+   "img": "img/virtual-boy.webp",
+   "credit": {
+    "author": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Virtual-Boy-Set.png"
+   },
+   "fame": 11
+  },
+  {
+   "id": "game-gear",
+   "name": "Game Gear",
+   "from": "Sega, 1991",
+   "gender": "x",
+   "kind": "gadget",
+   "tags": [
+    "tech",
+    "console"
+   ],
+   "pv": 163584,
+   "img": "img/game-gear.webp",
+   "credit": {
+    "author": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Sega-Game-Gear-WB.png"
+   },
+   "fame": 7
+  },
+  {
+   "id": "meta-quest-3",
+   "name": "Meta Quest 3",
+   "from": "Meta, 2023",
+   "gender": "x",
+   "kind": "gadget",
+   "tags": [
+    "tech",
+    "console"
+   ],
+   "pv": 160325,
+   "img": "img/meta-quest-3.webp",
+   "credit": {
+    "author": "IHazACatNamedMax",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Meta_Quest_3_display_unit.jpg"
+   },
+   "fame": 4
+  },
+  {
+   "id": "colecovision",
+   "name": "ColecoVision",
+   "from": "Coleco, 1982",
+   "gender": "x",
+   "kind": "gadget",
+   "tags": [
+    "tech",
+    "console"
+   ],
+   "pv": 105833,
+   "img": "img/colecovision.webp",
+   "credit": {
+    "author": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:ColecoVision-wController-L.jpg"
+   },
+   "fame": 1
+  }
+ ]
+}

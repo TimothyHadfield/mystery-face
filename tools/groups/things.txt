@@ -138,7 +138,6 @@ New Zealand | Oceania | file=Flag of New Zealand.svg
 Snickers | Mars
 M&M's | Mars
 Reese's Peanut Butter Cups | Hershey's
-Kit Kat | Hershey's / Nestlé
 Twix | Mars
 Hershey bar | Hershey's | name=Hershey's bar
 Skittles (confectionery) | Mars
@@ -309,11 +308,11 @@ Carl's Jr. | Burgers
 In-N-Out Burger | Burgers
 Five Guys | Burgers
 Shake Shack | Burgers
-Whataburger | Burgers | file=Whataburger in Thomasville, GA.jpg
+Whataburger | Burgers | file=Whataburger in Thomasville, GA.jpg | crop=0.4,0.5,0.45
 Chipotle Mexican Grill | Burritos
 Panda Express | Chinese
 Panera Bread | Bakery café
-Starbucks | Coffee | file=STARBUCKS COFFEE COCO PARK STORE, SHENZHEN.jpg
+Starbucks | Coffee | file=STARBUCKS COFFEE COCO PARK STORE, SHENZHEN.jpg | crop=0.3,0.35,0.5
 Dunkin' | Donuts
 Krispy Kreme | Donuts
 Culver's | Burgers | file=Culver's, Macon.jpg
@@ -352,17 +351,17 @@ Bob Evans Restaurants | Diner
 Ruth's Chris Steak House | Steak
 
 @stores | Big stores | brands | store | store | crop | photo
-Walmart | Superstore | file=Walmart Supercenter - Stuart, FL.jpg
-Target Corporation | Superstore | name=Target | file=Target store in Stuart, FL.jpg
+Walmart | Superstore | file=Walmart Supercenter - Stuart, FL.jpg | crop=0.6,0.45,0.35
+Target Corporation | Superstore | name=Target | file=Target store in Stuart, FL.jpg | crop=0.72,0.5,0.45
 Costco | Warehouse club
 The Home Depot | Home improvement | name=Home Depot
 Lowe's | Home improvement
 Best Buy | Electronics | file=BestBuy-EElCaminoReal-MountainViewCA-2026-06-19.jpg
 Walgreens | Pharmacy
 CVS Pharmacy | Pharmacy | name=CVS
-IKEA | Furniture | file=IKEA Halifax 2019.jpg
+IKEA | Furniture | file=IKEA Halifax 2019.jpg | crop=0.72,0.43,0.35
 Macy's | Department store
-Kohl's | Department store | file=Kohl's- Manitowoc, WI - Flickr - MichaelSteeber.jpg
+Kohl's | Department store | file=Kohl's- Manitowoc, WI - Flickr - MichaelSteeber.jpg | crop=0.3,0.45,0.55
 Dollar General | Discount | file=Dollar General, Barstow.jpg
 Dollar Tree | Discount
 Sam's Club | Warehouse club | file=Sam's Club Pittsfield Township Michigan.JPG
@@ -378,13 +377,12 @@ Ross Stores | Discount clothes | name=Ross
 Old Navy | Clothes
 Staples Inc. | Office supplies | name=Staples
 Michaels | Crafts
-Hobby Lobby | Crafts | file=Storefront of Hobby Lobby store at Brenham Crossing.jpg
+Hobby Lobby | Crafts | file=Storefront of Hobby Lobby store at Brenham Crossing.jpg | crop=0.6,0.52,0.5
 PetSmart | Pets
 Petco | Pets
 Ulta Beauty | Beauty
 Sephora | Beauty
 Bass Pro Shops | Outdoors
-Buc-ee's | Gas station | file=Buc-ee's Sevierville.jpg
 Scheels All Sports | Sporting goods | name=Scheels
 
 @grocery-stores | Grocery stores | brands | grocery | store | crop | photo
@@ -395,7 +393,6 @@ Aldi | Supermarket
 Publix | Supermarket
 Safeway Inc. | Supermarket | name=Safeway | file=Exterior of Safeway Grocery Store.jpg
 H-E-B | Supermarket | file=H-E-B Grocery Store and Parked Cars, Texas (47550080862).jpg
-Meijer | Supermarket | file=Meijer Acme Township.jpg
 Wegmans | Supermarket | file=Wegmans store in Cherry Hill NJ.jpeg
 Smith's Food and Drug | Supermarket | name=Smith's | file=Smith's Food and Drug store in Provo, Utah.JPG
 Sprouts Farmers Market | Supermarket | name=Sprouts
@@ -614,7 +611,7 @@ Nintendo 64 | Nintendo, 1996
 GameCube | Nintendo, 2001
 Wii | Nintendo, 2006
 Wii U | Nintendo, 2012
-Nintendo Switch | Nintendo, 2017
+Nintendo Switch | Nintendo, 2017 | file=Nintendo-Switch-wJoyCons-BlRd-Standing-FL.jpg
 Game Boy | Nintendo, 1989
 Game Boy Color | Nintendo, 1998
 Game Boy Advance | Nintendo, 2001

@@ -1,0 +1,667 @@
+{
+ "id": "stores",
+ "title": "Big stores",
+ "cat": "brands",
+ "people": [
+  {
+   "id": "walmart",
+   "name": "Walmart",
+   "from": "Superstore",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "store"
+   ],
+   "pv": 1231383,
+   "img": "img/walmart.webp",
+   "credit": {
+    "author": "FLGALine1999",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Walmart_Supercenter_-_Stuart,_FL.jpg"
+   },
+   "fame": 100
+  },
+  {
+   "id": "costco",
+   "name": "Costco",
+   "from": "Warehouse club",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "store"
+   ],
+   "pv": 929961,
+   "img": "img/costco.webp",
+   "credit": {
+    "author": "Aaron F. Stone",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Costco_Wholesale_-_Fredericksburg,_Virginia.jpg"
+   },
+   "fame": 97
+  },
+  {
+   "id": "7-eleven",
+   "name": "7-Eleven",
+   "from": "Convenience store",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "store"
+   ],
+   "pv": 731026,
+   "img": "img/7-eleven.webp",
+   "credit": {
+    "author": "MaedaAkihiko",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:7-Eleven_Oita-Matsubaramachi-Store.jpg"
+   },
+   "fame": 94
+  },
+  {
+   "id": "ikea",
+   "name": "IKEA",
+   "from": "Furniture",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "store"
+   ],
+   "pv": 609634,
+   "img": "img/ikea.webp",
+   "credit": {
+    "author": "Ben MacLeod",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:IKEA_Halifax_2019.jpg"
+   },
+   "fame": 91
+  },
+  {
+   "id": "home-depot",
+   "name": "Home Depot",
+   "from": "Home improvement",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "store"
+   ],
+   "pv": 545017,
+   "img": "img/home-depot.webp",
+   "credit": {
+    "author": "Harrison Keely",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:A_Home_Depot_store_in_Blairsville,_Ga.jpg"
+   },
+   "fame": 88
+  },
+  {
+   "id": "target",
+   "name": "Target",
+   "from": "Superstore",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "store"
+   ],
+   "pv": 540751,
+   "img": "img/target.webp",
+   "credit": {
+    "author": "Winnebaggo",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Target_store_in_Stuart,_FL.jpg"
+   },
+   "fame": 85
+  },
+  {
+   "id": "lowe-s",
+   "name": "Lowe's",
+   "from": "Home improvement",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "store"
+   ],
+   "pv": 354883,
+   "img": "img/lowe-s.webp",
+   "credit": {
+    "author": "Frank Schulenburg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lowe%E2%80%99s,_Chico_(2026)-L1000836.jpg"
+   },
+   "fame": 81
+  },
+  {
+   "id": "macy-s",
+   "name": "Macy's",
+   "from": "Department store",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "store"
+   ],
+   "pv": 312507,
+   "img": "img/macy-s.webp",
+   "credit": {
+    "author": "Ajay Suresh from New York, NY, USA",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:HeraldSquare-Oct14-1_(30618130907).jpg"
+   },
+   "fame": 78
+  },
+  {
+   "id": "jcpenney",
+   "name": "JCPenney",
+   "from": "Department store",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "store"
+   ],
+   "pv": 282070,
+   "img": "img/jcpenney.webp",
+   "credit": {
+    "author": "Glubin39",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:BCS_JCPenney_Entrance_2.jpg"
+   },
+   "fame": 75
+  },
+  {
+   "id": "best-buy",
+   "name": "Best Buy",
+   "from": "Electronics",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "store"
+   ],
+   "pv": 279430,
+   "img": "img/best-buy.webp",
+   "credit": {
+    "author": "LatLongLens",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:BestBuy-EElCaminoReal-MountainViewCA-2026-06-19.jpg"
+   },
+   "fame": 72
+  },
+  {
+   "id": "gamestop",
+   "name": "GameStop",
+   "from": "Video games",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "store"
+   ],
+   "pv": 260506,
+   "img": "img/gamestop.webp",
+   "credit": {
+    "author": "Mike Mozart from Funny YouTube, USA",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:GameStop_(14666287269).jpg"
+   },
+   "fame": 69
+  },
+  {
+   "id": "sam-s-club",
+   "name": "Sam's Club",
+   "from": "Warehouse club",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "store"
+   ],
+   "pv": 255632,
+   "img": "img/sam-s-club.webp",
+   "credit": {
+    "author": "Dwight Burdette",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sam%27s_Club_Pittsfield_Township_Michigan.JPG"
+   },
+   "fame": 66
+  },
+  {
+   "id": "sephora",
+   "name": "Sephora",
+   "from": "Beauty",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "store"
+   ],
+   "pv": 217724,
+   "img": "img/sephora.webp",
+   "credit": {
+    "author": "Eric Wüstenhagen",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Charles_Scribner%27s_Sons.jpg"
+   },
+   "fame": 63
+  },
+  {
+   "id": "walgreens",
+   "name": "Walgreens",
+   "from": "Pharmacy",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "store"
+   ],
+   "pv": 195946,
+   "img": "img/walgreens.webp",
+   "credit": {
+    "author": "G. Edward Johnson",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Walgreens_at_Vista_Palms_Orlando_FL_2025-02-12_17-03-20.jpg"
+   },
+   "fame": 60
+  },
+  {
+   "id": "cvs",
+   "name": "CVS",
+   "from": "Pharmacy",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "store"
+   ],
+   "pv": 193522,
+   "img": "img/cvs.webp",
+   "credit": {
+    "author": "John Phelan",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:CVS_Pharmacy,_Oak_Grove_GA.jpg"
+   },
+   "fame": 57
+  },
+  {
+   "id": "nordstrom",
+   "name": "Nordstrom",
+   "from": "Department store",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "store"
+   ],
+   "pv": 184304,
+   "img": "img/nordstrom.webp",
+   "credit": {
+    "author": "GoToVan",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nordstrom_Pacific_Centre_exterior.jpg"
+   },
+   "fame": 54
+  },
+  {
+   "id": "barnes-noble",
+   "name": "Barnes & Noble",
+   "from": "Books",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "store"
+   ],
+   "pv": 172539,
+   "img": "img/barnes-noble.webp",
+   "credit": {
+    "author": "Erictleung",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Barnes_%26_Noble_Union_Square_NYC_May_2025.jpg"
+   },
+   "fame": 50
+  },
+  {
+   "id": "dick-s-sporting-goods",
+   "name": "Dick's Sporting Goods",
+   "from": "Sporting goods",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "store"
+   ],
+   "pv": 161965,
+   "img": "img/dick-s-sporting-goods.webp",
+   "credit": {
+    "author": "Frank Schulenburg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dick%E2%80%99s_Sporting_Goods,_Chico_(2026)-L1000818.jpg"
+   },
+   "fame": 47
+  },
+  {
+   "id": "dollar-general",
+   "name": "Dollar General",
+   "from": "Discount",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "store"
+   ],
+   "pv": 158311,
+   "img": "img/dollar-general.webp",
+   "credit": {
+    "author": "YosemiteYamper",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dollar_General,_Barstow.jpg"
+   },
+   "fame": 44
+  },
+  {
+   "id": "hobby-lobby",
+   "name": "Hobby Lobby",
+   "from": "Crafts",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "store"
+   ],
+   "pv": 143404,
+   "img": "img/hobby-lobby.webp",
+   "credit": {
+    "author": "PiperMcCorkle",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Storefront_of_Hobby_Lobby_store_at_Brenham_Crossing.jpg"
+   },
+   "fame": 41
+  },
+  {
+   "id": "tj-maxx",
+   "name": "TJ Maxx",
+   "from": "Discount clothes",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "store"
+   ],
+   "pv": 139184,
+   "img": "img/tj-maxx.webp",
+   "credit": {
+    "author": "ajay_suresh",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:TJ_Maxx_(51922971696).jpg"
+   },
+   "fame": 38
+  },
+  {
+   "id": "bass-pro-shops",
+   "name": "Bass Pro Shops",
+   "from": "Outdoors",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "store"
+   ],
+   "pv": 138349,
+   "img": "img/bass-pro-shops.webp",
+   "credit": {
+    "author": "sheffieldb",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bass_Pro_Shop_Springfield_MO_(48129685972).jpg"
+   },
+   "fame": 35
+  },
+  {
+   "id": "dollar-tree",
+   "name": "Dollar Tree",
+   "from": "Discount",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "store"
+   ],
+   "pv": 129496,
+   "img": "img/dollar-tree.webp",
+   "credit": {
+    "author": "Harrison Keely",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dollar_Tree_discount_store_exterior_in_Greenville,_South_Carolina_02.jpg"
+   },
+   "fame": 32
+  },
+  {
+   "id": "ross",
+   "name": "Ross",
+   "from": "Discount clothes",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "store"
+   ],
+   "pv": 121256,
+   "img": "img/ross.webp",
+   "credit": {
+    "author": "Miosotis Jade",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ross_Store_01.jpg"
+   },
+   "fame": 29
+  },
+  {
+   "id": "apple-store",
+   "name": "Apple Store",
+   "from": "Apple products",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "store"
+   ],
+   "pv": 118952,
+   "img": "img/apple-store.webp",
+   "credit": {
+    "author": "Northwest",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Apple_Store,_Pacific_Centre.jpg"
+   },
+   "fame": 26
+  },
+  {
+   "id": "kohl-s",
+   "name": "Kohl's",
+   "from": "Department store",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "store"
+   ],
+   "pv": 113819,
+   "img": "img/kohl-s.webp",
+   "credit": {
+    "author": "Michael Steeber from USA",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kohl%27s-_Manitowoc,_WI_-_Flickr_-_MichaelSteeber.jpg"
+   },
+   "fame": 23
+  },
+  {
+   "id": "staples",
+   "name": "Staples",
+   "from": "Office supplies",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "store"
+   ],
+   "pv": 113202,
+   "img": "img/staples.webp",
+   "credit": {
+    "author": "Anthony92931",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Staples_store.JPG"
+   },
+   "fame": 20
+  },
+  {
+   "id": "old-navy",
+   "name": "Old Navy",
+   "from": "Clothes",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "store"
+   ],
+   "pv": 94617,
+   "img": "img/old-navy.webp",
+   "credit": {
+    "author": "Rain Rannu",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Police_car_pulls_over_driver_in_New_York.jpg"
+   },
+   "fame": 16
+  },
+  {
+   "id": "ulta-beauty",
+   "name": "Ulta Beauty",
+   "from": "Beauty",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "store"
+   ],
+   "pv": 80038,
+   "img": "img/ulta-beauty.webp",
+   "credit": {
+    "author": "Harrison Keely",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:An_Ulta_Beauty_retail_store_in_Forestville,_Maryland.jpg"
+   },
+   "fame": 13
+  },
+  {
+   "id": "michaels",
+   "name": "Michaels",
+   "from": "Crafts",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "store"
+   ],
+   "pv": 73276,
+   "img": "img/michaels.webp",
+   "credit": {
+    "author": "Frank Schulenburg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Michaels,_Chico_(2026)-L1000896.jpg"
+   },
+   "fame": 10
+  },
+  {
+   "id": "petsmart",
+   "name": "PetSmart",
+   "from": "Pets",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "store"
+   ],
+   "pv": 67688,
+   "img": "img/petsmart.webp",
+   "credit": {
+    "author": "TaurusEmerald",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:PetSmart_Modesto,_California.jpg"
+   },
+   "fame": 7
+  },
+  {
+   "id": "scheels",
+   "name": "Scheels",
+   "from": "Sporting goods",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "store"
+   ],
+   "pv": 54086,
+   "img": "img/scheels.webp",
+   "credit": {
+    "author": "Little Mountain 5",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Scheels_in_Sparks,_Nevada.jpg"
+   },
+   "fame": 4
+  },
+  {
+   "id": "petco",
+   "name": "Petco",
+   "from": "Pets",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "store"
+   ],
+   "pv": 48010,
+   "img": "img/petco.webp",
+   "credit": {
+    "author": "Vincent Le Ho",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Petco_store_2023.jpg"
+   },
+   "fame": 1
+  }
+ ]
+}

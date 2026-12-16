@@ -1,0 +1,487 @@
+{
+ "id": "grocery-stores",
+ "title": "Grocery stores",
+ "cat": "brands",
+ "people": [
+  {
+   "id": "aldi",
+   "name": "Aldi",
+   "from": "Supermarket",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "grocery"
+   ],
+   "pv": 753453,
+   "img": "img/aldi.webp",
+   "credit": {
+    "author": "Harrison Keely",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Exterior_of_an_Aldi_S%C3%BCd_supermarket_in_Franklin,_North_Carolina,_US_04.jpg"
+   },
+   "fame": 100
+  },
+  {
+   "id": "trader-joe-s",
+   "name": "Trader Joe's",
+   "from": "Supermarket",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "grocery"
+   ],
+   "pv": 485676,
+   "img": "img/trader-joe-s.webp",
+   "credit": {
+    "author": "Harrison Keely",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Trader_Joe%27s_in_Chattanooga,_Tennessee.jpg"
+   },
+   "fame": 96
+  },
+  {
+   "id": "lidl",
+   "name": "Lidl",
+   "from": "Supermarket",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "grocery"
+   ],
+   "pv": 417206,
+   "img": "img/lidl.webp",
+   "credit": {
+    "author": "Андрей Романенко",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lidl_store_in_Pamplona.jpg"
+   },
+   "fame": 91
+  },
+  {
+   "id": "kroger",
+   "name": "Kroger",
+   "from": "Supermarket",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "grocery"
+   ],
+   "pv": 370561,
+   "img": "img/kroger.webp",
+   "credit": {
+    "author": "Harrison Keely",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_exterior_of_a_Kroger_Marketplace_store_in_Athens,_Georgia_01.jpg"
+   },
+   "fame": 87
+  },
+  {
+   "id": "h-e-b",
+   "name": "H-E-B",
+   "from": "Supermarket",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "grocery"
+   ],
+   "pv": 269559,
+   "img": "img/h-e-b.webp",
+   "credit": {
+    "author": "Tony Webster from Minneapolis, Minnesota, United States",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:H-E-B_Grocery_Store_and_Parked_Cars,_Texas_(47550080862).jpg"
+   },
+   "fame": 83
+  },
+  {
+   "id": "whole-foods-market",
+   "name": "Whole Foods Market",
+   "from": "Supermarket",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "grocery"
+   ],
+   "pv": 217359,
+   "img": "img/whole-foods-market.webp",
+   "credit": {
+    "author": "Tyler A. McNeil",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Whole_Foods_Market_in_Colonie,_New_York.jpg"
+   },
+   "fame": 78
+  },
+  {
+   "id": "publix",
+   "name": "Publix",
+   "from": "Supermarket",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "grocery"
+   ],
+   "pv": 197071,
+   "img": "img/publix.webp",
+   "credit": {
+    "author": "Harrison Keely",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:A_typical_Publix_grocery_store_exterior_seen_in_Farragut,_Tennessee_03.jpg"
+   },
+   "fame": 74
+  },
+  {
+   "id": "piggly-wiggly",
+   "name": "Piggly Wiggly",
+   "from": "Supermarket",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "grocery"
+   ],
+   "pv": 175067,
+   "img": "img/piggly-wiggly.webp",
+   "credit": {
+    "author": "Billy Hathorn",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Piggly_Wiggly,_Springhill,_LA_IMG_5152.JPG"
+   },
+   "fame": 70
+  },
+  {
+   "id": "wegmans",
+   "name": "Wegmans",
+   "from": "Supermarket",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "grocery"
+   ],
+   "pv": 150302,
+   "img": "img/wegmans.webp",
+   "credit": {
+    "author": "Dough4872",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wegmans_store_in_Cherry_Hill_NJ.jpeg"
+   },
+   "fame": 66
+  },
+  {
+   "id": "safeway",
+   "name": "Safeway",
+   "from": "Supermarket",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "grocery"
+   ],
+   "pv": 145865,
+   "img": "img/safeway.webp",
+   "credit": {
+    "author": "Brightside119",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Exterior_of_Safeway_Grocery_Store.jpg"
+   },
+   "fame": 61
+  },
+  {
+   "id": "food-lion",
+   "name": "Food Lion",
+   "from": "Supermarket",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "grocery"
+   ],
+   "pv": 125623,
+   "img": "img/food-lion.webp",
+   "credit": {
+    "author": "Harrison Keely",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:A_Food_Lion_supermarket_in_Clyde,_North_Carolina_06.jpg"
+   },
+   "fame": 57
+  },
+  {
+   "id": "sprouts",
+   "name": "Sprouts",
+   "from": "Supermarket",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "grocery"
+   ],
+   "pv": 97658,
+   "img": "img/sprouts.webp",
+   "credit": {
+    "author": "Littletung",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sprouts_Farmers_Market,_Westwood_Blvd,_Los_Angeles,_CA.jpg"
+   },
+   "fame": 53
+  },
+  {
+   "id": "winn-dixie",
+   "name": "Winn-Dixie",
+   "from": "Supermarket",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "grocery"
+   ],
+   "pv": 96940,
+   "img": "img/winn-dixie.webp",
+   "credit": {
+    "author": "Southeastern Grocers",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:WinnDixie_Storefront_2018.png"
+   },
+   "fame": 48
+  },
+  {
+   "id": "stop-shop",
+   "name": "Stop & Shop",
+   "from": "Supermarket",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "grocery"
+   ],
+   "pv": 86915,
+   "img": "img/stop-shop.webp",
+   "credit": {
+    "author": "JJBers from Connecticut, USA",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Stop_and_Shop_(Lincoln_Mall).jpg"
+   },
+   "fame": 44
+  },
+  {
+   "id": "giant-eagle",
+   "name": "Giant Eagle",
+   "from": "Supermarket",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "grocery"
+   ],
+   "pv": 83650,
+   "img": "img/giant-eagle.webp",
+   "credit": {
+    "author": "G. Edward Johnson",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Penn_Hills_Center_Giant_Eagle_2022-10-22_10-01-15.jpg"
+   },
+   "fame": 40
+  },
+  {
+   "id": "winco",
+   "name": "WinCo",
+   "from": "Supermarket",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "grocery"
+   ],
+   "pv": 80423,
+   "img": "img/winco.webp",
+   "credit": {
+    "author": "Frank Schulenburg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:WinCo_Foods,_Chico_(2026)-L1000890.jpg"
+   },
+   "fame": 35
+  },
+  {
+   "id": "fred-meyer",
+   "name": "Fred Meyer",
+   "from": "Supermarket",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "grocery"
+   ],
+   "pv": 78242,
+   "img": "img/fred-meyer.webp",
+   "credit": {
+    "author": "Unknown",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Fred_Meyer_4.JPG"
+   },
+   "fame": 31
+  },
+  {
+   "id": "hy-vee",
+   "name": "Hy-Vee",
+   "from": "Supermarket",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "grocery"
+   ],
+   "pv": 77041,
+   "img": "img/hy-vee.webp",
+   "credit": {
+    "author": "Runner1928",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hy-Vee_at_Albert_Lea,_Minnesota_01.jpg"
+   },
+   "fame": 27
+  },
+  {
+   "id": "harris-teeter",
+   "name": "Harris Teeter",
+   "from": "Supermarket",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "grocery"
+   ],
+   "pv": 75476,
+   "img": "img/harris-teeter.webp",
+   "credit": {
+    "author": "Mike8411251995",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Apex_Harris_Teeter.JPG"
+   },
+   "fame": 23
+  },
+  {
+   "id": "shoprite",
+   "name": "ShopRite",
+   "from": "Supermarket",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "grocery"
+   ],
+   "pv": 73843,
+   "img": "img/shoprite.webp",
+   "credit": {
+    "author": "ajay_suresh",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:ShopRite_(52429650107).jpg"
+   },
+   "fame": 18
+  },
+  {
+   "id": "ralphs",
+   "name": "Ralphs",
+   "from": "Supermarket",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "grocery"
+   ],
+   "pv": 60290,
+   "img": "img/ralphs.webp",
+   "credit": {
+    "author": "Coolcaesar at English Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Ralphsmarketplace.jpg"
+   },
+   "fame": 14
+  },
+  {
+   "id": "king-soopers",
+   "name": "King Soopers",
+   "from": "Supermarket",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "grocery"
+   ],
+   "pv": 41755,
+   "img": "img/king-soopers.webp",
+   "credit": {
+    "author": "Lumen Wilde",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:King_Soopers_Grocery_Supermarket_Store,_Colorado_Springs_(54557115204).jpg"
+   },
+   "fame": 10
+  },
+  {
+   "id": "fry-s",
+   "name": "Fry's",
+   "from": "Supermarket",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "grocery"
+   ],
+   "pv": 39172,
+   "img": "img/fry-s.webp",
+   "credit": {
+    "author": "StellarD",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fry%27s_Food_%26_Drug.jpg"
+   },
+   "fame": 5
+  },
+  {
+   "id": "smith-s",
+   "name": "Smith's",
+   "from": "Supermarket",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "grocery"
+   ],
+   "pv": 28021,
+   "img": "img/smith-s.webp",
+   "credit": {
+    "author": "An Errant Knight",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Smith%27s_Food_and_Drug_store_in_Provo,_Utah.JPG"
+   },
+   "fame": 1
+  }
+ ]
+}

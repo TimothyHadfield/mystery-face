@@ -1,0 +1,687 @@
+{
+ "id": "fast-food-chains",
+ "title": "Fast-food chains",
+ "cat": "brands",
+ "people": [
+  {
+   "id": "mcdonald-s",
+   "name": "McDonald's",
+   "from": "Burgers",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "fast-food"
+   ],
+   "pv": 1456695,
+   "img": "img/mcdonald-s.webp",
+   "credit": {
+    "author": "Harrison Keely",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:A_modern_McDonald%27s_restaurant_in_Franklin,_North_Carolina.jpg"
+   },
+   "fame": 100
+  },
+  {
+   "id": "starbucks",
+   "name": "Starbucks",
+   "from": "Coffee",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "fast-food"
+   ],
+   "pv": 798971,
+   "img": "img/starbucks.webp",
+   "credit": {
+    "author": "Dinkun Chen",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:STARBUCKS_COFFEE_COCO_PARK_STORE,_SHENZHEN.jpg"
+   },
+   "fame": 97
+  },
+  {
+   "id": "kfc",
+   "name": "KFC",
+   "from": "Chicken",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "fast-food"
+   ],
+   "pv": 699368,
+   "img": "img/kfc.webp",
+   "credit": {
+    "author": "Ktkvtsh",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kentucky_Fried_Chicken_(Tallulah,_Louisiana)_01.jpg"
+   },
+   "fame": 94
+  },
+  {
+   "id": "chick-fil-a",
+   "name": "Chick-fil-A",
+   "from": "Chicken",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "fast-food"
+   ],
+   "pv": 547138,
+   "img": "img/chick-fil-a.webp",
+   "credit": {
+    "author": "Harrison Keely",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chick-fil-A_fast_food_chain_restaurant_exterior_in_Cleveland,_Tennessee_05.jpg"
+   },
+   "fame": 91
+  },
+  {
+   "id": "burger-king",
+   "name": "Burger King",
+   "from": "Burgers",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "fast-food"
+   ],
+   "pv": 535646,
+   "img": "img/burger-king.webp",
+   "credit": {
+    "author": "Harrison Keely",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:A_modern_Burger_King_fast_food_restaurant_in_Ooltewah,_Tennessee.jpg"
+   },
+   "fame": 88
+  },
+  {
+   "id": "in-n-out-burger",
+   "name": "In-N-Out Burger",
+   "from": "Burgers",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "fast-food"
+   ],
+   "pv": 476952,
+   "img": "img/in-n-out-burger.webp",
+   "credit": {
+    "author": "Mary from Southern California, USA",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Flickr_mayr_326671363--In-N-Out_sign_and_kitchen.jpg"
+   },
+   "fame": 85
+  },
+  {
+   "id": "taco-bell",
+   "name": "Taco Bell",
+   "from": "Tacos",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "fast-food"
+   ],
+   "pv": 421591,
+   "img": "img/taco-bell.webp",
+   "credit": {
+    "author": "Harrison Keely",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:A_modern_Taco_Bell_restaurant_in_Hiawassee,_Georgia.jpg"
+   },
+   "fame": 82
+  },
+  {
+   "id": "raising-cane-s-chicken-fingers",
+   "name": "Raising Cane's Chicken Fingers",
+   "from": "Chicken",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "fast-food"
+   ],
+   "pv": 419225,
+   "img": "img/raising-cane-s-chicken-fingers.webp",
+   "credit": {
+    "author": "Spatms",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Raising_Cane%27s_Chicken_Fingers,_Cane%27s_1_-_The_Mothership,_Original_Cane%27s_Restaurant_Facade.jpg"
+   },
+   "fame": 79
+  },
+  {
+   "id": "pizza-hut",
+   "name": "Pizza Hut",
+   "from": "Pizza",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "fast-food"
+   ],
+   "pv": 379355,
+   "img": "img/pizza-hut.webp",
+   "credit": {
+    "author": "Bashscript100",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:A_Pizza_Hut_Restaurant_in_Lahore_Pakistan_2.jpg"
+   },
+   "fame": 76
+  },
+  {
+   "id": "wendy-s",
+   "name": "Wendy's",
+   "from": "Burgers",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "fast-food"
+   ],
+   "pv": 377010,
+   "img": "img/wendy-s.webp",
+   "credit": {
+    "author": "Nheyob",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wendy%27s_flagship_restaurant_(Dublin,_Ohio).jpg"
+   },
+   "fame": 73
+  },
+  {
+   "id": "chipotle-mexican-grill",
+   "name": "Chipotle Mexican Grill",
+   "from": "Burritos",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "fast-food"
+   ],
+   "pv": 373476,
+   "img": "img/chipotle-mexican-grill.webp",
+   "credit": {
+    "author": "The Bushranger",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chipotle,_Lecanto,_Florida.jpg"
+   },
+   "fame": 70
+  },
+  {
+   "id": "dunkin",
+   "name": "Dunkin'",
+   "from": "Donuts",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "fast-food"
+   ],
+   "pv": 335494,
+   "img": "img/dunkin.webp",
+   "credit": {
+    "author": "Harrison Keely",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:A_Dunkin%27_Donuts_restaurant_in_Hiawassee,_Georgia,_United_States_01.jpg"
+   },
+   "fame": 67
+  },
+  {
+   "id": "domino-s",
+   "name": "Domino's",
+   "from": "Pizza",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "fast-food"
+   ],
+   "pv": 323931,
+   "img": "img/domino-s.webp",
+   "credit": {
+    "author": "Mhuichol",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dominos_Pizza_New_Richmond_Wisconsin_21Mar2020_01.jpg"
+   },
+   "fame": 64
+  },
+  {
+   "id": "subway",
+   "name": "Subway",
+   "from": "Subs",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "fast-food"
+   ],
+   "pv": 319090,
+   "img": "img/subway.webp",
+   "credit": {
+    "author": "Harrison Keely",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:A_Subway_restaurant_in_a_strip_mall_in_Franklin,_North_Carolina,_United_States.jpg"
+   },
+   "fame": 61
+  },
+  {
+   "id": "popeyes",
+   "name": "Popeyes",
+   "from": "Chicken",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "fast-food"
+   ],
+   "pv": 304404,
+   "img": "img/popeyes.webp",
+   "credit": {
+    "author": "Phillip Pessar",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Popeyes_Louisiana_Kitchen_(51195358373).jpg"
+   },
+   "fame": 58
+  },
+  {
+   "id": "five-guys",
+   "name": "Five Guys",
+   "from": "Burgers",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "fast-food"
+   ],
+   "pv": 273776,
+   "img": "img/five-guys.webp",
+   "credit": {
+    "author": "Michael Rivera",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Five_Guys,_Merritt_Island.JPG"
+   },
+   "fame": 55
+  },
+  {
+   "id": "dairy-queen",
+   "name": "Dairy Queen",
+   "from": "Ice cream",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "fast-food"
+   ],
+   "pv": 267779,
+   "img": "img/dairy-queen.webp",
+   "credit": {
+    "author": "Ian Muttoo from Mississauga, Canada",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ottawa_neon_Dairy_Queen_sign.jpg"
+   },
+   "fame": 52
+  },
+  {
+   "id": "shake-shack",
+   "name": "Shake Shack",
+   "from": "Burgers",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "fast-food"
+   ],
+   "pv": 215391,
+   "img": "img/shake-shack.webp",
+   "credit": {
+    "author": "Beyond My Ken",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Shake_Shack_Madison_Square.jpg"
+   },
+   "fame": 49
+  },
+  {
+   "id": "krispy-kreme",
+   "name": "Krispy Kreme",
+   "from": "Donuts",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "fast-food"
+   ],
+   "pv": 213660,
+   "img": "img/krispy-kreme.webp",
+   "credit": {
+    "author": "Samuel Wiki",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Krispy_Kreme_Cannington,_April_2022.jpg"
+   },
+   "fame": 46
+  },
+  {
+   "id": "panda-express",
+   "name": "Panda Express",
+   "from": "Chinese",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "fast-food"
+   ],
+   "pv": 212280,
+   "img": "img/panda-express.webp",
+   "credit": {
+    "author": "Ajay Suresh from New York, NY, USA",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Panda_Express_Storefront_(48128044623).jpg"
+   },
+   "fame": 43
+  },
+  {
+   "id": "arby-s",
+   "name": "Arby's",
+   "from": "Sandwiches",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "fast-food"
+   ],
+   "pv": 210649,
+   "img": "img/arby-s.webp",
+   "credit": {
+    "author": "Harrison Keely",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:An_Arby%27s_restaurant_in_Blairsville,_Ga.jpg"
+   },
+   "fame": 40
+  },
+  {
+   "id": "jack-in-the-box",
+   "name": "Jack in the Box",
+   "from": "Burgers",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "fast-food"
+   ],
+   "pv": 204863,
+   "img": "img/jack-in-the-box.webp",
+   "credit": {
+    "author": "The Eloquent Peasant",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Jack_in_the_Box_in_Hawaii.jpg"
+   },
+   "fame": 37
+  },
+  {
+   "id": "culver-s",
+   "name": "Culver's",
+   "from": "Burgers",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "fast-food"
+   ],
+   "pv": 197932,
+   "img": "img/culver-s.webp",
+   "credit": {
+    "author": "Michael Rivera",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Culver%27s,_Macon.jpg"
+   },
+   "fame": 34
+  },
+  {
+   "id": "wingstop",
+   "name": "Wingstop",
+   "from": "Wings",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "fast-food"
+   ],
+   "pv": 194180,
+   "img": "img/wingstop.webp",
+   "credit": {
+    "author": "OWaunTon",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wingstop_Location_(Tulsa,_Oklahoma,_November_8,_2026).jpg"
+   },
+   "fame": 31
+  },
+  {
+   "id": "whataburger",
+   "name": "Whataburger",
+   "from": "Burgers",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "fast-food"
+   ],
+   "pv": 175506,
+   "img": "img/whataburger.webp",
+   "credit": {
+    "author": "Winnebaggo",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Whataburger_in_Thomasville,_GA.jpg"
+   },
+   "fame": 28
+  },
+  {
+   "id": "jersey-mike-s-subs",
+   "name": "Jersey Mike's Subs",
+   "from": "Subs",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "fast-food"
+   ],
+   "pv": 158834,
+   "img": "img/jersey-mike-s-subs.webp",
+   "credit": {
+    "author": "Harrison Keely",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:A_Jersey_Mike%27s_Subs_chain_location_at_Union_Station_in_Washington,_D.C.jpg"
+   },
+   "fame": 25
+  },
+  {
+   "id": "panera-bread",
+   "name": "Panera Bread",
+   "from": "Bakery café",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "fast-food"
+   ],
+   "pv": 149462,
+   "img": "img/panera-bread.webp",
+   "credit": {
+    "author": "Motwog",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Panera_Bread_The_Villages_Florida.jpg"
+   },
+   "fame": 22
+  },
+  {
+   "id": "carl-s-jr",
+   "name": "Carl's Jr.",
+   "from": "Burgers",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "fast-food"
+   ],
+   "pv": 147805,
+   "img": "img/carl-s-jr.webp",
+   "credit": {
+    "author": "Griffin5Talk/Contributions",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Carls_Jr_Rancho_Cordova.jpg"
+   },
+   "fame": 19
+  },
+  {
+   "id": "sonic-drive-in",
+   "name": "Sonic Drive-In",
+   "from": "Burgers",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "fast-food"
+   ],
+   "pv": 143553,
+   "img": "img/sonic-drive-in.webp",
+   "credit": {
+    "author": "Michael Rivera",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sonic_Drive-In,_Pooler.jpg"
+   },
+   "fame": 16
+  },
+  {
+   "id": "jimmy-john-s",
+   "name": "Jimmy John's",
+   "from": "Subs",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "fast-food"
+   ],
+   "pv": 128827,
+   "img": "img/jimmy-john-s.webp",
+   "credit": {
+    "author": "Winston1085",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Original_Jimmy_John%27s_Shop.jpg"
+   },
+   "fame": 13
+  },
+  {
+   "id": "zaxby-s",
+   "name": "Zaxby's",
+   "from": "Chicken",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "fast-food"
+   ],
+   "pv": 104304,
+   "img": "img/zaxby-s.webp",
+   "credit": {
+    "author": "The Bushranger",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Zaxby%27s,_Keystone_Heights,_Florida.jpg"
+   },
+   "fame": 10
+  },
+  {
+   "id": "del-taco",
+   "name": "Del Taco",
+   "from": "Tacos",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "fast-food"
+   ],
+   "pv": 75184,
+   "img": "img/del-taco.webp",
+   "credit": {
+    "author": "Harrison Keely",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Inside_a_Del_Taco_restaurant.jpg"
+   },
+   "fame": 7
+  },
+  {
+   "id": "crumbl",
+   "name": "Crumbl",
+   "from": "Cookies",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "fast-food"
+   ],
+   "pv": 22879,
+   "img": "img/crumbl.webp",
+   "credit": {
+    "author": "Revoleikooc",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pink_Box_Collection.jpg"
+   },
+   "fame": 4
+  },
+  {
+   "id": "cafe-rio",
+   "name": "Cafe Rio",
+   "from": "Mexican grill",
+   "gender": "x",
+   "kind": "store",
+   "tags": [
+    "brands",
+    "fast-food"
+   ],
+   "pv": 13320,
+   "img": "img/cafe-rio.webp",
+   "credit": {
+    "author": "Ken Lund",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cafe_Rio,_Provo,_Utah.jpg"
+   },
+   "fame": 1
+  }
+ ]
+}

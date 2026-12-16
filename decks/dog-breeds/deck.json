@@ -1,0 +1,787 @@
+{
+ "id": "dog-breeds",
+ "title": "Dog breeds",
+ "cat": "animals",
+ "people": [
+  {
+   "id": "dachshund",
+   "name": "Dachshund",
+   "from": "Hound",
+   "gender": "x",
+   "kind": "animal",
+   "tags": [
+    "animals",
+    "dog"
+   ],
+   "pv": 1050470,
+   "img": "img/dachshund.webp",
+   "credit": {
+    "author": "Katemil94",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%EB%8B%A5%EC%8A%A4%ED%9B%88%ED%8A%B8(%EB%8B%A8%EB%AA%A8%EC%A2%85)_(Dachshund_(Short)).jpg"
+   },
+   "fame": 100
+  },
+  {
+   "id": "german-shepherd",
+   "name": "German Shepherd",
+   "from": "Herding",
+   "gender": "x",
+   "kind": "animal",
+   "tags": [
+    "animals",
+    "dog"
+   ],
+   "pv": 780153,
+   "img": "img/german-shepherd.webp",
+   "credit": {
+    "author": "gomagoti",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:German_Shepherd_-_DSC_0346_(10096362833).jpg"
+   },
+   "fame": 97
+  },
+  {
+   "id": "golden-retriever",
+   "name": "Golden Retriever",
+   "from": "Retriever",
+   "gender": "x",
+   "kind": "animal",
+   "tags": [
+    "animals",
+    "dog"
+   ],
+   "pv": 760557,
+   "img": "img/golden-retriever.webp",
+   "credit": {
+    "author": "Dukedestiny01.jpg: \"Janneke Vreugdenhil\" derivative work: Anka Friedrich ([[User talk:Ankaaswe Trix Friedrich|talk]])",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Golden_Retriever_Dukedestiny01_drvd.jpg"
+   },
+   "fame": 95
+  },
+  {
+   "id": "rottweiler",
+   "name": "Rottweiler",
+   "from": "Working",
+   "gender": "x",
+   "kind": "animal",
+   "tags": [
+    "animals",
+    "dog"
+   ],
+   "pv": 713692,
+   "img": "img/rottweiler.webp",
+   "credit": {
+    "author": "Dr. Manfred Herrmann Allgemeiner Deutscher Rottweiler-Klub (ADRK) e.V. http://www.ADRK.de",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Rottweiler_standing_facing_left.jpg"
+   },
+   "fame": 92
+  },
+  {
+   "id": "labrador-retriever",
+   "name": "Labrador Retriever",
+   "from": "Retriever",
+   "gender": "x",
+   "kind": "animal",
+   "tags": [
+    "animals",
+    "dog"
+   ],
+   "pv": 700277,
+   "img": "img/labrador-retriever.webp",
+   "credit": {
+    "author": "IDS.photos from Tiverton, UK",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Labrador_on_Quantock_(2175262184).jpg"
+   },
+   "fame": 90
+  },
+  {
+   "id": "chihuahua",
+   "name": "Chihuahua",
+   "from": "Toy",
+   "gender": "x",
+   "kind": "animal",
+   "tags": [
+    "animals",
+    "dog"
+   ],
+   "pv": 658584,
+   "img": "img/chihuahua.webp",
+   "credit": {
+    "author": "Bonnie van den Born, http://www.bonfoto.nl. The original uploader was Cwazi at Dutch Wikipedia.",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Chihuahua1_bvdb.jpg"
+   },
+   "fame": 87
+  },
+  {
+   "id": "shiba-inu",
+   "name": "Shiba Inu",
+   "from": "Companion",
+   "gender": "x",
+   "kind": "animal",
+   "tags": [
+    "animals",
+    "dog"
+   ],
+   "pv": 582241,
+   "img": "img/shiba-inu.webp",
+   "credit": {
+    "author": "Takashiba at English Wikipedia",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Taka_Shiba.jpg"
+   },
+   "fame": 84
+  },
+  {
+   "id": "shih-tzu",
+   "name": "Shih Tzu",
+   "from": "Toy",
+   "gender": "x",
+   "kind": "animal",
+   "tags": [
+    "animals",
+    "dog"
+   ],
+   "pv": 572255,
+   "img": "img/shih-tzu.webp",
+   "credit": {
+    "author": "Canino21",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Shihtzu_(cropped).jpg"
+   },
+   "fame": 82
+  },
+  {
+   "id": "bernese-mountain-dog",
+   "name": "Bernese Mountain Dog",
+   "from": "Working",
+   "gender": "x",
+   "kind": "animal",
+   "tags": [
+    "animals",
+    "dog"
+   ],
+   "pv": 527221,
+   "img": "img/bernese-mountain-dog.webp",
+   "credit": {
+    "author": "FriendlyToaster",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:3-BerneseMountainDogInGrass.jpg"
+   },
+   "fame": 79
+  },
+  {
+   "id": "pomeranian",
+   "name": "Pomeranian",
+   "from": "Toy",
+   "gender": "x",
+   "kind": "animal",
+   "tags": [
+    "animals",
+    "dog"
+   ],
+   "pv": 508257,
+   "img": "img/pomeranian.webp",
+   "credit": {
+    "author": "Blackoranges",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Pomeranian.JPG"
+   },
+   "fame": 77
+  },
+  {
+   "id": "border-collie",
+   "name": "Border Collie",
+   "from": "Herding",
+   "gender": "x",
+   "kind": "animal",
+   "tags": [
+    "animals",
+    "dog"
+   ],
+   "pv": 499265,
+   "img": "img/border-collie.webp",
+   "credit": {
+    "author": "Unknown",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Border_Collie_600.jpg"
+   },
+   "fame": 74
+  },
+  {
+   "id": "chow-chow",
+   "name": "Chow Chow",
+   "from": "Companion",
+   "gender": "x",
+   "kind": "animal",
+   "tags": [
+    "animals",
+    "dog"
+   ],
+   "pv": 465241,
+   "img": "img/chow-chow.webp",
+   "credit": {
+    "author": "Томасина",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chow-chow_in_Tallinn.JPG"
+   },
+   "fame": 71
+  },
+  {
+   "id": "samoyed",
+   "name": "Samoyed",
+   "from": "Working",
+   "gender": "x",
+   "kind": "animal",
+   "tags": [
+    "animals",
+    "dog"
+   ],
+   "pv": 459010,
+   "img": "img/samoyed.webp",
+   "credit": {
+    "author": "No machine-readable author provided. Pleple2000 assumed (based on copyright claims).",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Samojed00.jpg"
+   },
+   "fame": 69
+  },
+  {
+   "id": "beagle",
+   "name": "Beagle",
+   "from": "Hound",
+   "gender": "x",
+   "kind": "animal",
+   "tags": [
+    "animals",
+    "dog"
+   ],
+   "pv": 446840,
+   "img": "img/beagle.webp",
+   "credit": {
+    "author": "Unknown",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Beagle_600.jpg"
+   },
+   "fame": 66
+  },
+  {
+   "id": "poodle",
+   "name": "Poodle",
+   "from": "Companion",
+   "gender": "x",
+   "kind": "animal",
+   "tags": [
+    "animals",
+    "dog"
+   ],
+   "pv": 436954,
+   "img": "img/poodle.webp",
+   "credit": {
+    "author": "Tim Wilson from Blaine, MN, USA",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Full_attention_(8067543690).jpg"
+   },
+   "fame": 64
+  },
+  {
+   "id": "great-dane",
+   "name": "Great Dane",
+   "from": "Working",
+   "gender": "x",
+   "kind": "animal",
+   "tags": [
+    "animals",
+    "dog"
+   ],
+   "pv": 435378,
+   "img": "img/great-dane.webp",
+   "credit": {
+    "author": "Lilly M",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Dog_niemiecki_%C5%BC%C3%B3%C5%82ty_LM980.jpg"
+   },
+   "fame": 61
+  },
+  {
+   "id": "pit-bull",
+   "name": "Pit bull",
+   "from": "Terrier",
+   "gender": "x",
+   "kind": "animal",
+   "tags": [
+    "animals",
+    "dog"
+   ],
+   "pv": 414868,
+   "img": "img/pit-bull.webp",
+   "credit": {
+    "author": "https://www.flickr.com/people/geoggirl/",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:001_American_Pit_Bull_Terrier.jpg"
+   },
+   "fame": 58
+  },
+  {
+   "id": "australian-shepherd",
+   "name": "Australian Shepherd",
+   "from": "Herding",
+   "gender": "x",
+   "kind": "animal",
+   "tags": [
+    "animals",
+    "dog"
+   ],
+   "pv": 406854,
+   "img": "img/australian-shepherd.webp",
+   "credit": {
+    "author": "Martin Voss",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Australian_Shepherd_Blue_Merle.jpg"
+   },
+   "fame": 56
+  },
+  {
+   "id": "cavalier-king-charles-spaniel",
+   "name": "Cavalier King Charles Spaniel",
+   "from": "Toy",
+   "gender": "x",
+   "kind": "animal",
+   "tags": [
+    "animals",
+    "dog"
+   ],
+   "pv": 385745,
+   "img": "img/cavalier-king-charles-spaniel.webp",
+   "credit": {
+    "author": "Andreweatock",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:CarterBIS.Tiki.13.6.09.jpg"
+   },
+   "fame": 53
+  },
+  {
+   "id": "pug",
+   "name": "Pug",
+   "from": "Toy",
+   "gender": "x",
+   "kind": "animal",
+   "tags": [
+    "animals",
+    "dog"
+   ],
+   "pv": 372423,
+   "img": "img/pug.webp",
+   "credit": {
+    "author": "Mops_oct09.jpg: Dagur Brynjólfsson from Hafnarfjordur, Iceland; derivative work: Anka Friedrich",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mops_oct09_cropped2.jpg"
+   },
+   "fame": 50
+  },
+  {
+   "id": "french-bulldog",
+   "name": "French Bulldog",
+   "from": "Companion",
+   "gender": "x",
+   "kind": "animal",
+   "tags": [
+    "animals",
+    "dog"
+   ],
+   "pv": 364437,
+   "img": "img/french-bulldog.webp",
+   "credit": {
+    "author": "Ildar Sagdejev (Specious)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2008-07-28_Dog_at_Frolick_Field.jpg"
+   },
+   "fame": 48
+  },
+  {
+   "id": "bull-terrier",
+   "name": "Bull Terrier",
+   "from": "Terrier",
+   "gender": "x",
+   "kind": "animal",
+   "tags": [
+    "animals",
+    "dog"
+   ],
+   "pv": 344975,
+   "img": "img/bull-terrier.webp",
+   "credit": {
+    "author": "Pixabay User TC-TORRES",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Bullterrier-3453301920.jpg"
+   },
+   "fame": 45
+  },
+  {
+   "id": "bulldog",
+   "name": "Bulldog",
+   "from": "Companion",
+   "gender": "x",
+   "kind": "animal",
+   "tags": [
+    "animals",
+    "dog"
+   ],
+   "pv": 344668,
+   "img": "img/bulldog.webp",
+   "credit": {
+    "author": "Canarian",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:English_Bulldog_red_%26_white.jpg"
+   },
+   "fame": 43
+  },
+  {
+   "id": "akita",
+   "name": "Akita",
+   "from": "Working",
+   "gender": "x",
+   "kind": "animal",
+   "tags": [
+    "animals",
+    "dog"
+   ],
+   "pv": 328599,
+   "img": "img/akita.webp",
+   "credit": {
+    "author": "Peter Theakston; Keetanii; Melodorakitas; Sevenfatdogs",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Akita_Collage.png"
+   },
+   "fame": 40
+  },
+  {
+   "id": "husky",
+   "name": "Husky",
+   "from": "Working",
+   "gender": "x",
+   "kind": "animal",
+   "tags": [
+    "animals",
+    "dog"
+   ],
+   "pv": 303751,
+   "img": "img/husky.webp",
+   "credit": {
+    "author": "xJaM (talk · contribs)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Husky_L.jpg"
+   },
+   "fame": 37
+  },
+  {
+   "id": "saint-bernard",
+   "name": "Saint Bernard",
+   "from": "Working",
+   "gender": "x",
+   "kind": "animal",
+   "tags": [
+    "animals",
+    "dog"
+   ],
+   "pv": 303525,
+   "img": "img/saint-bernard.webp",
+   "credit": {
+    "author": "Blanky",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hummel_Vedor_vd_Robandahoeve.jpg"
+   },
+   "fame": 35
+  },
+  {
+   "id": "greyhound",
+   "name": "Greyhound",
+   "from": "Hound",
+   "gender": "x",
+   "kind": "animal",
+   "tags": [
+    "animals",
+    "dog"
+   ],
+   "pv": 277125,
+   "img": "img/greyhound.webp",
+   "credit": {
+    "author": "Neurodoc",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:GraceTheGreyhound.jpg"
+   },
+   "fame": 32
+  },
+  {
+   "id": "newfoundland",
+   "name": "Newfoundland",
+   "from": "Working",
+   "gender": "x",
+   "kind": "animal",
+   "tags": [
+    "animals",
+    "dog"
+   ],
+   "pv": 275696,
+   "img": "img/newfoundland.webp",
+   "credit": {
+    "author": "Flickr user DanDee Shots",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Newfoundland_dog_Smoky.jpg"
+   },
+   "fame": 30
+  },
+  {
+   "id": "bichon-frise",
+   "name": "Bichon Frisé",
+   "from": "Companion",
+   "gender": "x",
+   "kind": "animal",
+   "tags": [
+    "animals",
+    "dog"
+   ],
+   "pv": 267860,
+   "img": "img/bichon-frise.webp",
+   "credit": {
+    "author": "Heike Andres",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Bichon_Fris%C3%A9_-_studdogbichon.jpg"
+   },
+   "fame": 27
+  },
+  {
+   "id": "yorkshire-terrier",
+   "name": "Yorkshire Terrier",
+   "from": "Toy",
+   "gender": "x",
+   "kind": "animal",
+   "tags": [
+    "animals",
+    "dog"
+   ],
+   "pv": 259942,
+   "img": "img/yorkshire-terrier.webp",
+   "credit": {
+    "author": "Svenska Mässan from Sweden",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:(2_version)_Grupp_3,_YORKSHIRETERRIER,_NO_UCH_SE_UCH_Oxzar_Amazing_Bel%E2%80%99s_Toffy_(24310212305).jpg"
+   },
+   "fame": 24
+  },
+  {
+   "id": "dalmatian",
+   "name": "Dalmatian",
+   "from": "Companion",
+   "gender": "x",
+   "kind": "animal",
+   "tags": [
+    "animals",
+    "dog"
+   ],
+   "pv": 249853,
+   "img": "img/dalmatian.webp",
+   "credit": {
+    "author": "Bradlien",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sun_Dog_Dalmatian.jpg"
+   },
+   "fame": 22
+  },
+  {
+   "id": "basset-hound",
+   "name": "Basset Hound",
+   "from": "Hound",
+   "gender": "x",
+   "kind": "animal",
+   "tags": [
+    "animals",
+    "dog"
+   ],
+   "pv": 246369,
+   "img": "img/basset-hound.webp",
+   "credit": {
+    "author": "Cali1008",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:BassetHound_profil.jpg"
+   },
+   "fame": 19
+  },
+  {
+   "id": "bloodhound",
+   "name": "Bloodhound",
+   "from": "Hound",
+   "gender": "x",
+   "kind": "animal",
+   "tags": [
+    "animals",
+    "dog"
+   ],
+   "pv": 244114,
+   "img": "img/bloodhound.webp",
+   "credit": {
+    "author": "User:Erland22",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bloodhound_Erland22.jpg"
+   },
+   "fame": 17
+  },
+  {
+   "id": "weimaraner",
+   "name": "Weimaraner",
+   "from": "Sporting",
+   "gender": "x",
+   "kind": "animal",
+   "tags": [
+    "animals",
+    "dog"
+   ],
+   "pv": 240543,
+   "img": "img/weimaraner.webp",
+   "credit": {
+    "author": "Rufus46",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Weimaraner_Freika-2.jpg"
+   },
+   "fame": 14
+  },
+  {
+   "id": "boston-terrier",
+   "name": "Boston Terrier",
+   "from": "Companion",
+   "gender": "x",
+   "kind": "animal",
+   "tags": [
+    "animals",
+    "dog"
+   ],
+   "pv": 220645,
+   "img": "img/boston-terrier.webp",
+   "credit": {
+    "author": "Andreas Schlaugat",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Boston-terrier-carlos-de.JPG"
+   },
+   "fame": 11
+  },
+  {
+   "id": "boxer",
+   "name": "Boxer",
+   "from": "Working",
+   "gender": "x",
+   "kind": "animal",
+   "tags": [
+    "animals",
+    "dog"
+   ],
+   "pv": 183347,
+   "img": "img/boxer.webp",
+   "credit": {
+    "author": "Mood210",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Male_fawn_Boxer_undocked.jpg"
+   },
+   "fame": 9
+  },
+  {
+   "id": "corgi",
+   "name": "Corgi",
+   "from": "Herding",
+   "gender": "x",
+   "kind": "animal",
+   "tags": [
+    "animals",
+    "dog"
+   ],
+   "pv": 151843,
+   "img": "img/corgi.webp",
+   "credit": {
+    "author": "Dog breed facts",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Welsh_Pembroke_Corgi.jpg"
+   },
+   "fame": 6
+  },
+  {
+   "id": "shetland-sheepdog",
+   "name": "Shetland Sheepdog",
+   "from": "Herding",
+   "gender": "x",
+   "kind": "animal",
+   "tags": [
+    "animals",
+    "dog"
+   ],
+   "pv": 151226,
+   "img": "img/shetland-sheepdog.webp",
+   "credit": {
+    "author": "Flickr user nickobec (Nick Cowie)",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Shetland_Sheepdog_sable.jpg"
+   },
+   "fame": 4
+  },
+  {
+   "id": "cocker-spaniel",
+   "name": "Cocker Spaniel",
+   "from": "Sporting",
+   "gender": "x",
+   "kind": "animal",
+   "tags": [
+    "animals",
+    "dog"
+   ],
+   "pv": 80891,
+   "img": "img/cocker-spaniel.webp",
+   "credit": {
+    "author": "Kulala",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:PointbreakHoneyimHome.jpg"
+   },
+   "fame": 1
+  }
+ ]
+}

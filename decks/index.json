@@ -1220,5 +1220,187 @@
    "img/taj-mahal.webp",
    "img/eiffel-tower.webp"
   ]
+ },
+ {
+  "id": "candy",
+  "title": "Candy",
+  "cat": "food",
+  "count": 34,
+  "broad": false,
+  "preview": [
+   "img/m-m-s.webp",
+   "img/ferrero-rocher.webp",
+   "img/toblerone.webp",
+   "img/snickers.webp"
+  ]
+ },
+ {
+  "id": "snacks",
+  "title": "Chips & snacks",
+  "cat": "food",
+  "count": 37,
+  "broad": false,
+  "preview": [
+   "img/oreo.webp",
+   "img/popcorn.webp",
+   "img/pringles.webp",
+   "img/lay-s.webp"
+  ]
+ },
+ {
+  "id": "foods",
+  "title": "Foods",
+  "cat": "food",
+  "count": 38,
+  "broad": false,
+  "preview": [
+   "img/hamburger.webp",
+   "img/pizza.webp",
+   "img/sushi.webp",
+   "img/hot-dog.webp"
+  ]
+ },
+ {
+  "id": "fruits-veggies",
+  "title": "Fruits & veggies",
+  "cat": "food",
+  "count": 37,
+  "broad": false,
+  "preview": [
+   "img/apple.webp",
+   "img/banana.webp",
+   "img/potato.webp",
+   "img/avocado.webp"
+  ]
+ },
+ {
+  "id": "stores",
+  "title": "Big stores",
+  "cat": "brands",
+  "count": 33,
+  "broad": false,
+  "preview": [
+   "img/walmart.webp",
+   "img/costco.webp",
+   "img/7-eleven.webp",
+   "img/ikea.webp"
+  ]
+ },
+ {
+  "id": "fast-food-chains",
+  "title": "Fast-food chains",
+  "cat": "brands",
+  "count": 34,
+  "broad": false,
+  "preview": [
+   "img/mcdonald-s.webp",
+   "img/starbucks.webp",
+   "img/kfc.webp",
+   "img/chick-fil-a.webp"
+  ]
+ },
+ {
+  "id": "grocery-stores",
+  "title": "Grocery stores",
+  "cat": "brands",
+  "count": 24,
+  "broad": false,
+  "preview": [
+   "img/aldi.webp",
+   "img/trader-joe-s.webp",
+   "img/lidl.webp",
+   "img/kroger.webp"
+  ]
+ },
+ {
+  "id": "restaurants",
+  "title": "Sit-down restaurants",
+  "cat": "brands",
+  "count": 23,
+  "broad": false,
+  "preview": [
+   "img/hard-rock-cafe.webp",
+   "img/the-cheesecake-factory.webp",
+   "img/benihana.webp",
+   "img/waffle-house.webp"
+  ]
+ },
+ {
+  "id": "classic-everyday-cars",
+  "title": "Everyday & classic cars",
+  "cat": "cars",
+  "count": 34,
+  "broad": false,
+  "preview": [
+   "img/toyota-corolla.webp",
+   "img/honda-civic.webp",
+   "img/volkswagen-beetle.webp",
+   "img/honda-accord.webp"
+  ]
+ },
+ {
+  "id": "sports-cars",
+  "title": "Sports cars",
+  "cat": "cars",
+  "count": 35,
+  "broad": false,
+  "preview": [
+   "img/ford-mustang.webp",
+   "img/bmw-m3.webp",
+   "img/porsche-911.webp",
+   "img/ford-gt40.webp"
+  ]
+ },
+ {
+  "id": "trucks-suvs",
+  "title": "Trucks & SUVs",
+  "cat": "cars",
+  "count": 32,
+  "broad": false,
+  "preview": [
+   "img/toyota-land-cruiser.webp",
+   "img/toyota-rav4.webp",
+   "img/mercedes-benz-g-class.webp",
+   "img/ford-f-150.webp"
+  ]
+ },
+ {
+  "id": "dog-breeds",
+  "title": "Dog breeds",
+  "cat": "animals",
+  "count": 39,
+  "broad": false,
+  "preview": [
+   "img/dachshund.webp",
+   "img/german-shepherd.webp",
+   "img/golden-retriever.webp",
+   "img/rottweiler.webp"
+  ]
+ },
+ {
+  "id": "wild-animals",
+  "title": "Wild animals",
+  "cat": "animals",
+  "count": 40,
+  "broad": false,
+  "preview": [
+   "img/orca.webp",
+   "img/lion.webp",
+   "img/tiger.webp",
+   "img/giant-panda.webp"
+  ]
+ },
+ {
+  "id": "game-consoles",
+  "title": "Game consoles",
+  "cat": "tech",
+  "count": 32,
+  "broad": false,
+  "preview": [
+   "img/playstation-5.webp",
+   "img/nintendo-switch.webp",
+   "img/playstation-2.webp",
+   "img/playstation-4.webp"
+  ]
  }
 ]

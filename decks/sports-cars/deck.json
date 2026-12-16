@@ -1,0 +1,707 @@
+{
+ "id": "sports-cars",
+ "title": "Sports cars",
+ "cat": "cars",
+ "people": [
+  {
+   "id": "ford-mustang",
+   "name": "Ford Mustang",
+   "from": "Ford",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "sports-car"
+   ],
+   "pv": 714551,
+   "img": "img/ford-mustang.webp",
+   "credit": {
+    "author": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_Mustang_VII_GT_Rutesheimer_Autoschau_2025_DSC_9234.jpg"
+   },
+   "fame": 100
+  },
+  {
+   "id": "bmw-m3",
+   "name": "BMW M3",
+   "from": "BMW",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "sports-car"
+   ],
+   "pv": 665405,
+   "img": "img/bmw-m3.webp",
+   "credit": {
+    "author": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:BMW_M3_Competition_(G80)_IMG_4041.jpg"
+   },
+   "fame": 97
+  },
+  {
+   "id": "porsche-911",
+   "name": "Porsche 911",
+   "from": "Porsche",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "sports-car"
+   ],
+   "pv": 641739,
+   "img": "img/porsche-911.webp",
+   "credit": {
+    "author": "Matti Blume",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Porsche_911_No_1000000,_70_Years_Porsche_Sports_Car,_Berlin_(1X7A3888).jpg"
+   },
+   "fame": 94
+  },
+  {
+   "id": "ford-gt40",
+   "name": "Ford GT40",
+   "from": "Ford",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "sports-car"
+   ],
+   "pv": 536031,
+   "img": "img/ford-gt40.webp",
+   "credit": {
+    "author": "edvvc from London, UK",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:GT40_at_Goodwood.jpg"
+   },
+   "fame": 91
+  },
+  {
+   "id": "toyota-supra",
+   "name": "Toyota Supra",
+   "from": "Toyota",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "sports-car"
+   ],
+   "pv": 520301,
+   "img": "img/toyota-supra.webp",
+   "credit": {
+    "author": "Gold Pony",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2020_Toyota_GR_Supra_(United_States).png"
+   },
+   "fame": 88
+  },
+  {
+   "id": "chevrolet-camaro",
+   "name": "Chevrolet Camaro",
+   "from": "Chevrolet",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "sports-car"
+   ],
+   "pv": 507140,
+   "img": "img/chevrolet-camaro.webp",
+   "credit": {
+    "author": "Kevauto",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2019_Chevrolet_Camaro_2SS_6.2L_front_3.16.19.jpg"
+   },
+   "fame": 85
+  },
+  {
+   "id": "chevrolet-corvette",
+   "name": "Chevrolet Corvette",
+   "from": "Chevrolet",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "sports-car"
+   ],
+   "pv": 483307,
+   "img": "img/chevrolet-corvette.webp",
+   "credit": {
+    "author": "Calreyn88",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2021_Chevrolet_Corvette_C8.jpg"
+   },
+   "fame": 83
+  },
+  {
+   "id": "mazda-miata",
+   "name": "Mazda Miata",
+   "from": "Mazda",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "sports-car"
+   ],
+   "pv": 470567,
+   "img": "img/mazda-miata.webp",
+   "credit": {
+    "author": "根川大橋 (Negawa Ohashi)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mazda_Roadster_(MX-5)_by_Negawa_Bridge_(cropped).jpg"
+   },
+   "fame": 80
+  },
+  {
+   "id": "nissan-gt-r",
+   "name": "Nissan GT-R",
+   "from": "Nissan",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "sports-car"
+   ],
+   "pv": 453618,
+   "img": "img/nissan-gt-r.webp",
+   "credit": {
+    "author": "OSX",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:2009-2010_Nissan_GT-R_(R35)_coupe_01.jpg"
+   },
+   "fame": 77
+  },
+  {
+   "id": "pontiac-firebird",
+   "name": "Pontiac Firebird",
+   "from": "Pontiac",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "sports-car"
+   ],
+   "pv": 412582,
+   "img": "img/pontiac-firebird.webp",
+   "credit": {
+    "author": "americancar",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:TransAm1970.jpg"
+   },
+   "fame": 74
+  },
+  {
+   "id": "dodge-viper",
+   "name": "Dodge Viper",
+   "from": "Dodge",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "sports-car"
+   ],
+   "pv": 402252,
+   "img": "img/dodge-viper.webp",
+   "credit": {
+    "author": "Patrick Corcoran",
+    "license": "CC BY 2.0 it",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/it/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:%22_14_Fiat-Chrysler_SRT_Viper_GTS_(cropped).jpg"
+   },
+   "fame": 71
+  },
+  {
+   "id": "delorean",
+   "name": "DeLorean",
+   "from": "DeLorean",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "sports-car"
+   ],
+   "pv": 389433,
+   "img": "img/delorean.webp",
+   "credit": {
+    "author": "Kevin Abato, www.grenexmedia.com",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Delorean_DMC-12_side.jpg"
+   },
+   "fame": 68
+  },
+  {
+   "id": "mclaren-f1",
+   "name": "McLaren F1",
+   "from": "McLaren",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "sports-car"
+   ],
+   "pv": 387821,
+   "img": "img/mclaren-f1.webp",
+   "credit": {
+    "author": "Chelsea Jay",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:1996_McLaren_F1_Chassis_No_63_6.1_Front.jpg"
+   },
+   "fame": 65
+  },
+  {
+   "id": "dodge-challenger",
+   "name": "Dodge Challenger",
+   "from": "Dodge",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "sports-car"
+   ],
+   "pv": 352948,
+   "img": "img/dodge-challenger.webp",
+   "credit": {
+    "author": "Ermell",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dodge_Challenger_SRT8_(2015)_Hirschaid-20220709-RM-120221_(cropped).jpg"
+   },
+   "fame": 62
+  },
+  {
+   "id": "mitsubishi-lancer-evolution",
+   "name": "Mitsubishi Lancer Evolution",
+   "from": "Mitsubishi",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "sports-car"
+   ],
+   "pv": 352091,
+   "img": "img/mitsubishi-lancer-evolution.webp",
+   "credit": {
+    "author": "Klaus Nahr",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2017-04-02_Mitsubishi_Lancer_Evolution_X_MR_SST_14_(2).jpg"
+   },
+   "fame": 59
+  },
+  {
+   "id": "lamborghini-huracan",
+   "name": "Lamborghini Huracán",
+   "from": "Lamborghini",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "sports-car"
+   ],
+   "pv": 350577,
+   "img": "img/lamborghini-huracan.webp",
+   "credit": {
+    "author": "MrWalkr",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2017_Lamborghini_Huracan_LP610.jpg"
+   },
+   "fame": 56
+  },
+  {
+   "id": "ford-gt",
+   "name": "Ford GT",
+   "from": "Ford",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "sports-car"
+   ],
+   "pv": 349839,
+   "img": "img/ford-gt.webp",
+   "credit": {
+    "author": "Jiří Sedláček",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_GT_2018_and_Ford_GT_1968_at_Legendy_2019_in_Prague_(cropped).jpg"
+   },
+   "fame": 53
+  },
+  {
+   "id": "bugatti-chiron",
+   "name": "Bugatti Chiron",
+   "from": "Bugatti",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "sports-car"
+   ],
+   "pv": 319034,
+   "img": "img/bugatti-chiron.webp",
+   "credit": {
+    "author": "Calreyn88",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bugatti_Chiron_1.jpg"
+   },
+   "fame": 50
+  },
+  {
+   "id": "lamborghini-aventador",
+   "name": "Lamborghini Aventador",
+   "from": "Lamborghini",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "sports-car"
+   ],
+   "pv": 316223,
+   "img": "img/lamborghini-aventador.webp",
+   "credit": {
+    "author": "Calreyn88",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador_S_(44554).jpg"
+   },
+   "fame": 48
+  },
+  {
+   "id": "lamborghini-countach",
+   "name": "Lamborghini Countach",
+   "from": "Lamborghini",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "sports-car"
+   ],
+   "pv": 313240,
+   "img": "img/lamborghini-countach.webp",
+   "credit": {
+    "author": "Brian Snelson from Hockley, Essex, England",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lamborghini_Countach_-_Flickr_-_exfordy_(2)_(cropped-2).jpg"
+   },
+   "fame": 45
+  },
+  {
+   "id": "honda-nsx",
+   "name": "Honda NSX",
+   "from": "Honda",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "sports-car"
+   ],
+   "pv": 307887,
+   "img": "img/honda-nsx.webp",
+   "credit": {
+    "author": "Travis Rigel Lukas Hornung",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:AcuraNSX-05-cropped.jpg"
+   },
+   "fame": 42
+  },
+  {
+   "id": "bugatti-veyron",
+   "name": "Bugatti Veyron",
+   "from": "Bugatti",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "sports-car"
+   ],
+   "pv": 306579,
+   "img": "img/bugatti-veyron.webp",
+   "credit": {
+    "author": "M 93",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Bugatti_Veyron_16.4_%E2%80%93_Frontansicht_(1),_5._April_2012,_D%C3%BCsseldorf.jpg"
+   },
+   "fame": 39
+  },
+  {
+   "id": "ferrari-f40",
+   "name": "Ferrari F40",
+   "from": "Ferrari",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "sports-car"
+   ],
+   "pv": 301995,
+   "img": "img/ferrari-f40.webp",
+   "credit": {
+    "author": "Will ainsworth",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:F40_Ferrari_20090509.jpg"
+   },
+   "fame": 36
+  },
+  {
+   "id": "shelby-cobra",
+   "name": "Shelby Cobra",
+   "from": "AC / Shelby",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "sports-car"
+   ],
+   "pv": 288072,
+   "img": "img/shelby-cobra.webp",
+   "credit": {
+    "author": "Stahlkocher",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Shelby_AC_427_Cobra_vl_blue.jpg"
+   },
+   "fame": 33
+  },
+  {
+   "id": "ferrari-testarossa",
+   "name": "Ferrari Testarossa",
+   "from": "Ferrari",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "sports-car"
+   ],
+   "pv": 288069,
+   "img": "img/ferrari-testarossa.webp",
+   "credit": {
+    "author": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ferrari_Testarossa_IMG_3043.jpg"
+   },
+   "fame": 30
+  },
+  {
+   "id": "subaru-wrx",
+   "name": "Subaru WRX",
+   "from": "Subaru",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "sports-car"
+   ],
+   "pv": 266181,
+   "img": "img/subaru-wrx.webp",
+   "credit": {
+    "author": "Elise240SX",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2022_Subaru_WRX_Sport-Tech_in_World_Rally_Blue_Pearl,_Front_Left,_06-03-2022.jpg"
+   },
+   "fame": 27
+  },
+  {
+   "id": "audi-r8",
+   "name": "Audi R8",
+   "from": "Audi",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "sports-car"
+   ],
+   "pv": 255921,
+   "img": "img/audi-r8.webp",
+   "credit": {
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2018_Audi_R8_Coupe_V10_plus_Front.jpg"
+   },
+   "fame": 24
+  },
+  {
+   "id": "jaguar-e-type",
+   "name": "Jaguar E-Type",
+   "from": "Jaguar",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "sports-car"
+   ],
+   "pv": 234831,
+   "img": "img/jaguar-e-type.webp",
+   "credit": {
+    "author": "DeFacto",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jaguar_E-Type_Series_1_3.8_Litre_1961.jpg"
+   },
+   "fame": 21
+  },
+  {
+   "id": "laferrari",
+   "name": "LaFerrari",
+   "from": "Ferrari",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "sports-car"
+   ],
+   "pv": 225436,
+   "img": "img/laferrari.webp",
+   "credit": {
+    "author": "Axion23",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:LaFerrari_in_Beverly_Hills_(14563979888).jpg"
+   },
+   "fame": 18
+  },
+  {
+   "id": "aston-martin-db5",
+   "name": "Aston Martin DB5",
+   "from": "Aston Martin",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "sports-car"
+   ],
+   "pv": 210331,
+   "img": "img/aston-martin-db5.webp",
+   "credit": {
+    "author": "DeFacto",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aston_Martin_DB5_(Skyfall).jpg"
+   },
+   "fame": 16
+  },
+  {
+   "id": "lotus-elise",
+   "name": "Lotus Elise",
+   "from": "Lotus",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "sports-car"
+   ],
+   "pv": 208492,
+   "img": "img/lotus-elise.webp",
+   "credit": {
+    "author": "Overlaet",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lotus_Elise_Club_Racer_(front_quarter).jpg"
+   },
+   "fame": 13
+  },
+  {
+   "id": "pagani-zonda",
+   "name": "Pagani Zonda",
+   "from": "Pagani",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "sports-car"
+   ],
+   "pv": 189268,
+   "img": "img/pagani-zonda.webp",
+   "credit": {
+    "author": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pagani_Zonda_C12_%27chassis_001%27_Genf_2019_1Y7A5539.jpg"
+   },
+   "fame": 10
+  },
+  {
+   "id": "mercedes-benz-sls-amg",
+   "name": "Mercedes-Benz SLS AMG",
+   "from": "Mercedes-Benz",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "sports-car"
+   ],
+   "pv": 175322,
+   "img": "img/mercedes-benz-sls-amg.webp",
+   "credit": {
+    "author": "M 93",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_SLS_AMG_(C_197)_%E2%80%93_Frontansicht_ge%C3%B6ffnet,_10._August_2011,_D%C3%BCsseldorf.jpg"
+   },
+   "fame": 7
+  },
+  {
+   "id": "mclaren-p1",
+   "name": "McLaren P1",
+   "from": "McLaren",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "sports-car"
+   ],
+   "pv": 156081,
+   "img": "img/mclaren-p1.webp",
+   "credit": {
+    "author": "Axion23 (original) Tony Patt (cropped)",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:McLaren_P1.jpg"
+   },
+   "fame": 4
+  },
+  {
+   "id": "koenigsegg-agera",
+   "name": "Koenigsegg Agera",
+   "from": "Koenigsegg",
+   "gender": "x",
+   "kind": "car",
+   "tags": [
+    "cars",
+    "sports-car"
+   ],
+   "pv": 134860,
+   "img": "img/koenigsegg-agera.webp",
+   "credit": {
+    "author": "MrWalkr",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Agera_RST_Koenigsegg.jpg"
+   },
+   "fame": 1
+  }
+ ]
+}
