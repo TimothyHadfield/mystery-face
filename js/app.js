@@ -10,8 +10,8 @@ import * as PPL from './people.js';
 import * as ACCT from './account.js';
 import * as SORT from './sorter.js';
 
-const BUILD = '2026-12-14.1';
-const ONLINE_JS = './online.js?v=20261119a';
+const BUILD = '2026-12-16.1';
+const ONLINE_JS = './online.js?v=9e5f984d';
 const KEY = 'mystery-face:v1';
 const $ = (s, r = document) => r.querySelector(s);
 const esc = FC.esc;
@@ -362,6 +362,9 @@ async function ensureOnline() {
   return o;
 }
 const OFFLINE_MSG = 'Online play needs the internet. Same screen works offline.';
+// "Find players" beside Create room; it stays there across re-renders by itself. A tapped room goes
+// through joinRoom (name check, toasts) like the Join button.
+import(ONLINE_JS).then((m) => m.findPlayers({ online: ensureOnline, code: '#ocode', join: '[data-act="join"]', create: '[data-act="create"]', onJoin: (c) => joinRoom(c) })).catch(() => {});
 
 async function createRoom() {
   if (U.busy) return;
