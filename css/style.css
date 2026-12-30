@@ -30,7 +30,11 @@ a { color: var(--accent); }
 .brand { display: flex; align-items: center; gap: 8px; font-weight: 700; letter-spacing: .02em; font-size: 17px; flex: none; }
 .brand svg { width: 26px; height: 26px; }
 #topInfo { margin-left: auto; display: flex; align-items: center; gap: 8px; min-width: 0; font-size: 13px; color: var(--muted); }
-#topInfo .score { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+/* one line where it fits; on a phone the second player drops below, so both scores always show. Only a long name is cut. */
+#topInfo .score { display: flex; flex-wrap: wrap; justify-content: flex-end; min-width: 0; line-height: 1.25; }
+#topInfo .score span { display: flex; min-width: 0; max-width: 100%; white-space: nowrap; }
+#topInfo .score i { font-style: normal; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+#topInfo .score i + b, #topInfo .score b + i { margin-left: .28em; }
 #topInfo b { color: var(--text); }
 .acct { width: 34px; height: 34px; border-radius: 50%; display: inline-grid; place-items: center; color: var(--muted); flex: none; }
 .acct svg { width: 26px; height: 26px; }

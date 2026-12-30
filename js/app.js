@@ -10,7 +10,7 @@ import * as PPL from './people.js';
 import * as ACCT from './account.js';
 import * as SORT from './sorter.js';
 
-const BUILD = '2026-12-16.2';
+const BUILD = '2026-12-30.1';
 const ONLINE_JS = './online.js?v=9e5f984d';
 const KEY = 'mystery-face:v1';
 const $ = (s, r = document) => r.querySelector(s);
@@ -551,7 +551,7 @@ function renderTop() {
   const el = $('#topInfo');
   const mark = isChal() && g ? PF.markHTML('online') : '';
   const showGame = g && g.pub && g.pub.score && !(g.kind === 'local' && U.home);
-  const score = showGame ? `<span class="score" title="Score">${esc(g.names[0])} <b>${g.pub.score[0]}</b>–<b>${g.pub.score[1]}</b> ${esc(g.names[1])}</span>` : '';
+  const score = showGame ? `<span class="score" title="Score"><span><i>${esc(g.names[0])}</i> <b>${g.pub.score[0]}</b>–</span><span><b>${g.pub.score[1]}</b> <i>${esc(g.names[1])}</i></span></span>` : '';
   // Back + Home (Tim, 2026-11-06): on every in-game screen, top right
   const inRoomNow = U.online && U.snap && U.snap.status && U.snap.status !== 'none';
   const nav = (showGame || inRoomNow) && S.tab === 'play' ? `<span class="navbtns"><button class="btn small icon" data-act="back" aria-label="Back: undo the last action" ${canBack(g) ? '' : 'disabled'}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14L4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 010 11H11"/></svg></button><button class="btn small icon" data-act="home" aria-label="Home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h5v-6h4v6h5V10"/></svg></button></span>` : '';
