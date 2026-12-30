@@ -11,7 +11,7 @@ import * as ACCT from './account.js';
 import * as SORT from './sorter.js';
 
 const BUILD = '2026-12-30.1';
-const ONLINE_JS = './online.js?v=9e5f984d';
+const ONLINE_JS = './online.js?v=a77165e1';
 const KEY = 'mystery-face:v1';
 const $ = (s, r = document) => r.querySelector(s);
 const esc = FC.esc;
