@@ -44,6 +44,7 @@ Big face library: 91 groups / ~4,240 faces, group browser, smart know/don't-know
 - 2026-12-01: the first-visit card sits under the header with the page starting below it on phones, in the side margin on laptops (1280+). Test: `tests/overlap-ui.mjs <url>`.
 - 2026-12-01: the first-visit coach card covered the header in the online lobby; `renderLobby` closes it.
 - `renderGame` must never rebuild the ask dock while the same ask step is on screen (keeps `.dock.askdock`, data-k); `U.qDraft` restores typed text. `tests/two-browsers.mjs --deck` checks it; its default custom-set mode is stale.
+- **2026-12-30: profile kit 2.4.2** (build 19): the phone's Back closes My stats and the Rules sheet (`openRules` in `js/app.js` hands its close to `Profile.backStep`), and My stats no longer lists the same average twice. `js/profile.js` and `css/profile.css` copied unchanged; friend-match parts stay off here.
 - **2026-12-30: game-pwa kit 1.5.0** (build 17): the "New version" check no longer fires on a deploy that didn't happen. A newer server date is only a hint now; the live files must really differ (`js/pwa.js`, `sw.js`, `tools/pwa-check.mjs` copied unchanged).
 - WebKit logs deck-image "access control checks" errors on reload (old too; pwa-check 17/18).
 - `online.js` caches the signed-in user: the app drops the online instance when the account changes outside a room, and waits for `authStateReady`.

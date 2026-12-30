@@ -16,6 +16,8 @@ const KEY = 'mystery-face:v1';
 const $ = (s, r = document) => r.querySelector(s);
 const esc = FC.esc;
 const FX = window.FX, PF = window.Profile, COACH = window.COACH;
+// the phone's Back closes the rules (profile kit)
+const openRules = () => COACH.rules({ ...KIT.rules(), onClose: PF && PF.backStep(() => COACH.closeRules()) });
 
 // ------------------------------------------------------------------ state
 const DEF = { tab: 'play', mode: 'online', src: { kind: 'deck', decks: [], tags: [] }, n: 24, lives: 1, timer: 0, names: true, name: '' };
@@ -1336,7 +1338,7 @@ document.addEventListener('click', async (ev) => {
     case 'log': logSheet(); break;
     case 'seeboard': U.endView = b.dataset.k; renderPlay(); break;
     case 'showresult': U.endView = null; renderPlay(); break;
-    case 'rules': closeSheet(); COACH.rules(KIT.rules()); break;
+    case 'rules': closeSheet(); openRules(); break;
     case 'mystats': PF && PF.openPanel(); break;
     case 'credits': creditsSheet(); break;
     case 'help': toast('A countdown for each step, on both screens. Nothing happens at 0: it\'s a nudge.'); break;
@@ -1513,7 +1515,7 @@ try { if (localStorage.getItem('online.mystery-face')) ensureOnline().then((o) =
 // first visit: offer the rules
 setTimeout(() => {
   if (!COACH || S.play || U.snap || COACH.offered('mystery-face-first')) return;
-  COACH.offer({ id: 'mystery-face-first', title: 'New to Guess Whos?', text: 'See how a turn works.', yes: 'Show me', no: 'No thanks', onYes: () => COACH.rules(KIT.rules()), place: innerWidth < 900 || innerWidth >= 1280 ? 'top' : 'auto', avoid: ['[data-act="create"]', '[data-act="startlocal"]', '.srcs', '.modes'] });
+  COACH.offer({ id: 'mystery-face-first', title: 'New to Guess Whos?', text: 'See how a turn works.', yes: 'Show me', no: 'No thanks', onYes: openRules, place: innerWidth < 900 || innerWidth >= 1280 ? 'top' : 'auto', avoid: ['[data-act="create"]', '[data-act="startlocal"]', '.srcs', '.modes'] });
 }, 900);
 if (window.PWA) window.PWA.safeToReload = () => (S.tab !== 'play' || (!S.play && !U.snap)) && !inRoom() && !U.sheet && !(document.activeElement && /INPUT|TEXTAREA/.test(document.activeElement.tagName));
 window.__mf = { S, U, G, game, build: BUILD, render: () => renderAll(), snap: onSnap };
