@@ -10,8 +10,8 @@ import * as PPL from './people.js';
 import * as ACCT from './account.js';
 import * as SORT from './sorter.js';
 
-const BUILD = '2026-12-30.3';
-const ONLINE_JS = './online.js?v=7fa634ee';
+const BUILD = '2026-12-30.4';
+const ONLINE_JS = './online.js?v=b68202f2';
 const KEY = 'mystery-face:v1';
 const $ = (s, r = document) => r.querySelector(s);
 const esc = FC.esc;
@@ -538,7 +538,7 @@ function renderNetBar() {
   let msg = '';
   if (inRoom() && sn && sn.seats) {
     const friend = sn.seats[1 - sn.mySeat];
-    if (sn.problem) msg = `Connection problem: ${sn.problem} Your friend may not see your moves.`;
+    if (sn.problem) msg = `${/^Connection problem/.test(sn.problem) ? '' : 'Connection problem: '}${sn.problem} Your friend may not see your moves.`;
     else if (sn.hostAway) msg = 'Lost contact with your friend’s device. Waiting for it to come back…';
     else if (friend && friend.kind === 'human' && !friend.online) msg = `${friend.name || 'Your friend'} isn't connected right now.`;
   }
