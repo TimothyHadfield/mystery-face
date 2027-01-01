@@ -2,16 +2,16 @@
 // accounts in account.js, online rooms in the shared online.js (copied unchanged from ../_online).
 // Tim, 2026-11-06: "This game will be online only with another real person ... make a in-person
 // varient where both boards are shown on the same computer and one user looks away while they pick".
-import './fx.js';
-import { game, commitOf, makeSalt, checkReview, memClean, memMarkUnknown, memRecord, memMerge, memForDeal } from './engine.js';
-import * as FC from './faces.js';
-import * as KIT from './kit.js';
-import * as PPL from './people.js';
-import * as ACCT from './account.js';
-import * as SORT from './sorter.js';
+import './fx.js?v=1';
+import { game, commitOf, makeSalt, checkReview, memClean, memMarkUnknown, memRecord, memMerge, memForDeal } from './engine.js?v=1';
+import * as FC from './faces.js?v=1';
+import * as KIT from './kit.js?v=1';
+import * as PPL from './people.js?v=1';
+import * as ACCT from './account.js?v=1';
+import * as SORT from './sorter.js?v=1';
 
-const BUILD = '2026-12-30.4';
-const ONLINE_JS = './online.js?v=b68202f2';
+const BUILD = '2027-01-01.1';
+const ONLINE_JS = './online.js?v=e980ca45';
 const KEY = 'mystery-face:v1';
 const $ = (s, r = document) => r.querySelector(s);
 const esc = FC.esc;
@@ -414,7 +414,7 @@ async function joinRoom(codeIn) {
   try { const o = await ensureOnline(); toast('Joining…'); r = await o.joinRoom(code, S.name); }
   catch (e) { r = { ok: false, message: e.message === 'offline' ? OFFLINE_MSG : 'No connection. Try again.' }; }
   finally { U.busy = false; }
-  if (!r.ok) return toast(r.message);
+  if (!r.ok) { if (!r.left) toast(r.message); return; } // left = Cancel while the host was still asked: nothing to say
   U.joinCode = '';
   history.replaceState(null, '', location.pathname);
   renderAll();
@@ -538,7 +538,7 @@ function renderNetBar() {
   let msg = '';
   if (inRoom() && sn && sn.seats) {
     const friend = sn.seats[1 - sn.mySeat];
-    if (sn.problem) msg = `${/^Connection problem/.test(sn.problem) ? '' : 'Connection problem: '}${sn.problem} Your friend may not see your moves.`;
+    if (sn.problem) msg = `${/Connection problem/.test(sn.problem) ? '' : 'Connection problem: '}${sn.problem} Your friend may not see your moves.`;
     else if (sn.hostAway) msg = 'Lost contact with your friend’s device. Waiting for it to come back…';
     else if (friend && friend.kind === 'human' && !friend.online) msg = `${friend.name || 'Your friend'} isn't connected right now.`;
   }

@@ -3,9 +3,12 @@
 // A synthetic library (no dependence on the real decks, which are being rebuilt in parallel).
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import * as FC from '../js/faces.js';
+import { readFileSync } from 'node:fs';
 import * as SO from '../js/sorter.js';
-import { game, rng32, memClean, memRecord, memMarkKnown, memMarkUnknown, memForDeal, memMerge } from '../js/engine.js';
+// the same copies sorter.js works with: a module loaded under another ?v= is a second copy with its own decks
+const same = (f) => import('../js/' + readFileSync(new URL('../js/sorter.js', import.meta.url), 'utf8').match(new RegExp('\\b' + f + '\\.js(\\?v=\\w+)?'))[0]);
+const FC = await same('faces');
+const { game, rng32, memClean, memRecord, memMarkKnown, memMarkUnknown, memForDeal, memMerge } = await same('engine');
 
 const fame = (i, n) => Math.round(1 + 99 * (n - 1 - i) / (n - 1));
 function lib() {

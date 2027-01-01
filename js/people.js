@@ -2,7 +2,7 @@
 // player's account (js/account.js -> Firestore), so they show up on any device.
 // Tim, 2026-11-06: "If the user makes a custome person without a name then also allow them to add
 // their name in later if they need." A nameless person shows as "Unnamed <n>" until named.
-import { esc, face, picHTML, displayNames, loadPhoto, squareDataURL, cropFromRect, cropPan, cropZoom, cropRect, CROP_ZMAX, cleanSet, originalBlob, originalGet, originalPut, originalDel, newId, SET_MAX_PEOPLE } from './faces.js';
+import { esc, face, picHTML, displayNames, loadPhoto, squareDataURL, cropFromRect, cropPan, cropZoom, cropRect, CROP_ZMAX, cleanSet, originalBlob, originalGet, originalPut, originalDel, newId, SET_MAX_PEOPLE } from './faces.js?v=1';
 
 const LOCAL = 'mystery-face:sets';
 const cacheKey = (uid) => 'mystery-face:acct-sets:' + uid;

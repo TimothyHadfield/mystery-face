@@ -9,8 +9,8 @@
 //
 // Firestore: games/mystery-face/users/{uid}/sets/{setId} = { title, people: [{ id, name, img }], updatedAt }
 // Rules (Board and Card Games/_online/firestore.rules): only that uid, never anonymous, at most 40 people.
-import { FIREBASE_CONFIG } from './online.js?v=b68202f2';
-import { cleanSet } from './faces.js';
+import { FIREBASE_CONFIG } from './online.js?v=e980ca45';
+import { cleanSet } from './faces.js?v=1';
 
 const CDN = 'https://www.gstatic.com/firebasejs/12.16.0/';
 export const APP_NAME = 'online-mystery-face';

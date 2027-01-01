@@ -1,5 +1,8 @@
 # Mystery Face: session log
 
+## 2027-01-01: shared kits e980ca45 / 2.5.2 / 1.0.4 (kit rollout builder, pwa 24)
+- Kits copied, imports tagged, "Connection problem:" once, no message for a cancelled join. `tests/library.test.mjs` loads the same copies as `sorter.js` (it failed once imports had tags: two copies of the decks). Verified on the emulators in WebKit (join and leave with the host away, reload without internet, host reload after a friend's move) + `node --test`.
+
 ## 2026-12-16: things groups (places, food, stores, cars, animals, consoles)
 - **Asked (Tim):** "I want to add non-character categories to guess who. things like maybe places, snacks, stores, cars, etc. would all be really cool."
 - **Built:** 17 groups / 596 cards in 6 new categories (each with an "All ..." broad group except Gadgets), built by `tools/groups/things.py` from `tools/groups/things.txt` (Commons free licences + credits, pageview fame; logo lead pictures swapped for a photo from the article; per-item `file=`/`crop=` overrides picked by eye on contact sheets). A board of only things says card/cards/what instead of face/faces/who and offers thing looks questions (`KIT.THING_LOOKS`). Places shipped first (31e909d), the rest after.

@@ -13,8 +13,8 @@
 // in several groups (same name key) carries one answer everywhere.
 // "Sort every face" (Tim, 2026-11-09: "also allow the user to sort every single character from a specific
 // group if they want to do that"): the plain one-by-one pass over a group; every answer there is real.
-import { memMarkKnown, memMarkUnknown, memClean } from './engine.js';
-import * as FC from './faces.js';
+import { memMarkKnown, memMarkUnknown, memClean } from './engine.js?v=1';
+import * as FC from './faces.js?v=1';
 
 const esc = FC.esc;
 
