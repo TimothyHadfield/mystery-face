@@ -7,11 +7,11 @@ import { game, commitOf, makeSalt, checkReview, memClean, memMarkUnknown, memRec
 import * as FC from './faces.js?v=1';
 import * as KIT from './kit.js?v=1';
 import * as PPL from './people.js?v=1';
-import * as ACCT from './account.js?v=1';
+import * as ACCT from './account.js?v=2';
 import * as SORT from './sorter.js?v=1';
 
 const BUILD = '2027-01-01.1';
-const ONLINE_JS = './online.js?v=e980ca45';
+const ONLINE_JS = './online.js?v=8cf0e991';
 const KEY = 'mystery-face:v1';
 const $ = (s, r = document) => r.querySelector(s);
 const esc = FC.esc;
